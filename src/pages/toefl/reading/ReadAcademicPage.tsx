@@ -1,4 +1,4 @@
-import { useState, useEffect } from "react";
+import { Fragment, useState, useEffect } from "react";
 import { useNavigate } from "react-router-dom";
 import {
   useQuestionId,
@@ -112,6 +112,26 @@ export function ReadAcademicPage() {
     .filter(Boolean);
   const totalAnswered = Object.keys(answers).length;
 
+  // An insertSentence question's four ■ spots show, lettered A-D, only
+  // while that question is on screen, as on the real test.
+  const inserting = current?.type === "insertSentence";
+  let marker = 0;
+  const renderParagraph = (p: string) =>
+    p.split("■").map((part, j) =>
+      j === 0 ? (
+        part
+      ) : (
+        <Fragment key={j}>
+          {inserting && (
+            <strong className={styles.marker}>
+              ■ ({String.fromCharCode(65 + marker++)})
+            </strong>
+          )}
+          {part}
+        </Fragment>
+      ),
+    );
+
   const score = data
     ? data.questions.filter((q) => answers[q.id] === q.correctIndex).length
     : 0;
@@ -171,7 +191,7 @@ export function ReadAcademicPage() {
                 <h2 className={styles.passageTitle}>{data.title}</h2>
                 {paragraphs.map((p, i) => (
                   <p key={i} className={styles.passage}>
-                    {p}
+                    {renderParagraph(p)}
                   </p>
                 ))}
               </article>

@@ -1,0 +1,71 @@
+{
+  "title": "Sea Otters and Kelp Forests",
+  "passage": "Sea otters are marine mammals that live along the coasts of the northern Pacific Ocean. Unlike most marine mammals, they lack a thick layer of blubber and instead rely on extremely dense fur to stay warm in cold water. To fuel their high metabolism, sea otters must consume roughly a quarter of their body weight in food each day.\n\nTheir diet consists largely of sea urchins, crabs, and clams, which they often crack open with stones while floating on their backs. This feeding habit has consequences far beyond the otters themselves. Sea urchins graze on kelp, a large brown seaweed that forms dense underwater forests. Where otters are present, urchin populations remain small and kelp forests flourish, providing shelter for hundreds of species of fish and invertebrates. Ecologists therefore describe the sea otter as a keystone species—one whose influence on its ecosystem is disproportionately large relative to its numbers.\n\nThe importance of this relationship became clear after commercial hunters nearly eliminated sea otters for their fur in the eighteenth and nineteenth centuries. ■ Without predators to control them, urchin populations exploded and stripped vast areas of kelp, leaving behind barren seafloors. ■ Since hunting was banned in 1911, otters have gradually returned to parts of their former range. ■ In areas where they have reestablished themselves, kelp forests have recovered within a few decades. ■",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "detail",
+      "stem": "Why do sea otters need to eat so much food each day?",
+      "options": [
+        "A. To build a thick layer of blubber",
+        "B. To support their high metabolism",
+        "C. To feed the young in their group",
+        "D. To keep urchins away from kelp forests"
+      ],
+      "correctIndex": 1,
+      "explanation": "Paragraph 1: 'To fuel their high metabolism, sea otters must consume roughly a quarter of their body weight in food each day.' Otters 'lack a thick layer of blubber,' so A reverses the passage."
+    },
+    {
+      "id": "q2",
+      "type": "vocabulary",
+      "stem": "The word \"flourish\" in the passage is closest in meaning to",
+      "options": [
+        "A. recover slowly",
+        "B. become crowded",
+        "C. change color",
+        "D. thrive"
+      ],
+      "correctIndex": 3,
+      "explanation": "Where urchins stay few, kelp forests 'flourish,' that is, grow well and thrive."
+    },
+    {
+      "id": "q3",
+      "type": "rhetoricalPurpose",
+      "stem": "Why does the author mention \"hundreds of species of fish and invertebrates\"?",
+      "options": [
+        "A. To show how much other marine life depends on kelp forests",
+        "B. To list the foods sea otters eat besides urchins",
+        "C. To suggest that fish compete with otters for urchins",
+        "D. To explain why urchin populations remain small"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kelp forests provide 'shelter for hundreds of species of fish and invertebrates,' which shows why protecting kelp matters and why the otter counts as a keystone species."
+    },
+    {
+      "id": "q4",
+      "type": "negativeFactual",
+      "stem": "All of the following are mentioned in the passage as foods eaten by sea otters EXCEPT",
+      "options": [
+        "A. sea urchins",
+        "B. crabs",
+        "C. kelp",
+        "D. clams"
+      ],
+      "correctIndex": 2,
+      "explanation": "Otters eat 'sea urchins, crabs, and clams.' Kelp is eaten by the urchins, not by the otters."
+    },
+    {
+      "id": "q5",
+      "type": "insertSentence",
+      "stem": "Where would the following sentence best fit in paragraph 3? \"These so-called urchin barrens could persist for decades, supporting only a fraction of the life that kelp forests once held.\"",
+      "options": [
+        "■ (A)",
+        "■ (B)",
+        "■ (C)",
+        "■ (D)"
+      ],
+      "correctIndex": 1,
+      "explanation": "'These so-called urchin barrens' refers back to the 'barren seafloors' in the sentence just before (B). At (D) the kelp has already recovered, so a sentence about barrens lasting would contradict it."
+    }
+  ]
+}

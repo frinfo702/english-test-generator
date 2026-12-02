@@ -14,7 +14,11 @@ const VALID_QUESTION_TYPES = [
   "mainIdea",
   "negativeFactual",
   "rhetoricalPurpose",
+  "insertSentence",
 ];
+
+const wordCount = (passage: string) =>
+  passage.split(/\s+/).filter((w) => w && w !== "■").length;
 
 interface AcademicQuestion {
   id: string;
@@ -71,7 +75,7 @@ describe("TOEFL Reading: Academic Passage JSON structure", () => {
   // Word count: per spec 150-250 (目安200). Existing files may exceed 250 so use lenient bound.
   it.each(files)("%s passage is 150〜350 words", (file) => {
     const data = loadJson(file);
-    const wc = data.passage.split(/\s+/).filter(Boolean).length;
+    const wc = wordCount(data.passage);
     expect(wc).toBeGreaterThanOrEqual(150);
     expect(wc).toBeLessThanOrEqual(350);
   });
@@ -83,7 +87,7 @@ describe("TOEFL Reading: Academic Passage JSON structure", () => {
   });
   it.each(newFiles)("%s (016+) passage strictly 150〜250 words", (file) => {
     const data = loadJson(file);
-    const wc = data.passage.split(/\s+/).filter(Boolean).length;
+    const wc = wordCount(data.passage);
     expect(wc).toBeGreaterThanOrEqual(150);
     expect(wc).toBeLessThanOrEqual(250);
   });
@@ -129,6 +133,22 @@ describe("TOEFL Reading: Academic Passage JSON structure", () => {
       expect(typeof q.explanation).toBe("string");
       expect(q.explanation.trim()).not.toBe("");
     }
+  });
+
+  // insertSentence: at most one per passage, and the passage carries
+  // exactly four ■ spots, all in one paragraph.
+  it.each(files)("%s insertSentence has four ■ spots", (file) => {
+    const data = loadJson(file);
+    const inserts = data.questions.filter((q) => q.type === "insertSentence");
+    const spots = (data.passage.match(/■/g) ?? []).length;
+    expect(inserts.length).toBeLessThanOrEqual(1);
+    if (inserts.length === 0) {
+      expect(spots).toBe(0);
+      return;
+    }
+    const withSpots = data.passage.split(/\n+/).filter((p) => p.includes("■"));
+    expect(withSpots.length).toBe(1);
+    expect(spots).toBe(4);
   });
 
   // Question type distribution: at least 3 distinct types per file

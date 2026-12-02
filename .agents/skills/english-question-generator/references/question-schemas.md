@@ -145,15 +145,27 @@ everyday text（実用文）1本に2〜3問の設問を付ける（1ファイル
 
 **フィールド仕様:**
 
-- `type`（設問種別）。本番の公式練習問題で確認できたのは次の6種のみ:
-  - `"mainIdea"`（主旨）/ `"vocabulary"`（closest in meaning）/ `"detail"` / `"negativeFactual"`（NOT / EXCEPT）/ `"rhetoricalPurpose"`（Why does the author mention X?）/ `"inference"`
-  - `"paragraphRelation"` / `"importantIdea"` / `"insertSentence"` は旧形式の名残。新規では使わない（文挿入・要約問題は2026形式に存在しない）
+- `type`（設問種別）: `"vocabulary"`（closest in meaning）/ `"detail"` / `"rhetoricalPurpose"`（Why does the author mention X?）/ `"insertSentence"`（文挿入）/ `"negativeFactual"`（NOT / EXCEPT）/ `"inference"`。`"mainIdea"` は旧データ用で、実問題20問に1問もないので新規では作らない
 - `correctIndex`: 0始まり、4択、単一正解
-- パッセージ: 180〜230語、3段落（`\n\n` 区切り）、タイトル付き
-- 構成の定型: ①概念・現象の提示 → ②研究・証拠・具体例 → ③より広い含意・未解決点
-- 設問数: 5問固定。1問目は mainIdea か段落1の detail、vocabulary は1問まで
-- 難易度: CEFR B1〜C2（spec）。文は明快な説明文で、難しさは推論と修辞目的の問いで出す。専門語は本文中で定義する
-- トピック: 心理学・行動科学、動物の認知、生物、地学・天文、歴史、芸術、経済など。背景知識は不要
+- パッセージ: 160〜250語（■ は数えない）、3段落（まれに4段落、`\n\n` 区切り）、タイトル付き
+- 設問数: 5問固定。本文の順に並べ、insertSentence は最後に置く
+- 書き方と誤答の作り方は `toefl-reading-generator` スキルを参照
+
+**insertSentence:**
+
+- `passage` の1段落にだけ `■` を4つ書く（文末の後に `■ `）。画面ではこの設問を表示している間だけ「■ (A)」〜「■ (D)」と表示され、他の設問では隠れる
+- 1パッセージにつき最大1問。`stem` に挿入文を引用符付きで入れる。`options` は `["■ (A)", "■ (B)", "■ (C)", "■ (D)"]`
+
+```json
+{
+  "id": "q5",
+  "type": "insertSentence",
+  "stem": "Where would the following sentence best fit in paragraph 3? \"These so-called urchin barrens could persist for decades, supporting only a fraction of the life that kelp forests once held.\"",
+  "options": ["■ (A)", "■ (B)", "■ (C)", "■ (D)"],
+  "correctIndex": 1,
+  "explanation": "'These so-called urchin barrens' refers back to the 'barren seafloors' in the sentence just before (B)."
+}
+```
 
 ---
 

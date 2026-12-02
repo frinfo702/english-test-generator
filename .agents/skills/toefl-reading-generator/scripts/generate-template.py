@@ -56,7 +56,8 @@ TEMPLATES = {
         ]
     },
     "academic": {
-        "passage": "TODO: Add an academic English passage (around 300-500 words)",
+        "title": "TODO: Noun-phrase title",
+        "passage": "TODO: 160-250 words, 3 paragraphs separated by \\n\\n. For insertSentence, put four ■ in one paragraph.",
         "questions": [
             {
                 "id": "q1",
@@ -68,7 +69,7 @@ TEMPLATES = {
                     "D. Choice D",
                 ],
                 "correctIndex": 0,
-                "type": "factual",
+                "type": "TODO: vocabulary | detail | rhetoricalPurpose | negativeFactual | inference | insertSentence",
                 "explanation": "TODO: Explanation",
             }
         ],

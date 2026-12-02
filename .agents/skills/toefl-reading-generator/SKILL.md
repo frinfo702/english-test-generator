@@ -20,7 +20,7 @@ description: >
 | --------------------- | ------------------------------------------------ | ---------------- | ---------------------------- |
 | Complete the Words    | `public/questions/toefl/reading/complete-words/` | 65-100 words     | 1パッセージにつき10 blanks   |
 | Read in Daily Life    | `public/questions/toefl/reading/daily-life/`     | 40-150 words     | 1 text × 2〜3 questions      |
-| Read Academic Passage | `public/questions/toefl/reading/academic/`       | 180-230 words    | 1 passage × 5 questions      |
+| Read Academic Passage | `public/questions/toefl/reading/academic/`       | 160-250 words    | 1 passage × 5 questions      |
 
 ## 本番との差を生まないための指針
 
@@ -56,9 +56,38 @@ description: >
 
 ### Read an Academic Passage
 
-- 180〜230語・3段落・タイトル付き。「概念 → 研究・証拠 → 含意」の流れ
-- 5問は mainIdea / vocabulary / detail / negativeFactual / rhetoricalPurpose / inference から重複少なく選ぶ。文挿入・要約は作らない
-- rhetoricalPurpose は「Why does the author mention X?」で、正解は「〜を例証するため」型
+実問題20本の観察に基づく。
+
+**パッセージ**
+
+- 160〜250語（中心200〜230）。3段落が基本で、まれに4段落。タイトルは名詞句（The Silk Road / Vanishing Honeybees / Nudge Theory in Behavioral Economics）
+- 段落の流れ: ①定義・現象の提示（「X is …」、または「X has long been considered …, but recent research suggests …」）→ ②仕組み・研究・具体例 → ③含意・課題・今後（Researchers continue to … / However, … remains challenging / … continues to be studied）
+- 中身を具体的にする: 数字（27%, 69 percent, 2.6 million years ago, 200 meters）、固有名詞（Harvard University, Olduvai Gorge, the Fertile Crescent）、具体例を2〜3個並べた列挙（memory, attention, and decision-making）
+- 専門語はその場で言い換える: 同格（neonicotinoids, a class of pesticides）、ダッシュ（chemosynthesis—a process where …）、known as（granular ice known as firn）
+- 語彙は B2〜C1 の学術語（facilitate, arduous, exacerbate, mitigate, elusive, prevalent, imperceptible）。ヘッジ（may, might, likely, is believed to, suggests）と談話標識（However, Moreover, For instance, Consequently, In contrast, Despite …）を多めに使う
+- 話題: 人類史・考古学、歴史、心理学・脳科学、生物・生態、地学・環境、天文、経済、技術、芸術。背景知識なしで解けること
+
+`public/questions/toefl/reading/academic/` の既存データ（20261007-*）は旧方針で作ったもので mainIdea を含み、insertSentence がない。形式の参考にだけ使い、設問構成はこの節に従う。
+
+**設問（1パッセージ5問。本文の順に並べ、insertSentence は最後）**
+
+20問で見えた割合: vocabulary 5、detail 4、rhetoricalPurpose 4、insertSentence 4、negativeFactual 2、inference 2、mainIdea 0。mainIdea は作らない。
+
+- **vocabulary**: 「The word "X" in the passage is closest in meaning to」。X は B2〜C1 の語（harsh, rudimentary, chronic, deterring）で、正解はやさしい同義語（challenging, basic, long-term, discouraging）。誤答は同じ品詞・語形で、**その文に入れても意味が通り、話題にも合う語**にする（deep sea の harsh → lightless / distant / strange、chronic pain → intense / moderate / growing）。本文の他の箇所を読めば当てはまる語なら、なお良い
+- **detail**: 「How do …? / What … ? / Why is X considered …?」。正解は本文の言い換えで、同じ語をそのまま使わない（low-frequency rumbles → rumbling sounds、hidden by the Sun's glare → usually not visible）。誤答は、本文の同じ段落に出てくる別の要素（magnetic activity, its changing structure）や、本文と逆の内容
+- **rhetoricalPurpose**: 「Why does the author mention "X"? / In paragraph 3, why does the author mention X?」。選択肢はすべて「To + 動詞」。正解はその語句が段落の主張の中で果たす役割（To show the universal nature of …、To illustrate a difficulty associated with …、To explain what led astronomers to propose …）。誤答は本文の語を流用して関係を取り違えたもの、または本文と逆（To suggest that circadian rhythms are unique to humans ← 本文は not unique）
+- **negativeFactual**: 「Which of the following is NOT mentioned as …? / All of the following are mentioned … EXCEPT:」。3つは本文の1文の列挙を言い換えたもの。正解は話題としてはもっともらしいが本文にないもの（glaciers → generating hydroelectric power）か、**本文に出てくるが別の文脈の語**（sleep deprivation の効果を問い、正解は別の実験に出た napping）
+- **inference**: 「What can be inferred from the passage about X? / What is suggested in the passage about X?」。正解は本文から控えめに一般化したもの（Trade networks served as pathways for the transmission of religious ideas）。誤答は言い過ぎ（every, always, dominant, mainly）、方向の逆転（India → China を China → India に）、例を本質と取り違えたもの（It is mostly used in cafeterias）
+- **insertSentence**: 本文の1段落（通常は最終段落）の文と文の間に ■ を4つ置く。最初の ■ はその段落の第1文の後、最後の ■ は段落末。stem は「Where would the following sentence best fit in paragraph N? "…"」、options は `"■ (A)"`〜`"■ (D)"`
+  - 挿入文は**直前の文を指す語で始める**: These findings all demonstrate … / As a result, … / Without such intervention, … / … in this way. 指す先が正解位置の直前にしかないようにする
+  - 正解は段落末（D）の締めの一般化が多い（4問中3問）。偏らないように B・C も作る
+  - 誤答の位置には、挿入文と同じ語を含む文を置いて誘う（cooperation を含む文の後など）
+
+**選択肢の共通ルール**
+
+- 4つの長さと文型をそろえる（全部「It + 動詞 …」、全部「To + 動詞 …」、全部名詞句）
+- 正解の位置を問題ごとに散らす
+- explanation は本文を引用して、正解の根拠と、一番まぎらわしい誤答が違う理由を書く
 
 ## 自己チェック（保存前に必ず確認）
 
@@ -66,7 +95,10 @@ description: >
 - [ ] Complete the Words: hint から考えられる別の語を各空欄で1つ以上挙げ、文法・文脈で排除できる。2つ以上の正解が残る空欄がない
 - [ ] Complete the Words: 易・難のどちらを狙ったかが、機能語の数と語彙レベルに出ている
 - [ ] Daily Life: 語数と設問数の組（40〜80語→2問、100〜150語→3問）が合っている
-- [ ] 正解の根拠が本文中に1か所で特定でき、distractor が本文の語を流用している
+- [ ] Academic: mainIdea がない／5問で4種類以上／本文の順に並んでいる
+- [ ] Academic: vocabulary の誤答3つが、どれもその文に入れて意味が通る
+- [ ] Academic: insertSentence の挿入文が指す語句が、正解の ■ の直前の文にしかない
+- [ ] 正解の根拠が本文中に1か所で特定でき、distractor が本文の語を流用している（vocabulary は除く。誤答はその文に入る語であればよい）
 - [ ] `npx vitest run src/lib/toefl-reading` が通る
 
 ## 実行手順
