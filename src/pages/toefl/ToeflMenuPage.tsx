@@ -105,7 +105,6 @@ export function ToeflMenuPage() {
       <SectionHeader
         title={<TestLogo name="TOEFL" />}
         documentTitle="TOEFL iBT 2026"
-        subtitle="January 2026 format — choose a section and task."
         backTo="/"
         actions={
           <Button size="sm" onClick={() => navigate("/trial")}>

@@ -100,7 +100,6 @@ export function ChunkCardsPage() {
     <div className="page-narrow">
       <SectionHeader
         title="Chunk Cards"
-        subtitle="Say it out loud. Fast and right stretches the interval; slow and right brings it back sooner."
         backTo="/speak"
       />
       {rec.error && <p className="notice-error">{rec.error}</p>}

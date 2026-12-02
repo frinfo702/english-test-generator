@@ -489,7 +489,6 @@ export function SpeakLoopPage() {
     <div className="page-narrow">
       <SectionHeader
         title="Speaking Loop"
-        subtitle="Speak, find the gaps, drill them until they come out without thinking."
         backTo="/"
         actions={
           <Link to="/speak/cards" className="editorial-link">

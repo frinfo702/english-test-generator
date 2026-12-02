@@ -12,7 +12,6 @@ export function SiteFooter() {
             <Link to="/" className={styles.wordmark}>
               English Test Practice
             </Link>
-            <p>A quieter place to prepare for test day.</p>
           </div>
 
           <nav className={styles.links} aria-label="Footer">
@@ -26,7 +25,6 @@ export function SiteFooter() {
 
         <div className={styles.bottom}>
           <span>© 2026 English Test Practice</span>
-          <span>Built for practice, not for show.</span>
         </div>
       </div>
     </footer>

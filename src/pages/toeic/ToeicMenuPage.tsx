@@ -58,7 +58,6 @@ export function ToeicMenuPage() {
       <SectionHeader
         title={<TestLogo name="TOEIC" />}
         documentTitle="TOEIC L&R"
-        subtitle="Listening and Reading — choose a part to practice."
         backTo="/"
       />
       <TaskMenu sections={sections} />

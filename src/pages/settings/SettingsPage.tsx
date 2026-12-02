@@ -148,10 +148,6 @@ function AiScoringSection() {
         </h2>
         <PoweredByGateway prefix="" />
       </header>
-      <p className={styles.lede}>
-        Score Writing and Speaking right on the page with your own AI Gateway
-        key. You pay the gateway directly, usually well under a cent per answer.
-      </p>
 
       <Row label="Key">
         {settings.key ? (
@@ -239,8 +235,6 @@ function AiScoringSection() {
           )}
         </p>
         <p className={styles.hint}>
-          Stays in this browser and goes only to ai-gateway.vercel.sh. Remove it
-          on a shared computer.{" "}
           <a href={CREATE_KEY_URL} target="_blank" rel="noreferrer">
             Create a key ↗
           </a>
@@ -472,11 +466,6 @@ function SpeechKeysSection() {
           Speech keys
         </h2>
       </header>
-      <p className={styles.lede}>
-        Speaking features run on your own provider keys, billed to you. Each key
-        stays in this browser and passes through our server to its provider on
-        each request; nothing is stored or logged.
-      </p>
       <Row label="xAI (Grok)" icon={<MakerLogo maker="xai" />}>
         <StoredValue name="xai" label="xAI API key" placeholder="xai-…" />
         <p className={styles.hint}>
@@ -675,7 +664,6 @@ export function SettingsPage() {
     <div className={`page-narrow ${styles.page}`}>
       <SectionHeader
         title="Settings"
-        subtitle="Everything here stays in this browser."
         backTo="/"
       />
       <AiScoringSection />

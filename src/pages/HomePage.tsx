@@ -45,11 +45,6 @@ function search(query: string) {
   }).slice(0, 6);
 }
 
-const STEPS = [
-  { title: "Pick", body: "Type a test, a section or a skill — or tap a suggestion." },
-  { title: "Answer", body: "One question at a time. Writing and speaking get AI feedback." },
-  { title: "Review", body: "Misses land in Review. Scores build up on the Dashboard." },
-];
 
 export function HomePage() {
   const navigate = useNavigate();
@@ -140,20 +135,9 @@ export function HomePage() {
                   <kbd>↑↓</kbd> choose · <kbd>↵</kbd> open
                 </span>
               )}
-              <span>No sign-up · progress stays in this browser</span>
             </div>
           </div>
         </div>
-      </section>
-
-      <section className={styles.steps} aria-label="How it works">
-        {STEPS.map((s, i) => (
-          <div key={s.title} className={styles.step}>
-            <span className={styles.stepNum}>0{i + 1}</span>
-            <h2 className={styles.stepTitle}>{s.title}</h2>
-            <p className={styles.stepBody}>{s.body}</p>
-          </div>
-        ))}
       </section>
     </div>
   );

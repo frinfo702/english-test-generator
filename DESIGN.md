@@ -10,8 +10,8 @@ illustration, and it lives on those two pages only.
 ## Principles
 
 1. **One question, one box.** A page leads with what it wants from you (home:
-   "what do you want to practise?") and one place to answer it. Explanations
-   go below the fold, in three steps or fewer.
+   "what do you want to practise?") and one place to answer it. Nothing
+   below it explains the product.
 2. **The canvas is plain.** A grid everywhere flickers; it belongs to the two
    pond pages — the home hero and the 404 — via `.canvas-grid`. Task and index
    pages sit on flat surface.
@@ -84,7 +84,8 @@ Colour, spacing, type scale and radii otherwise unchanged; see the file.
   tilts as it moves, rings the water when picked up, and springs back to its
   place. It never leaves the water: dragging is clamped to the window.
 - **Page header** (`SectionHeader`) — round back button, light display title,
-  one line of context.
+  and a subtitle only when it carries an instruction (e.g. "Listen to the
+  talk and answer the questions").
 - **Pick lists** (`TaskMenu`, `ProblemTable`) — ruled rows inside one frosted
   panel; hover tints the row, never lifts it.
 - **Chips** — pill, 1px border, 13px, ink border on hover.
@@ -149,3 +150,8 @@ Colour, spacing, type scale and radii otherwise unchanged; see the file.
 - Don't use heavy shadows, gradients as surfaces, or dark full-width bands.
 - Don't bold display titles; don't set body copy in mono.
 - Don't add a second competing CTA next to the page's one question.
+- Don't write poetry into the software. No taglines, mood lines or
+  sign-offs ("A quieter place to prepare for test day", "Built for practice,
+  not for show"), no subtitles that restate the title, no "how it works"
+  steps. Copy is there to tell you what to do or what something means;
+  if a line does neither, delete it. The software is a tool, not a brand.

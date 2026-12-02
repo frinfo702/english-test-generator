@@ -298,7 +298,6 @@ export function DashboardPage() {
   const header = (
     <SectionHeader
       title="Dashboard"
-      subtitle="Answer history and score trends"
       backTo="/"
     />
   );

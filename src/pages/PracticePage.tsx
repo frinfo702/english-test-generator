@@ -79,7 +79,6 @@ export function PracticePage() {
     <div>
       <SectionHeader
         title="Practice"
-        subtitle="Pick a test, a speaking mode or a daily drill."
         backTo="/"
       />
       <TaskMenu sections={sections} />
