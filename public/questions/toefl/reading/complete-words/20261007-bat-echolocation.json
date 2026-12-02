@@ -33,23 +33,23 @@
     },
     {
       "index": 6,
-      "hint": "Wh",
-      "answer": "When"
+      "hint": "th",
+      "answer": "these"
     },
     {
       "index": 7,
-      "hint": "sou",
-      "answer": "sounds"
+      "hint": "h",
+      "answer": "hit"
     },
     {
       "index": 8,
-      "hint": "a",
-      "answer": "an"
+      "hint": "obj",
+      "answer": "object"
     },
     {
       "index": 9,
-      "hint": "th",
-      "answer": "they"
+      "hint": "bou",
+      "answer": "bounce"
     }
   ]
 }

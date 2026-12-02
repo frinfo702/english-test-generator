@@ -20,8 +20,9 @@ interface CompleteWordsData {
 
 /**
  * 2026 layout: sentence 1 intact, blanks on every other word from the 2nd
- * word of sentence 2, first floor(len/2) letters shown. A 1-letter word,
- * number or proper noun can't be blanked, so the run may step over one.
+ * word of sentence 2, first floor(len/2) letters shown. A sentence-initial or
+ * capitalized word, 1-letter word, number or hyphenated word can't be
+ * blanked, so the run steps over it. Same rule as fill-blanks.py.
  */
 function expectCTestBlank(
   item: CompleteWordsItem,
@@ -32,6 +33,7 @@ function expectCTestBlank(
   firstSentenceWords: number,
 ) {
   const answer = item.answer;
+  expect(answer).toMatch(/^[a-z]{2,}$/);
   expect(item.hint).toBe(answer.slice(0, Math.floor(answer.length / 2)));
   if (itemIdx === 0) {
     expect(wordIdx).toBe(firstSentenceWords + 1);
@@ -39,8 +41,8 @@ function expectCTestBlank(
   }
   const gap = wordIdx - prevWordIdx;
   if (gap === 3) {
-    const skipped = words[prevWordIdx + 2].replace(/[^A-Za-z0-9]/g, "");
-    expect(skipped.length === 1 || /^[0-9A-Z]/.test(skipped)).toBe(true);
+    const skipped = words[prevWordIdx + 2].replace(/[.,;:!?"()—]/g, "");
+    expect(/^[a-z]{2,}$/.test(skipped)).toBe(false);
   } else {
     expect(gap).toBe(2);
   }

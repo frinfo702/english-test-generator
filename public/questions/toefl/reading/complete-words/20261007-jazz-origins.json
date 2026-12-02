@@ -33,23 +33,23 @@
     },
     {
       "index": 6,
-      "hint": "O",
-      "answer": "One"
+      "hint": "o",
+      "answer": "of"
     },
     {
       "index": 7,
-      "hint": "i",
-      "answer": "its"
+      "hint": "mo",
+      "answer": "most"
     },
     {
       "index": 8,
-      "hint": "impo",
-      "answer": "important"
+      "hint": "feat",
+      "answer": "features"
     },
     {
       "index": 9,
-      "hint": "i",
-      "answer": "is"
+      "hint": "th",
+      "answer": "that"
     }
   ]
 }

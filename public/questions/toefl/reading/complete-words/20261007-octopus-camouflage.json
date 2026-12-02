@@ -28,28 +28,28 @@
     },
     {
       "index": 5,
-      "hint": "Wh",
-      "answer": "When"
-    },
-    {
-      "index": 6,
-      "hint": "ani",
-      "answer": "animal"
-    },
-    {
-      "index": 7,
       "hint": "t",
       "answer": "the"
     },
     {
+      "index": 6,
+      "hint": "tigh",
+      "answer": "tightens"
+    },
+    {
+      "index": 7,
+      "hint": "mus",
+      "answer": "muscles"
+    },
+    {
       "index": 8,
-      "hint": "aro",
-      "answer": "around"
+      "hint": "th",
+      "answer": "these"
     },
     {
       "index": 9,
-      "hint": "ce",
-      "answer": "cells"
+      "hint": "t",
+      "answer": "the"
     }
   ]
 }

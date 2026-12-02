@@ -172,9 +172,9 @@ everyday text（実用文）1本に2〜3問の設問を付ける（1ファイル
     { "index": 4, "hint": "win", "answer": "winter" },
     { "index": 5, "hint": "me", "answer": "melts" },
     { "index": 6, "hint": "sum", "answer": "summer" },
-    { "index": 7, "hint": "Ov", "answer": "Over" },
-    { "index": 8, "hint": "ye", "answer": "years" },
-    { "index": 9, "hint": "sn", "answer": "snow" }
+    { "index": 7, "hint": "ma", "answer": "many" },
+    { "index": 8, "hint": "t", "answer": "the" },
+    { "index": 9, "hint": "i", "answer": "is" }
   ]
 }
 ```
@@ -185,22 +185,16 @@ everyday text（実用文）1本に2〜3問の設問を付ける（1ファイル
 - `items[].index`: 段落内の出現順（0始まり）
 - `items[].answer`: 正解の完全な単語（句読点を含めない）
 - `items[].hint` = `answer` の先頭 **floor(len/2) 文字**（例: of→o, the→t, and→a, each→ea, which→wh, moves→mo, places→pla, training→trai, increased→incr, flexibility→flexi）。UIでは hint が表示済みで、解答者は残り ceil(len/2) 文字を入力する
-- 1文字語（a, I）は hint が空になるので空欄にしない。数字・固有名詞も空欄にしない
+- `answer` は小文字の2文字以上の1語（`^[a-z]{2,}$`）
 
-**空欄の配置（公式練習問題の観察に基づく）:**
+**空欄の配置（実問題20本で確認。`toefl-reading-generator/scripts/fill-blanks.py` が同じ規則で items を作る）:**
 
-- 段落: 4〜5文、65〜100語（目安75〜85語）
-- **第1文は完全に表示**（トピック提示）。空欄は第2文の2語目から始める
-- そこから **1語おき（every other word）** に連続して10個空欄化する。飛ばしてよいのは1文字語・数字・固有名詞だけ（その場合は次の語へずらす）
-- 10個目のあとは最後まで表示する。最終文（1〜2文）は空欄なし
-- 結果として空欄の約半数は機能語（the, of, in, and, that, with, its, is, have, from, into, such, may）、残りは日常的な内容語・活用形（places, falls, records, requires, surfaces）になる。2〜4文字の短い語が多く、欠落が1〜2文字だけの空欄も普通にある
-
-**難易度の作り方:**
-
-- 語彙レベルで難しくしない。CEFR B1〜B2 の高頻度語で書く（学術語彙リスト上位レベルの長い語を並べない）
-- 難しさは「文法・語法・形態」で決まる: 複数形 -s、三単現 -s、過去形・過去分詞、前置詞の選択（depend on / consist of）、接続詞・副詞（however, although, while, also）、冠詞、代名詞・its/their の一致
-- 正解が文脈から一意に決まり、hint から別の語に読めないこと（例: `th` → the/this/that/they の曖昧さは文法で一意に決まるか確認する）
-- 話題: 百科事典風の短い説明文（自然科学、歴史、芸術、心理学、技術、地理）。中立的な学術レジスター
+- 段落: 4〜6文、70〜100語
+- **第1文は完全に表示**（トピック提示）
+- 第2文以降、**各文の2語目から1語おき**に空欄化し、10個で止める。文の1語目は空欄にしない（文をまたぐと1語ずれる: `afford [them]. Their [frames]`）
+- 空欄にできない語（文頭・大文字始まり・固有名詞・数字・ハイフン語・アポストロフィ語・1文字語）に当たったら、次の語を空欄にする（`Its [surface] is a [dry]`, `[takes] a bottom-up [approach]`）
+- 10個は第2文と第3文（まれに第4文）に収まる。残りの文は空欄なし
+- 書き方と難易度の指針は `toefl-reading-generator` スキルを参照
 
 ---
 
