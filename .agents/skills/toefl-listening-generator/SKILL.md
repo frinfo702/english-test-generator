@@ -20,8 +20,8 @@ description: >
 
 | タスク            | 音声時間  | 1音声あたりの設問数 | 主な評価スキル     |
 | ----------------- | --------- | ------------------- | ------------------ |
-| Choose a Response | 約5秒（5〜15語）       | 1問（4択）          | 実用的な応答理解   |
-| Conversation      | 50〜110語・5〜9ターン  | 2問                 | 対話理解           |
+| Choose a Response | 2〜4秒（4〜10語）      | 1問（4択）          | 実用的な応答理解   |
+| Conversation      | 45〜100語・3〜7ターン  | 2問                 | 対話理解           |
 | Announcement      | 50〜80語               | 2問                 | 目的・指示の把握   |
 | Academic Talk     | 150〜230語             | 4問                 | 講義理解・構造把握 |
 
@@ -40,14 +40,110 @@ description: >
 
 ### Choose a Response
 
-- 新規は**4択（A〜D）**
-- 発話を混ぜる: wh-疑問、yes/no、否定疑問（Isn't…?）、依頼・提案、平叙文（報告・不満・感想）
-- 正解は間接的な応答を半分程度（「確認しておくね」「オンラインで見てみよう」「代わりに〜は？」）
-- distractor: 発話中の語・似た音の繰り返し、別の wh への回答、wh-疑問への Yes/No、代名詞・時制のズレ、"Yes" + 矛盾
+本番16問から抜き出した形。
 
-### Conversation / Announcement / Academic Talk
+**発話（`stem` = 音声）**
 
-- Conversation: キャンパス外の日常（家事、職場のトラブル、読書会、買い物の相談）も使う。慣用表現の機能を問う「Why does the woman say, "…"?」を入れる
+- 1文、4〜10語。`role` は `"Man"` / `"Woman"`。友人・同僚・クラスメートに話しかける日常の一言
+- 型の割合（本番16問）: wh-疑問 10、否定疑問 2、yes/no 疑問 2、提案 1、平叙文 1。数問まとめて作るときは wh-疑問を半分以上にし、残りに他の型を1つずつ
+  - wh-疑問: Who is the speaker for tonight's event? / When is your next meeting? / How was the conference? / How long do these meetings usually last? / How often do you play tennis? / How are you getting home tonight? / Why is Professor Chen's office door locked? / Why didn't you take the job in Seattle? / How long will the repairs on the bridge take?
+  - 否定疑問: Didn't you sign up for the photography class? / Didn't you use to live in Montreal?
+  - yes/no 疑問（中身は wh）: Do you know how to join the conference call? / Do you happen to know where Mr. Ortiz's office is? / Have you heard back from the landlord?
+  - 提案: How about we leave a little earlier tomorrow?
+  - 平叙文: They've moved the deadline up to Wednesday.
+
+**正解**
+
+- **Yes / No / Sure で始めない**（本番16問で0回）。Yes・No 始まりの選択肢は誤答に回す
+- 4問に3問は間接的な応答。直接の答えは wh-疑問に事実で答えるときだけ（Tomorrow at 10 a.m. / Three times a week. / It's the former chair of the department.）
+- 間接的な応答の型:
+  - 前提をずらす: How long will the repairs take? → They haven't even started yet. / How was the conference? → I couldn't attend the whole thing.
+  - 状況だけ伝える: Didn't you sign up…? → I'm still on the waiting list. / Have you heard back…? → Still nothing, unfortunately.
+  - 調べる・案内する: Do you know how to join the call? → Let me check the meeting invite. / …where Mr. Ortiz's office is? → I'm heading that way myself.
+  - 別の言い方で答える: How long do these meetings last? → We tend to be out by noon. / Didn't you use to live in Montreal? → For three years, back in college.
+  - 発言から次の行動を言う: They've moved the deadline up to Wednesday. → Then we'd better start tonight.
+- 間接的な応答のうち3問に1問（全体の4問に1問）は**質問で返す**: Is seven too early for you? / Is your offer of a ride still open? / Doesn't she teach on Tuesdays? / Who says I didn't?
+
+**誤答3つ**（1問に型を混ぜる。誤答3つのうち1〜2個は発話の語を繰り返す）
+
+Yes / No / Sure 始まりの誤答はどの発話型にも使える（否定疑問 → No, the sign is on the door. / yes/no 疑問 → Yes, I hurt my back lifting boxes. / 提案 → Sure, I'll leave it on your desk.）。そのあとの内容がずれている
+
+1. 発話の語・似た音を別の意味で使う: sign up → No, the sign is on the door. / speaker → We'll speak about it… / last → I'll be very late / leave → I'll leave it on your desk / back → I hurt my back / locked → I locked my bike outside / How long → It's about a mile long. / How are you getting home → I'm getting better, thanks.
+2. 別の wh に答える: when ↔ where（It's in the conference room.）、how long → Since last Monday morning.、who → We're at a table with Yasmine and Jim.、where → He's the head of marketing.
+3. wh-疑問に Yes / No で答える: Yes, there were many speakers. / Yes, I'll be there. / Yes, I've been there twice.
+4. 話題の関連語だけ合う: photography → I take pictures almost every weekend. / office → It's a big room with a nice view. / landlord → He lives on the top floor.
+5. 意味の取り違え・時制のずれ: moved the deadline up → Great, that gives us more time. / How are you getting home tonight? → I got home really late last night.
+6. 発話と無関係（1問に最大1つ）: Can you pass me that pen? / I overslept.
+
+**書式**
+
+- 選択肢は3〜9語、最長と最短の差は4語以内。正解だけ長くしない
+- 大文字始まり、ピリオドか疑問符で終える。句だけの答えも可（Tomorrow at 10 a.m. / Since last Monday morning.）
+- `correct` は複数ファイルを通して A〜D に散らす
+- `explanation`: 正解がなぜ応答として成り立つか1文、目立つ誤答（語の繰り返し・別の wh）がなぜ違うか1文
+
+### Conversation
+
+本番19問（会話＋設問）から抜き出した形。
+
+**話者と場面**
+
+- 男女1人ずつ。`role` は `"Man"` / `"Woman"`（設問も "the man" / "the woman" と呼ぶ）。Student/Professor のような役割名は使わない
+- 2人は対等な関係: 友人、ルームメイト、同僚、近所の人。教授との面談や店員と客のやり取りは出ない
+- 場面: 誘い（ランニング会、映画会）、頼みごと（引っ越し、寄付の持ち込み）、相談（贈り物、銀行、車の修理、授業選び、体調）、職場（取引先の要望、予算報告、会議の議題、チーム行事）、近況（新しいカフェ、部屋探し、読書）
+- 第三者を名前で出してよい（Dana, Ms. Osei, Anna, Carla）。話者どうしが名前で呼ぶのは時々（Mike）
+
+**長さと流れ**
+
+- 45〜100語、3〜7ターン（多くは5〜7）。1ターンは1〜3文、5〜30語。語数は `audioSegments` の text を空白で区切って数える（テストと同じ）
+- 1ターン目で話題を出す: 質問（Are you still…? / Did you finish…? / Do you want to join…?）か用件（I need to get my car checked. / I really need to find a gift for…）
+- 途中に**ひねりを1つ**: 予定の変更、問題、却下される選択肢（but / though / Thing is, … / True, but …）
+- 最後は決定か次の行動（I'll give her a call. / I'll do that tonight. / I better do that now. / I'll forward it to you.）。問題が残ったまま終わってもよい（Oh. I'd completely forgotten about that.）
+- 話し言葉: 縮約形、Oh / Well / Right / Yeah / you know?、短い返答（Plenty. / Such as? / Not yet.）、慣用句（bite off more than you can chew, count me in, stage fright, come out ahead in the long run, stay on track）
+
+**誤答の材料を会話に埋める**
+
+誤答の多くは「会話に出たが役割が違うもの」。設問を決めてから、それに対する候補を会話に置く。
+
+- 時: 元の予定は土曜 → 平日のみに変更 → 相手が木曜休み → 水曜の夜に置いておく（問: いつ置くか）
+- 選択肢: 金利の良い銀行 vs 手数料の少ない銀行、映画 vs ジャズコンサート、2つの授業
+- 評価の対象: 香り・雰囲気は良い、Wi-Fi は速い、サービスが遅い（問: 何が不満か）
+- 否定された原因: 睡眠は十分（Plenty.）→ 食事が原因
+
+**設問**
+
+型の割合（本番19問）: detail 11、次の行動・提案 4、inference 2、attitude 1、言及の目的 1。2問のうち1問は detail、もう1問は次の行動か inference / attitude / 言及の目的にする。会話全体の目的を問う設問（Why does the man talk to the woman?）は出ていない。
+
+| type | 本番の stem |
+| --- | --- |
+| `detail` | What does Dana tell new runners? / When will the man leave the bags out for the woman? / What does Ms. Osei want? / What is the woman's problem? / Why does the man want to join a photography club? / What did the man dislike about the new café? / What makes the woman unwilling to live on Maple Street? / Why doesn't the man believe that kitchenware would be a good gift? / What does the man say he will do this evening? / What will the woman let the man know? |
+| `inference`（次の行動・提案もこれ） | What will the man most likely do next? / What will the woman probably do next? / What is the woman likely to suggest to her roommate? / What can be inferred about the woman's understanding of the cost savings plan? / What does the woman suggest about her job? |
+| `attitude` | What attitude does the man have about an event? |
+| `purpose` | The woman mentions her parents in order to indicate that（stem は "?" なし、選択肢は小文字始まり・ピリオドなし） |
+
+- stem は12語以内。"the man" / "the woman" か第三者の名前で呼ぶ
+- 次の行動は最後の発言から1歩で決まる: "I'll give her a call." → Call a mechanic on Maple Street。"I better do that now."（添付を見る）→ Read an email
+- inference は2つの発言を組み合わせる: 「来週でいい？」→「計画に欠かせない」→ She was unaware of its importance。「仕事が忙しくて本を開けなかった」＋「読書してる」→ It is less busy now than it was in the past
+- 言及の目的: 誘いへの返事として親の来訪を言う → she is not going to see a movie
+
+**選択肢**
+
+- 4つ。A〜D の記号は付けない。2〜9語で、4つの文法形をそろえる:
+  - "To + 動詞": 目的を問う Why（Why does the man want to join…? → To learn more）と tell / suggest to（To take things slowly at first）
+  - "She/He + 動詞" の文: 理由を問う Why（Why doesn't the man believe…? → He believes that Anna may prefer to buy her own.）、say / problem / inference / attitude
+  - 名詞句: What / Which（The speed of service）
+  - "On + 曜日 + 時間帯": When（On Wednesday evening）
+- 書式: 文は大文字始まり・ピリオドあり。句は大文字始まり・ピリオドなし。`purpose` の "in order to indicate that" だけ小文字始まり・ピリオドなし
+- 正解は言い換える: fatigued → lacking energy / colors a bit brighter → A small change to the designs / stage fright → nervous / sent it to Carla → asked a colleague / could be quicker with the service → The speed of service / a high-rise is being built, noise and traffic → The impacts of new construction。次の行動・すると言ったことが答えなら、会話の語をそのまま使ってよい（Read some course reviews / Open an account with Delta Savings / Call a mechanic on Maple Street）
+- 誤答3つの作り方:
+  1. 会話に出たが役割が違うもの（毎問1〜2個）: Thursday morning（相手の休み）、Saturday morning（元の予定）、Greenborough Bank、The cost of rent（安いと言われた）、She is not sleeping well（Plenty と答えた）
+  2. 会話の語を使って意味をずらす: menu → Photos of the dishes on the menu / book → She works for a book publisher
+  3. 場面にありそうだが会話に出ないもの: Take a bus / To stretch well before every run / Apply for a banking job
+- 正解だけ長い・具体的、にしない。`correctIndex` は複数ファイルを通して0〜3に散らす
+- `explanation` は必須。根拠の発言を引用し、目立つ誤答がなぜ違うかを1文で書く
+
+### Announcement / Academic Talk
+
 - Announcement: キャンパス・授業の連絡（ゲスト講演、施設閉鎖、行事）。主目的・言及の理由・聞き手がすべきこと
 - Academic Talk: 授業かポッドキャスト。主題・例の目的・詳細・次に話す内容
 

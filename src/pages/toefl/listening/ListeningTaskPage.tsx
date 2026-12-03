@@ -3,14 +3,16 @@ import {
   type ListeningProblemData,
 } from "../../../components/question/ListeningTaskBase";
 
-/** "Listen to a conversation between a professor and a student." */
+/** "Listen to a conversation between a professor and a student." A man and
+ * a woman get the test's plain "Listen to a conversation." */
 function conversationPrompt({ audioSegments }: ListeningProblemData): string {
   const roles = [
     ...new Set(
       audioSegments.map((s) => s.role).filter((r) => r !== "Narrator"),
     ),
   ];
-  if (roles.length !== 2) return "Listen to a conversation.";
+  if (roles.length !== 2 || roles.includes("Man"))
+    return "Listen to a conversation.";
   const [a, b] = roles.map((r) => {
     const noun = r.toLowerCase();
     return `${/^[aeiou]/.test(noun) ? "an" : "a"} ${noun}`;

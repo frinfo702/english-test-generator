@@ -24,8 +24,8 @@
 | TOEFL Writing: Write Academic Discussion | `public/questions/toefl/writing/discussion/`     | —         | —                   |
 | TOEFL Speaking: Listen and Repeat        | `public/questions/toefl/speaking/listen-repeat/` | —         | —                   |
 | TOEFL Speaking: Take an Interview        | `public/questions/toefl/speaking/interview/`     | —         | —                   |
-| TOEFL Listening: Choose a Response       | `public/questions/toefl/listening/response/`     | 5〜15秒   | 1                   |
-| TOEFL Listening: Conversation            | `public/questions/toefl/listening/conversation/` | 30〜90秒  | 2                   |
+| TOEFL Listening: Choose a Response       | `public/questions/toefl/listening/response/`     | 2〜4秒    | 1                   |
+| TOEFL Listening: Conversation            | `public/questions/toefl/listening/conversation/` | 20〜40秒  | 2                   |
 | TOEFL Listening: Announcement            | `public/questions/toefl/listening/announcement/` | 20〜40秒  | 2〜3                |
 | TOEFL Listening: Academic Talk           | `public/questions/toefl/listening/lecture/`      | 45〜120秒 | 4                   |
 | TOEIC Part 2                             | `public/questions/toeic/part2/`                  | —         | —                   |
@@ -488,114 +488,101 @@ everyday text（実用文）1本に2〜3問の設問を付ける（1ファイル
 
 ## TOEFL Listening: Choose a Response
 
-短い発言（5〜15秒）を聞き、最も適切な応答を3つの中から選ぶ。
-話し手の意図（implied meaning）、トーン、社会的文脈の理解を評価。
-1アイテム＝1問。
+短い発言（4〜10語、約3秒）を聞き、最も適切な応答を4つの中から選ぶ。1ファイル＝1問。
 
 ```json
 {
-  "title": "Listen and Choose a Response — Campus Life",
+  "title": "Listen and Choose a Response — Bridge Repairs",
   "questions": [
     {
       "id": "q1",
-      "context": "Asking for information",
-      "stem": "Excuse me, do you know when the library opens on weekends?",
+      "context": "Asking about duration",
+      "stem": "How long will the repairs on the bridge take?",
       "options": {
-        "A": "Yes, it opens at 10 AM on Saturdays and Sundays.",
-        "B": "The library is closed for renovations.",
-        "C": "I usually study at the coffee shop."
+        "A": "It's about a mile long.",
+        "B": "They haven't even started yet.",
+        "C": "Since last Monday morning.",
+        "D": "The city is paying for all of it."
       },
-      "correct": "A",
-      "explanation": "The speaker is asking for information about weekend hours, so a direct answer is the most appropriate response."
+      "correct": "B",
+      "explanation": "B answers indirectly: nobody can say how long, because the work hasn't begun. A reuses \"long\" for length, and C answers since when."
     }
   ],
   "audioSegments": [
-    {
-      "role": "Student",
-      "text": "Excuse me, do you know when the library opens on weekends?"
-    }
+    { "role": "Man", "text": "How long will the repairs on the bridge take?" }
   ]
 }
 ```
 
 **フィールド仕様:**
 
-- `context`: 状況ラベル（例: "Asking for information", "Expressing concern"）
-- `questions[].options`: オブジェクト形式。**本番は4択（`"A"`〜`"D"`）**。旧データは3択
+- `context`: 状況ラベル（例: "Asking about duration", "Making a suggestion"）。画面には出ない
+- `questions[].options`: オブジェクト形式で `"A"`〜`"D"` の4択。旧データには3択もある
 - `questions[].correct`: アルファベット文字列
-- `audioSegments`: 各設問1セグメント（発言のみ、応答は音声不要）
-- 1ファイル＝1問（`questions` と `audioSegments` は要素1つ）
-- 発話の長さ: 1文、5〜15語（約5秒）。難易度 CEFR A1〜B2
-
-**本番の傾向:**
-
-- 発話は wh-疑問、yes/no 疑問、**否定疑問**（Isn't the post office open today?）、依頼・提案、平叙文（報告・不満・感想）を混ぜる
-- 正解は**間接的な応答**が多い（「わからないけど調べておく」「スケジュールをオンラインで確認しよう」「代わりに〇〇はどう？」）。yes/no で直接答えない正解を半分程度にする
-- distractor の型:
-  - 発話中の語・似た音を繰り返す（bus → "I missed the bus"）
-  - 別の wh に答える（when ↔ where）
-  - wh-疑問に Yes/No で答える
-  - 代名詞・時制のズレ（she/he, will/did）
-  - "Yes" + 矛盾する内容
+- `audioSegments`: 発話1つ（応答は音声にしない）。`role` は `"Man"` / `"Woman"`（旧データは Student / Friend など）
+- 発話は1文、4〜10語。wh-疑問を中心に、否定疑問・yes/no 疑問・提案・平叙文を混ぜる
+- 正解は Yes / No で始めない。4問に3問は間接的な応答、4問に1問は質問で返す
+- 誤答は発話の語の繰り返し、別の wh への答え、wh-疑問への Yes/No など。書き方は `toefl-listening-generator/SKILL.md`
 
 ---
 
 ## TOEFL Listening: Conversation
 
-キャンパス内の短い会話（30〜90秒）を聞き、2問に答える。
-対話理解を評価。会話は Student と Friend/Professor など2名。
+男女2人の短い日常会話（45〜100語）を聞き、2問に答える。
 
 ```json
 {
-  "title": "Office Hours Discussion",
-  "transcript": "Student: Hi Professor Martinez, do you have a moment?\nProfessor: Sure, come in. What can I help you with?",
+  "title": "Bags for the Donation Center",
+  "transcript": "Woman: Are you still taking those bags of old clothes to the donation center on Saturday?\nMan: That was the plan, but they've changed their hours. Donations are weekdays only, nine to five.\nWoman: That's awkward with your job. What about the clothing bins outside the supermarket?\nMan: I tried those last night. They were completely full.\nWoman: Well, I've got Thursday off. I could take them to the center for you.\nMan: Would you? That'd be brilliant. I'll leave them by my front door on Wednesday night.",
   "questions": [
     {
       "id": "q1",
-      "stem": "Why does the student visit the professor?",
+      "stem": "When will the man leave the bags out for the woman?",
       "options": [
-        "To ask about an assignment",
-        "To discuss a grade",
-        "To request a recommendation letter",
-        "To change a class schedule"
-      ],
-      "correctIndex": 0,
-      "type": "purpose",
-      "explanation": "The student says they have a question about the essay assignment."
-    },
-    {
-      "id": "q2",
-      "stem": "What will the student do next?",
-      "options": [
-        "Revise the introduction",
-        "Submit the paper",
-        "Meet with a tutor",
-        "Email the professor"
+        "On Thursday morning",
+        "On Wednesday evening",
+        "On Saturday morning",
+        "On Friday after work"
       ],
       "correctIndex": 1,
       "type": "detail",
-      "explanation": "The professor tells the student to submit the revised version by Friday."
+      "explanation": "He says, \"I'll leave them by my front door on Wednesday night.\" Thursday is the woman's day off, and Saturday was the original plan."
+    },
+    {
+      "id": "q2",
+      "stem": "What can be inferred about the man?",
+      "options": [
+        "He prefers the supermarket bins.",
+        "He works on weekdays.",
+        "He has already given the clothes away.",
+        "He will be away on Thursday."
+      ],
+      "correctIndex": 1,
+      "type": "inference",
+      "explanation": "Donations are now weekdays nine to five, and the woman says that's \"awkward with your job.\" The bins were full, and Thursday is the woman's day off, not his."
     }
   ],
   "audioSegments": [
-    {
-      "role": "Student",
-      "text": "Hi Professor Martinez, do you have a moment?"
-    },
-    { "role": "Professor", "text": "Sure, come in. What can I help you with?" }
+    { "role": "Woman", "text": "Are you still taking those bags of old clothes to the donation center on Saturday?" },
+    { "role": "Man", "text": "That was the plan, but they've changed their hours. Donations are weekdays only, nine to five." },
+    { "role": "Woman", "text": "That's awkward with your job. What about the clothing bins outside the supermarket?" },
+    { "role": "Man", "text": "I tried those last night. They were completely full." },
+    { "role": "Woman", "text": "Well, I've got Thursday off. I could take them to the center for you." },
+    { "role": "Man", "text": "Would you? That'd be brilliant. I'll leave them by my front door on Wednesday night." }
   ]
 }
 ```
 
 **フィールド仕様:**
 
-- `transcript`: 全文文字起こし。50〜110語、5〜9ターン、2名
-- `questions[].type`: `"purpose"` / `"detail"` / `"inference"` / `"attitude"`
-- `options`: 配列形式（4択）
+- `transcript`: 全文文字起こし。45〜100語、3〜7ターン（多くは5〜7）
+- `audioSegments[].role`: `"Man"` と `"Woman"`。声はこの名前の性別で配役される。旧データには Student/Professor などの役割名がある
+- `questions[].type`: `"detail"` / `"inference"`（次の行動・提案を含む）/ `"attitude"` / `"purpose"`（「X に言及したのは〜を示すため」）
+- `options`: 配列形式（4択）。記号なしの短い句で、4つの文法形をそろえる
 - `correctIndex`: 0始まり
-- 1会話あたり2問
-- 場面: キャンパスに限らない日常。家事・用事、職場（空調の修理、プリンターの故障）、読書会、機器選び、友人との予定
-- 設問の型: 暗示された意味、相手の提案、理由、慣用表現の機能（Why does the man say, "…"?）、次の行動
+- 1会話あたり2問。1問は detail
+- 場面: 友人・ルームメイト・同僚の対等な会話。誘い、頼みごと、相談、職場の用件、近況。教授との面談や店員とのやり取りは使わない
+- 誤答は会話に出たが役割が違うもの（別の曜日、却下された選択肢、褒められた点）を毎問1〜2個入れる。書き方は `toefl-listening-generator/SKILL.md`
 
 ---
 

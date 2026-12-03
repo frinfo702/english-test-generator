@@ -191,6 +191,12 @@ export function getInterviewerDisplayName(voiceId: string): string {
 /** Narration is not a person on screen, so it is excluded from casting. */
 export const NARRATOR_ROLE = "Narrator";
 
+/** Roles whose name says the voice's gender. */
+const ROLE_GENDERS: Record<string, VoiceGender> = {
+  Man: "male",
+  Woman: "female",
+};
+
 /**
  * Cast a voice for each role of a listening set, deterministically from the
  * file basename. Roles never share a voice. With `mixedPair`, the first two
@@ -219,6 +225,7 @@ export function assignVoices(
     const idx = speakers.indexOf(role);
     const gender: VoiceGender =
       genders[role] ??
+      ROLE_GENDERS[role] ??
       (mixedPair && idx >= 0 && idx < 2
         ? idx === 0
           ? firstGender

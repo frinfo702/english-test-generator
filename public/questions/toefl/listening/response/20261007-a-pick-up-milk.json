@@ -11,11 +11,11 @@
       "options": {
         "A": "I picked up my sister from school.",
         "B": "The store is on the way to campus.",
-        "C": "Sure. Do we need anything else?",
+        "C": "Do we need anything else while I'm there?",
         "D": "Yes, I drank it this morning."
       },
       "correct": "C",
-      "explanation": "Agreeing and asking if more is needed responds naturally; the first option repeats 'pick up' with a different meaning.",
+      "explanation": "Asking what else to buy shows the speaker will do it; the first option repeats 'pick up' with a different meaning.",
       "speaker": "f4"
     }
   ],

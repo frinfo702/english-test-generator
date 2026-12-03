@@ -12,10 +12,10 @@
         "A": "I went out to the store this morning.",
         "B": "The bread is on the top shelf.",
         "C": "Thank you for buying the bread.",
-        "D": "No problem. I'll make sandwiches with crackers instead."
+        "D": "I'll make sandwiches with crackers instead."
       },
       "correct": "D",
-      "explanation": "Accepting and proposing an alternative fits; thanking for the bread contradicts the news.",
+      "explanation": "Proposing an alternative accepts the news; thanking for the bread contradicts it.",
       "speaker": "m6"
     }
   ],

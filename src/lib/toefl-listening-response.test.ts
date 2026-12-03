@@ -112,6 +112,27 @@ describe("TOEFL Listening: Choose a Response JSON structure", () => {
     );
   });
 
+  // 必須仕様: 発話は1文4〜10語（旧データは13語まで）で、音声と stem が一致する
+  it.each(files)(
+    "%s utterance is 4〜13 words and matches its audio",
+    (file) => {
+      const data = loadJson(file);
+      data.questions.forEach((q, i) => {
+        const words = q.stem.split(/\s+/).filter(Boolean).length;
+        expect(words).toBeGreaterThanOrEqual(4);
+        expect(words).toBeLessThanOrEqual(13);
+        expect(data.audioSegments[i]?.text).toBe(q.stem);
+      });
+    },
+  );
+
+  // 本番の正解は Yes / No / Sure で始まらない（その形は誤答に回す）
+  it.each(files)("%s correct answer doesn't open with Yes/No/Sure", (file) => {
+    for (const q of loadJson(file).questions) {
+      expect(q.options[q.correct]).not.toMatch(/^(Yes|No|Sure)\b/);
+    }
+  });
+
   it.each(files)("%s audio segments have role and text", (file) => {
     const data = loadJson(file);
     for (const seg of data.audioSegments) {

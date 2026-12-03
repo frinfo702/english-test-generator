@@ -11,11 +11,11 @@
       "options": {
         "A": "I closed the window early.",
         "B": "The holiday is in December.",
-        "C": "Yes, at five, so we'd better hurry.",
+        "C": "At five, so we'd better hurry.",
         "D": "No, it's not very close."
       },
       "correct": "C",
-      "explanation": "This confirms the time and draws a conclusion. The others repeat 'closed', 'holiday', and confuse 'closing' with 'close' (near).",
+      "explanation": "Giving the closing time confirms it without saying yes. The others repeat 'closed', 'holiday', and confuse 'closing' with 'close' (near).",
       "speaker": "f4"
     }
   ],

@@ -11,7 +11,7 @@
       "options": {
         "A": "Biology is a hard subject.",
         "B": "I'll take it next year.",
-        "C": "No, I took it over the summer at a community college.",
+        "C": "I took it over the summer at a community college.",
         "D": "He took the bus last year."
       },
       "correct": "C",

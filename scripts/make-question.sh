@@ -204,7 +204,7 @@ TMPL
     {
       "id": "q1",
       "context": "TODO: Situation label (e.g., Asking for information)",
-      "stem": "TODO: Short utterance (5-15 sec reading)",
+      "stem": "TODO: One sentence, 4-10 words",
       "options": {
         "A": "TODO: Response A",
         "B": "TODO: Response B",
@@ -216,7 +216,7 @@ TMPL
     }
   ],
   "audioSegments": [
-    { "role": "Student", "text": "TODO: Speaker line (same as stem)" }
+    { "role": "Man", "text": "TODO: Speaker line (same as stem)" }
   ]
 }
 TMPL
@@ -226,7 +226,7 @@ TMPL
       cat << 'TMPL'
 {
   "title": "TODO: Conversation topic",
-  "transcript": "Student: TODO: First line\nProfessor: TODO: Second line",
+  "transcript": "Man: TODO: First line\nWoman: TODO: Second line",
   "questions": [
     {
       "id": "q1",
@@ -238,7 +238,7 @@ TMPL
         "TODO: Choice D"
       ],
       "correctIndex": 0,
-      "type": "purpose",
+      "type": "detail",
       "explanation": "TODO: Explanation"
     },
     {
@@ -251,13 +251,13 @@ TMPL
         "TODO: Choice D"
       ],
       "correctIndex": 0,
-      "type": "detail",
+      "type": "inference",
       "explanation": "TODO: Explanation"
     }
   ],
   "audioSegments": [
-    { "role": "Student", "text": "TODO: First line" },
-    { "role": "Professor", "text": "TODO: Second line" }
+    { "role": "Man", "text": "TODO: First line" },
+    { "role": "Woman", "text": "TODO: Second line" }
   ]
 }
 TMPL

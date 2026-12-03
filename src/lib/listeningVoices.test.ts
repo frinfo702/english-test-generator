@@ -99,6 +99,9 @@ describe("Conversation: one man and one woman", () => {
       expect(speakers).toHaveLength(2);
       const genders = speakers.map((r) => genderOf(data.voices![r]));
       expect(new Set(genders)).toEqual(new Set(["male", "female"]));
+      if (data.voices!.Man) expect(genderOf(data.voices!.Man)).toBe("male");
+      if (data.voices!.Woman)
+        expect(genderOf(data.voices!.Woman)).toBe("female");
     },
   );
 
@@ -161,6 +164,19 @@ describe("assignVoices", () => {
       expect(
         assignVoices(seed, ["Student", "Professor"], { mixedPair: true }),
       ).toEqual(voices);
+    }
+  });
+
+  it("casts a Man role a male voice and a Woman role a female one", () => {
+    for (const seed of ["001", "002", "003", "042", "100"]) {
+      for (const roles of [
+        ["Man", "Woman"],
+        ["Woman", "Man"],
+      ]) {
+        const voices = assignVoices(seed, roles, { mixedPair: true });
+        expect(genderOf(voices.Man)).toBe("male");
+        expect(genderOf(voices.Woman)).toBe("female");
+      }
     }
   });
 

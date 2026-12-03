@@ -9,13 +9,13 @@
       "context": "Asking for permission",
       "stem": "Is it okay if my cousin sleeps on our couch Friday?",
       "options": {
-        "A": "Sure, but I have friends over that evening.",
+        "A": "I have friends over that evening, though.",
         "B": "My cousin lives in Texas.",
         "C": "I slept well last Friday.",
         "D": "The couch is new."
       },
       "correct": "A",
-      "explanation": "Agreeing with a note about plans is natural. The others reuse 'cousin', 'sleep', and 'couch'.",
+      "explanation": "Pointing out a clash with plans is a natural, indirect reply. The others reuse 'cousin', 'sleep', and 'couch'.",
       "speaker": "m5"
     }
   ],

@@ -127,6 +127,24 @@ describe("TOEFL Listening: Conversation JSON structure", () => {
     }
   });
 
+  // 必須仕様: 2人で45〜100語（旧データは63語〜）、3〜7ターン（旧データは8まで）
+  it.each(files)(
+    "%s is a 2-person talk of 45〜100 words, 3〜8 turns",
+    (file) => {
+      const segs = loadJson(file).audioSegments;
+      const words = segs
+        .map((s) => s.text)
+        .join(" ")
+        .split(/\s+/)
+        .filter(Boolean).length;
+      expect(words).toBeGreaterThanOrEqual(45);
+      expect(words).toBeLessThanOrEqual(100);
+      expect(segs.length).toBeGreaterThanOrEqual(3);
+      expect(segs.length).toBeLessThanOrEqual(8);
+      expect(new Set(segs.map((s) => s.role)).size).toBe(2);
+    },
+  );
+
   // Question types should be diverse - at least 2 different types across a file
   it.each(files)("%s uses at least 2 different question types", (file) => {
     const data = loadJson(file);
