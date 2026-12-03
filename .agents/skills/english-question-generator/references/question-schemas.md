@@ -85,7 +85,7 @@ everyday text（実用文）1本に2〜3問の設問を付ける（1ファイル
 **フィールド仕様:**
 
 - 1ファイル = 1テキスト（`texts` は要素1つ）。アプリ側で2本を組み合わせてモジュールにする
-- `textType`: 本番で確認できたのは notice / social media post / email（予約確認・案内・招待）/ sign / menu。ほかに schedule, advertisement, text message, webpage, form, receipt など
+- `textType`: 実問題21問では email が約6割、message exchange / live chat が約2割、advertisement・news article・tips が残り。ほかに notice, social media post, sign, menu, schedule, form, receipt も使える。画面上部の「Read an email.」などの指示文は `layout` と `textType` から作られる
 - `layout`（表示レイアウト。省略時は `textType` から推定）:
   - `"email"`: `content` を `From:` / `To:` / `Subject:` 行 → 空行 → 本文 の形で書く。ヘッダーが枠付きボックスで表示される
   - `"chat"`: スマホ画面の吹き出し。`content` の代わりに `messages: [{ "sender", "time", "text" }]`（2〜3人、最初の発言者が右寄せ）
@@ -96,8 +96,8 @@ everyday text（実用文）1本に2〜3問の設問を付ける（1ファイル
 - `type`（設問種別）: `"factual"` / `"inference"` / `"purpose"` / `"vocabulary"`
 - `correctIndex`: 0始まり（A=0, B=1, C=2, D=3）
 - **長さと設問数は対で決める（本番準拠）**:
-  - 短いテキスト 40〜80語 → 2問
-  - 長いテキスト 100〜150語 → 3問
+  - 短いテキスト 30〜70語 → 2問
+  - 長いテキスト 100〜180語 → 3問
   - 1モジュール = 短1本 + 長1本 = 5問
 - 難易度: CEFR A2〜B2 が中心（spec 上は A1〜C1）。語彙は日常語。難しさは「読み取り方」で出す
 - 選択肢は4択

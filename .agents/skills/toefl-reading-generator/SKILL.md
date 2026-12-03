@@ -19,7 +19,7 @@ description: >
 | タスク                | 保存先                                           | パッセージの長さ | 設問数                       |
 | --------------------- | ------------------------------------------------ | ---------------- | ---------------------------- |
 | Complete the Words    | `public/questions/toefl/reading/complete-words/` | 65-100 words     | 1パッセージにつき10 blanks   |
-| Read in Daily Life    | `public/questions/toefl/reading/daily-life/`     | 40-150 words     | 1 text × 2〜3 questions      |
+| Read in Daily Life    | `public/questions/toefl/reading/daily-life/`     | 30-180 words     | 1 text × 2〜3 questions      |
 | Read Academic Passage | `public/questions/toefl/reading/academic/`       | 160-250 words    | 1 passage × 5 questions      |
 
 ## 本番との差を生まないための指針
@@ -48,11 +48,41 @@ description: >
 
 ### Read in Daily Life
 
-- 1本ずつ作る。短い（40〜80語・2問）か長い（100〜150語・3問）のどちらかに寄せる
-- 本番らしい素材: 掲示（ペーパーレス化・施設閉鎖）、SNS投稿（イベント告知）、予約確認メール、販促・招待メール、標識、メニュー
-- 設問の型: 主目的（What is the main purpose of…?）、詳細（いつ・何を持参・どう申し込む）、読み手や関係についての推論、発信者の特定（What type of business most likely…?）
-- distractor は本文の語を別の役割で再利用する（ペーパーレス化の掲示なのに "a paper supplier"、本文中の別の日付など）
-- 語彙は日常語。難しさは推論・目的把握で出し、難語では出さない
+実問題21問の観察に基づく。
+
+**テキスト**
+
+- 1本ずつ作る。短い（30〜70語・2問）か長い（100〜180語・3問）のどちらかに寄せる。語数は From / To / Subject 行と署名を含めた全部で数える（テストと同じ）。短い方は3〜4文で用件が1つ、長い方は用件1つに条件・期限・手順・例外が付く
+- 種類の割合: **email が約6割**、message exchange / live chat が約2割、残りが advertisement・ニュース記事・ヒント集（tips）。迷ったら email にする
+- **email**: `Subject:` 行だけのことが多い（社内一斉連絡は From / To / Subject）。「Dear Ms. Chen,」→ 本文 → 「Regards, / Best, / Best regards,」→ 差出人のフルネーム。用件は予約・登録・配送の確認、休暇承認、メンテナンスや閉鎖の連絡、イベントのリマインダー、友人への予定変更。仕事と生活の半々
+- **message exchange / live chat**: 2〜3人、4〜7発言、各発言1〜3文。名前と時刻（9:05 A.M.）か役職名（Marketing Manager / Sales Director）。誰かが問題を出し、別の人が情報を足し、最後に誰が何をするかが決まる（担当を分ける、妥協案、確認して折り返す）
+- **advertisement**: 見出し1行＋短い行3〜4本（開始日、対象・レベル、時間帯、申込期限と URL）。`notice` レイアウト
+- **ニュース記事**: 見出し、媒体名と日付（The Riverside Gazette, May 12）、5〜8文。何が変わるか → 理由 → 関係者の発言の引用 → 費用・人手の出どころ → 付随する変更。`document` レイアウト
+- **tips**: 見出し＋命令文4行（Avoid … / Keep … / Finish … / Turn off …）。それぞれに時刻・数値が付く
+- 具体値を必ず入れる: 曜日付きの日付（Thursday, September 21）、時刻（7:00 P.M.）、期間（July 14 through July 25）、住所、金額（$40.00 per hour）、人数（a party of ten）。名前は国際的に混ぜる（Adeyemi, Al-Hassan, Petrova, Nakamura, Ahmed）
+- 語彙は日常語〜ビジネスの定型句（kindly verify, at no extra charge, bring into compliance, feel free to reach out）。難しさは読み取り方で出す
+
+**設問**
+
+21問の内訳: detail 11、inference 7、purpose 2、vocabulary 1。「What type of business …?」のような発信者当ては出ていない。
+
+- **detail（`factual`）**: What will Mr. Park do during …? / Where are … being distributed? / What must employees do to …? / What information does the email ask … to provide? / What additional service …?
+  - 正解は本文の言い換え（comfortable clothing → Easy-fitting attire、part-time hires → part-time workers）
+  - **誤答3つは、同じテキストにある別の本当の情報を、違う人・違う目的・違う時に結び付けたもの**にする。これが一番多い型。例: 休暇の代理を問われて、本人の仕事（Complete the project reports）、差出人（Report to Sophie Laurent）、休暇の最終日（Work through July 25）。許可証の受け取り場所を問われて、来客用の受付（the front desk near the east entrance）、登録の手段（the employee portal）、差出人の机
+  - 短いテキストで別の本当の情報が3つ足りないときは、足りない分だけ本文の語を使ったもっともらしい作り話でよい（本文に根拠がないことが確かめられるもの）
+  - 「forgot to mention」型: 正解は I forgot to mention … の直後。誤答に **As you know, …** で示した既知の情報を入れる
+- **inference（`inference`）**: What is implied / indicated / suggested about X? / What can be inferred about X? / What may Ms. Lee have trouble doing? / It can be inferred that Mr. Lopez's apartment …（文を完成させる形。選択肢は小文字で始まる述部）
+  - 正解は本文の1か所から**1歩だけ**進めた結論: available online → 添付されていない、parking may be limited → 駐車に困るかもしれない、bring your unit into compliance → 今は基準を満たしていない、IT usually takes a week + 予備のモニターがある → IT では間に合わない、that café you mentioned → 以前に店の話をした
+  - 誤答は、本文に出た人や物を使うが根拠がないもの（差出人が書いた、任意である）、本文と矛盾するもの（予備のモニターがない）、もっともらしい一般論（すべての申請に上司の承認が要る）
+  - chat では、複数の発言を合わせて初めてわかる問いを1問入れる（誰が何を担当し、そのあと一緒に何をするか）。根拠が2発言にまたがっても、推論は1歩にとどめる
+  - chat の発言引用型: At 4:13 P.M., what does Mr. Tanaka imply when he writes, "…"? 引用は代名詞や省略を含む短い一言にし、前の発言を読まないと意味が決まらないようにする
+- **purpose（`purpose`）**: What is the main purpose of the email? 正解は件名と第1文から決まる（To confirm a change of address）。誤答は本文の後半の語を別の働きにすり替える（enjoy your new laptop → To recommend a product、seminar on marketing → To announce a seminar）
+- **vocabulary（`vocabulary`）**: The word "X" in the passage is closest in meaning to。つなぎ語も出る（Moreover → Furthermore。誤答は Finally / Otherwise / However）
+
+**選択肢**
+
+- 短い句で、4つの文型をそろえる（全部 By + -ing、全部 To + 動詞、全部 That she …、全部名詞句）。文末のピリオドは付けても付けなくてもよいが、4つでそろえる
+- 正解の位置を問題ごとに散らす
 
 ### Read an Academic Passage
 
@@ -94,7 +124,9 @@ description: >
 - [ ] Complete the Words: items は `fill-blanks.py` の出力のまま（手で直していない）／最後の文に空欄がない
 - [ ] Complete the Words: hint から考えられる別の語を各空欄で1つ以上挙げ、文法・文脈で排除できる。2つ以上の正解が残る空欄がない
 - [ ] Complete the Words: 易・難のどちらを狙ったかが、機能語の数と語彙レベルに出ている
-- [ ] Daily Life: 語数と設問数の組（40〜80語→2問、100〜150語→3問）が合っている
+- [ ] Daily Life: 語数と設問数の組（30〜70語→2問、100〜180語→3問）が合っている
+- [ ] Daily Life: detail の誤答3つが、どれも同じテキストにある別の情報になっている
+- [ ] Daily Life: inference の正解が、本文の1か所から1歩で言える
 - [ ] Academic: mainIdea がない／5問で4種類以上／本文の順に並んでいる
 - [ ] Academic: vocabulary の誤答3つが、どれもその文に入れて意味が通る
 - [ ] Academic: insertSentence の挿入文が指す語句が、正解の ■ の直前の文にしかない

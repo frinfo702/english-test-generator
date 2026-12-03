@@ -15,9 +15,9 @@ const QUESTION_DIR = path.resolve(
 
 const VALID_QUESTION_TYPES = ["factual", "inference", "purpose", "vocabulary"];
 
-// 必須仕様: 各テキスト15〜150語
+// 必須仕様: 各テキスト15〜180語（From/To/Subject 行と署名も数える）
 const MIN_TEXT_WORDS = 15;
-const MAX_TEXT_WORDS = 150;
+const MAX_TEXT_WORDS = 180;
 
 function getQuestionFiles(): string[] {
   return fs
@@ -149,7 +149,7 @@ describe("TOEFL Reading: Daily Life JSON structure", () => {
   // ─── 単語数・設問数の範囲検証 ───
 
   it.each(files)(
-    "%s each text is within word count range (15〜150 words)",
+    "%s each text is within word count range (15〜180 words)",
     (file) => {
       const data = loadJson(file);
       for (const text of data.texts) {
@@ -168,7 +168,7 @@ describe("TOEFL Reading: Daily Life JSON structure", () => {
     }
   });
 
-  it("all files combined have texts within word count range (15〜150 words)", () => {
+  it("all files combined have texts within word count range (15〜180 words)", () => {
     for (const file of files) {
       const data = loadJson(file);
       for (const text of data.texts) {
