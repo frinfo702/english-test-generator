@@ -3,6 +3,7 @@
     "Speaker": "luna"
   },
   "title": "Writing Center Hours",
+  "setting": "on the campus radio",
   "transcript": "Hi everyone, I want to let you know about some changes at the writing center. Starting next week, we'll be open on Sunday afternoons, which students have been asking about for a long time. At the same time, Friday hours will end at three instead of five. Tutoring sessions still last thirty minutes. Appointments are strongly recommended, but we'll take walk-ins whenever a tutor is free.",
   "questions": [
     {
@@ -15,17 +16,17 @@
         "To announce that Sunday hours are canceled"
       ],
       "correctIndex": 1,
-      "type": "inference",
+      "type": "purpose",
       "explanation": "Sunday hours are being added because students have been asking for them."
     },
     {
       "id": "q2",
       "stem": "What is said about walk-in students?",
       "options": [
-        "They must wait until Sunday",
-        "They are no longer accepted",
-        "They will be seen if a tutor is available",
-        "They can only stay for fifteen minutes"
+        "They must wait until Sunday.",
+        "They are no longer accepted.",
+        "They will be seen if a tutor is available.",
+        "They can only stay for fifteen minutes."
       ],
       "correctIndex": 2,
       "type": "detail",

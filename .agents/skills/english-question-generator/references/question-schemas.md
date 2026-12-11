@@ -26,7 +26,7 @@
 | TOEFL Speaking: Take an Interview        | `public/questions/toefl/speaking/interview/`     | —         | —                   |
 | TOEFL Listening: Choose a Response       | `public/questions/toefl/listening/response/`     | 2〜4秒    | 1                   |
 | TOEFL Listening: Conversation            | `public/questions/toefl/listening/conversation/` | 20〜40秒  | 2                   |
-| TOEFL Listening: Announcement            | `public/questions/toefl/listening/announcement/` | 20〜40秒  | 2〜3                |
+| TOEFL Listening: Announcement            | `public/questions/toefl/listening/announcement/` | 20〜40秒  | 2                   |
 | TOEFL Listening: Academic Talk           | `public/questions/toefl/listening/lecture/`      | 45〜120秒 | 4                   |
 | TOEIC Part 2                             | `public/questions/toeic/part2/`                  | —         | —                   |
 | TOEIC Part 3                             | `public/questions/toeic/part3/`                  | —         | —                   |
@@ -588,40 +588,46 @@ everyday text（実用文）1本に2〜3問の設問を付ける（1ファイル
 
 ## TOEFL Listening: Announcement
 
-構内アナウンスや案内（20〜40秒）を聞き、2〜3問に答える。
-詳細情報の保持を評価。Speaker 1名。
+構内アナウンスや教員からの連絡（55〜85語）を聞き、2問に答える。Speaker 1名。
+導入文は場所を言う（"Listen to an announcement on the campus radio."）。
 
 ```json
 {
-  "title": "Library Renovation Notice",
-  "transcript": "Attention students. The main library will be closed for renovation from March 15 to March 22. The science library on north campus will remain open with extended hours.",
+  "title": "Global Food Night",
+  "setting": "on the campus radio",
+  "transcript": "Attention students! This Saturday, the International Student Association is hosting Global Food Night in the Student Union ballroom from six to nine p.m. Student cooks will serve dishes from more than twenty countries, and there will be live music and a dance performance. Tickets are five dollars at the door, but they're free if you bring a canned food item for the campus food pantry. Come hungry, and bring your friends!",
   "questions": [
     {
       "id": "q1",
-      "stem": "How long will the main library be closed?",
-      "options": ["One day", "One week", "Two weeks", "One month"],
-      "correctIndex": 1,
+      "stem": "According to the speaker, how can students get in for free?",
+      "options": [
+        "Arrive before six p.m.",
+        "Volunteer as a student cook",
+        "Donate food to a campus pantry",
+        "Join the International Student Association"
+      ],
+      "correctIndex": 2,
       "type": "detail",
-      "explanation": "The announcement states the closure is from March 15 to March 22."
+      "explanation": "Tickets are \"free if you bring a canned food item for the campus food pantry,\" so giving food to the pantry is the way in."
     },
     {
       "id": "q2",
-      "stem": "What will happen to the science library during the closure?",
+      "stem": "What can be inferred about students who do not bring a canned food item?",
       "options": [
-        "It will close at the regular time",
-        "It will remain open with extended hours",
-        "It will also undergo renovation",
-        "It will move to a temporary location"
+        "They cannot watch the dance performance.",
+        "They will have to pay to get in.",
+        "They will be asked to cook a dish.",
+        "They must buy tickets in advance."
       ],
       "correctIndex": 1,
-      "type": "detail",
-      "explanation": "The science library will remain open with extended hours."
+      "type": "inference",
+      "explanation": "Tickets cost \"five dollars at the door\" unless you bring a can, so students who arrive without one will have to pay to enter."
     }
   ],
   "audioSegments": [
     {
       "role": "Speaker",
-      "text": "Attention students. The main library will be closed for renovation from March 15 to March 22. The science library on north campus will remain open with extended hours."
+      "text": "Attention students! This Saturday, the International Student Association is hosting Global Food Night in the Student Union ballroom from six to nine p.m. Student cooks will serve dishes from more than twenty countries, and there will be live music and a dance performance. Tickets are five dollars at the door, but they're free if you bring a canned food item for the campus food pantry. Come hungry, and bring your friends!"
     }
   ]
 }
@@ -629,13 +635,13 @@ everyday text（実用文）1本に2〜3問の設問を付ける（1ファイル
 
 **フィールド仕様:**
 
-- `transcript`: 全文文字起こし。50〜80語、1名
-- `questions[].type`: `"detail"` / `"inference"` / `"vocabulary"`
-- `options`: 配列形式（4択）
+- `setting`: 聞く場所。"in a classroom" / "on the campus radio" / "at a student club meeting" / "in an auditorium" / "at a school event" のように前置詞から書き、ピリオドなし
+- `transcript`: 全文文字起こし。55〜85語、4〜7文、1名（`audioSegments` と同じ文）
+- `questions[].type`: `"detail"` / `"inference"` / `"mainIdea"` / `"purpose"`（本番10問は 6 / 2 / 1 / 1）
+- `options`: 配列形式（4択）。文はピリオドあり、句はなし。1問の4つはそろえる
 - `correctIndex`: 0始まり
-- 1アナウンスあたり **2問**
-- 場面: キャンパス・授業内（ゲスト講演、ラウンジ閉鎖、春祭り、授業の変更）が中心。図書館・交通・博物館・店舗も可
-- 設問の型: 主目的、ある情報がなぜ述べられたか、聞き手がすべきこと
+- 1アナウンスあたり **2問**。1問は detail
+- 場面: 教員の連絡（提出物、採点、オフィスアワー）、キャンパスラジオの行事宣伝・方針の連絡、クラブの集まり、開演前のお願い、式典のあいさつ。書き方は `toefl-listening-generator/SKILL.md`
 
 ---
 

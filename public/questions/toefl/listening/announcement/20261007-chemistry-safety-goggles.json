@@ -3,6 +3,7 @@
     "Speaker": "ara"
   },
   "title": "Lab Safety Reminder",
+  "setting": "in a chemistry lab",
   "transcript": "Before we start today, a quick safety note. Several people came to lab last week without goggles, and we had to send them home. Starting today, if you forget yours, you can borrow a pair from the cabinet by the door, but you'll have to sign them out and return them at the end of class. Also, please tie back long hair. It's one of the most common causes of accidents.",
   "questions": [
     {
@@ -15,7 +16,7 @@
         "To ask students to buy new goggles"
       ],
       "correctIndex": 1,
-      "type": "inference",
+      "type": "mainIdea",
       "explanation": "The speaker explains that students can now borrow goggles but must sign them out."
     },
     {

@@ -3,6 +3,7 @@
     "Speaker": "liora"
   },
   "title": "Dining Hall Survey",
+  "setting": "in a dining hall",
   "transcript": "Hi everyone, quick announcement from dining services. We're planning next semester's menu, and we'd like to hear from you. There's a short survey on the campus app, and it takes about five minutes. Everyone who finishes it by the end of the month gets a coupon for a free smoothie at the café. Last year, the survey is how we added the vegetarian station, so your answers really do make a difference.",
   "questions": [
     {
@@ -28,7 +29,7 @@
         "To compare this year's menu with last year's"
       ],
       "correctIndex": 1,
-      "type": "inference",
+      "type": "purpose",
       "explanation": "The vegetarian station was added because of last year's survey, showing that answers matter."
     }
   ],

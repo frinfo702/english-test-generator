@@ -31,6 +31,7 @@ interface AudioSegment {
 
 interface AnnouncementData {
   title: string;
+  setting?: string;
   transcript: string;
   questions: AnnouncementQuestion[];
   audioSegments: AudioSegment[];
@@ -117,6 +118,32 @@ describe("TOEFL Listening: Announcement JSON structure", () => {
       expect(q).toHaveProperty("explanation");
       expect(typeof q.explanation).toBe("string");
       expect(q.explanation.trim()).not.toBe("");
+    }
+  });
+
+  // 本番は "Listen to an announcement in a classroom." のように場所を言う
+  it.each(files)('%s says where it is heard ("in a classroom")', (file) => {
+    const { setting } = loadJson(file);
+    expect(setting).toMatch(/^(in|on|at) (a|an|the) [a-z]/);
+    expect(setting).not.toMatch(/\.$/);
+  });
+
+  // 本番10問は57〜83語
+  it.each(files)("%s runs 55〜85 words", (file) => {
+    const words = loadJson(file)
+      .audioSegments.map((s) => s.text)
+      .join(" ")
+      .split(/\s+/)
+      .filter(Boolean).length;
+    expect(words).toBeGreaterThanOrEqual(55);
+    expect(words).toBeLessThanOrEqual(85);
+  });
+
+  // 文の選択肢はピリオドあり、句はなし。1問の4つはそろえる
+  it.each(files)("%s punctuates the four options alike", (file) => {
+    for (const q of loadJson(file).questions) {
+      const ends = new Set(q.options.map((o) => o.endsWith(".")));
+      expect(ends.size).toBe(1);
     }
   });
 

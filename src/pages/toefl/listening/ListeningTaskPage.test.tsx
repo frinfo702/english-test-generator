@@ -6,10 +6,13 @@ import {
   LecturePage,
 } from "./ListeningTaskPage";
 
+let lastProps: Record<string, unknown> = {};
+
 vi.mock("../../../components/question/ListeningTaskBase", () => ({
-  ListeningTaskBase: (props: Record<string, unknown>) => (
-    <div data-testid="listening-task-base">{JSON.stringify(props)}</div>
-  ),
+  ListeningTaskBase: (props: Record<string, unknown>) => {
+    lastProps = props;
+    return <div data-testid="listening-task-base">{JSON.stringify(props)}</div>;
+  },
 }));
 
 describe("ListeningTaskPage wrappers", () => {
@@ -31,5 +34,15 @@ describe("ListeningTaskPage wrappers", () => {
     expect(screen.getByTestId("listening-task-base").textContent).toContain(
       '"taskId":"toefl/listening/announcement"',
     );
+  });
+
+  it("says where an announcement is heard, as the test does", () => {
+    render(<AnnouncementPage />);
+    const prompt = lastProps.listenPrompt as (data: object) => string;
+    const base = { title: "t", audioSegments: [] };
+    expect(prompt({ ...base, setting: "in a classroom" })).toBe(
+      "Listen to an announcement in a classroom.",
+    );
+    expect(prompt(base)).toBe("Listen to an announcement.");
   });
 });

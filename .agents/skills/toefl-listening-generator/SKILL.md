@@ -22,7 +22,7 @@ description: >
 | ----------------- | --------- | ------------------- | ------------------ |
 | Choose a Response | 2〜4秒（4〜10語）      | 1問（4択）          | 実用的な応答理解   |
 | Conversation      | 45〜100語・3〜7ターン  | 2問                 | 対話理解           |
-| Announcement      | 50〜80語               | 2問                 | 目的・指示の把握   |
+| Announcement      | 55〜85語・4〜7文       | 2問                 | 詳細・条件の把握   |
 | Academic Talk     | 150〜230語             | 4問                 | 講義理解・構造把握 |
 
 ## 各タスクの保存先
@@ -142,9 +142,64 @@ Yes / No / Sure 始まりの誤答はどの発話型にも使える（否定疑�
 - 正解だけ長い・具体的、にしない。`correctIndex` は複数ファイルを通して0〜3に散らす
 - `explanation` は必須。根拠の発言を引用し、目立つ誤答がなぜ違うかを1文で書く
 
-### Announcement / Academic Talk
+### Announcement
 
-- Announcement: キャンパス・授業の連絡（ゲスト講演、施設閉鎖、行事）。主目的・言及の理由・聞き手がすべきこと
+本番10問（アナウンス＋設問）から抜き出した形。
+
+**場面と話し手（`setting`）**
+
+- 導入文は場所を言う: Listen to an announcement in a classroom. / on the campus radio station. / at a student club meeting. / in an auditorium. / at a school event.。`setting` に "in a classroom" のように前置詞から書く（ピリオドなし）。画面に "Listen to an announcement {setting}." と出る
+- 本番10問の内訳: 教室で教員が 3（提出物の構成、グループ課題の採点変更、オフィスアワー）、キャンパスラジオ 4（連絡先の確認、アーカイブの公開、ジャズコンサート、レクリエーションセンター開館）、クラブの集まり 1、講堂で劇の開演前 1、表彰の夕食会 1
+- 閉鎖・変更の連絡だけに寄せない。**行事の宣伝**（オープンハウス、コンサート、開館）と**教員からの連絡**を多めに、方針・規則・マナーのお願いも混ぜる
+- 話し手は1人。男女半々。話し手が誰かは名乗らせず、言葉づかいから分かるようにしてよい（My fellow actors and I → 俳優、my office hours → 教員）
+
+**長さと流れ**
+
+- 55〜85語、4〜7文（本番は57〜83語）。語数は `audioSegments` の text を空白で区切って数える（テストと同じ）
+- 1文目で用件を言う。出だし: Attention students. / Hey everyone, quick heads up about… / Welcome, everyone! Just a quick reminder that… / Good afternoon, students! / Good evening, everyone, and thank you for joining us at… / I'd like to let you know about… / I want to make sure everyone is aware that…
+- 2〜4文目で詳細: 曜日と時刻（this Thursday between 1 and 5 P.M. / six p.m. to ten p.m.）、場所（room 305, the Student Union）、**3〜4項目の列挙**（introduction, methodology, results, and discussion / tacos, burgers, and vegetarian options / your courses, food services, and campus events）
+- 後半に**条件・例外・理由・使い道を1つ**: but you must present your student ID / If these hours don't work for you, please email me / This change is because… / Proceeds from food sales will benefit… / For that same reason, …。設問の多くはここから出る
+- 締めは呼びかけか念押し: Come hungry and support a great cause! / We hope to see many of you there. / So now, sit back and enjoy the performance! / Late submissions will not be accepted.
+- 宣伝やあいさつは感嘆符を使う（本番10問中6問に "!"）。数字は時刻を語で書くことが多い（six p.m.）、部屋番号は数字（Room 305）
+
+**設問**
+
+型の割合（本番10問）: detail 6、inference 2、mainIdea 1、purpose 1。2問のうち1問は detail、もう1問は inference / mainIdea / purpose から選ぶ。"Why does the speaker mention…?" を毎回入れない。
+
+| type | 本番の stem |
+| --- | --- |
+| `detail` | Which section must be included in the midterm project? / What significant change has been made to the grading of group projects? / According to the speaker, how can students win a gift card? / Where will the next club meeting be held? / What does the professor say about her availability outside the scheduled office hours? / Why are students encouraged to buy food? |
+| `inference` | Who most likely is the speaker? / What can be inferred about the recreation center? |
+| `mainIdea` | What is the main topic of the announcement? |
+| `purpose` | Why does the speaker say, "Thank you for your support"? |
+
+- 話し手は "the speaker"、教室なら "the professor"。"her" / "his" を使うなら `voices` の声の性別と合わせる
+- detail の根拠は後半の条件・理由・使い道に置くことが多い（使い道 → Why are students encouraged to buy food?、条件 → availability outside office hours）
+- 変化を問う（What … change …?）ときは、元のやり方・変更の理由・ついでの申し出を誤答に回す
+- inference は1つの条件から1歩: 学生証を見せる → Only enrolled students have access.。"Who most likely is the speaker?" は自分を指す言葉（My fellow actors and I）が根拠
+- purpose は引用した一言の直前の文が根拠: Because of your support, our athletes now train at… → The audience donated funds for training facilities.
+
+**選択肢**
+
+- 4つ。A〜D の記号は付けない。設問の形に合わせて4つの文法形をそろえる:
+  - 名詞句: Which / What（Methodology / Verification of student information / Individual grades based on contributions）
+  - 前置詞句: Where（In Room 305 / In the library）
+  - 動詞の原形: how can students…?（Participate in a scavenger hunt / Volunteer at the event）
+  - "To + 動詞": Why（To raise money for an organization）
+  - 文: say about / inferred / Why does the speaker say（She can arrange appointments outside the scheduled hours. / Only enrolled students have access. / The audience donated funds for training facilities.）
+- 書式: 文は大文字始まり・ピリオドあり。句は大文字始まり・ピリオドなし。1問の4つはそろえる（テストで確認）
+- 正解は言い換えることが多い: verify their contact information → Verification of student information / email me to schedule an appointment → arrange appointments / benefit the Hunger Relief Fund → raise money for an organization / contributed to our program … train at … athletic centers → donated funds for training facilities。列挙の1項目や場所を問う設問は、音声の語のまま（Methodology / In Room 305）
+- 誤答3つの作り方（本番30個の内訳はおよそ 音声の語を使う 13・言われていないが場面にありそう 14・矛盾 3）:
+  1. 音声に出たが役割が違うもの: 例として挙がった項目（courses, campus events → 主題ではない）、元のやり方（Group grades）、変更の理由（equal contributions）、ついでの申し出（meetings with the professor）、別の行事の場所（Student Union → 会合の場所ではない）、時の読み違え（開館日の Saturday → It is only open on Saturdays.）
+  2. 音声の語を使って意味をずらす: flash photography → A professional photographer / email → She checks her email messages only one or two times each week.
+  3. 場面にありそうだが言われていないもの: 論文の Abstract / Literature review、会合の場所の library、Volunteer at the event / Be among the first to arrive / Donate to the archive、To support local restaurants
+  4. 音声と矛盾するもの（時々）: free → There is a small fee for all students. / grand opening, newly renovated → It is still under construction.
+  5. 数字の入れ替え（時々）: Room 305 → In Room 604
+- 正解だけ長い・具体的、にしない。`correctIndex` は複数ファイルを通して0〜3に散らす（本番10問は A3・B1・C4・D2）
+- `explanation` は必須。根拠の一文を短く引用し、役割の違う誤答がなぜ違うかを1文で書く
+
+### Academic Talk
+
 - Academic Talk: 授業かポッドキャスト。主題・例の目的・詳細・次に話す内容
 
 ## 注意

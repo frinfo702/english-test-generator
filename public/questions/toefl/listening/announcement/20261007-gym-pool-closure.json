@@ -3,16 +3,17 @@
     "Speaker": "carina"
   },
   "title": "Recreation Center Pool",
+  "setting": "at the recreation center",
   "transcript": "Hi, everyone, this is an update from the recreation center. The indoor pool will be closed for the next ten days so that the water filters can be replaced. During that time, the outdoor pool will open an hour earlier, at six a.m., for lap swimming only. Swim lessons are postponed, and instructors will email participants with new dates. The gym and fitness rooms are not affected.",
   "questions": [
     {
       "id": "q1",
       "stem": "What will happen to swim lessons during the closure?",
       "options": [
-        "They will move to the outdoor pool",
-        "They will be canceled for the semester",
-        "They will be held in the gym",
-        "They will be rescheduled for later dates"
+        "They will move to the outdoor pool.",
+        "They will be canceled for the semester.",
+        "They will be held in the gym.",
+        "They will be rescheduled for later dates."
       ],
       "correctIndex": 3,
       "type": "detail",
@@ -28,7 +29,7 @@
         "To explain how water filters work"
       ],
       "correctIndex": 2,
-      "type": "inference",
+      "type": "mainIdea",
       "explanation": "The speaker explains that the indoor pool will be closed for ten days and what alternatives exist."
     }
   ],

@@ -3,16 +3,17 @@
     "Speaker": "ursa"
   },
   "title": "Midterm Room Change",
+  "setting": "in a classroom",
   "transcript": "Attention, students in Economics 101. Thursday's midterm will not be held in our usual classroom. Because of the class size, we'll be splitting into two rooms. If your last name begins with A through L, go to Room 140 in Baker Hall. M through Z, stay here in Room 305. Please bring your student ID, since we'll be checking it at the door. Calculators are allowed, but phones are not.",
   "questions": [
     {
       "id": "q1",
       "stem": "Why will the midterm be held in two rooms?",
       "options": [
-        "The usual classroom is being repaired",
-        "The class is too large for one room",
-        "Some students need extra time",
-        "The exam has two different versions"
+        "The usual classroom is being repaired.",
+        "The class is too large for one room.",
+        "Some students need extra time.",
+        "The exam has two different versions."
       ],
       "correctIndex": 1,
       "type": "detail",

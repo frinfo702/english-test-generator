@@ -3,6 +3,7 @@
     "Speaker": "lux"
   },
   "title": "Guest Lecture Moved",
+  "setting": "in a classroom",
   "transcript": "Hi everyone, quick reminder about tomorrow's guest lecture. Dr. Amara Okafor from the city planning office is still coming, but we've moved the talk from Room 210 to the Hartley Auditorium, since more than a hundred people signed up. It starts at four, not three thirty, so she can finish a meeting downtown first. Please bring your questions about public transit design. She's saving the last twenty minutes for discussion.",
   "questions": [
     {
@@ -15,7 +16,7 @@
         "To cancel a meeting with the city planning office"
       ],
       "correctIndex": 1,
-      "type": "inference",
+      "type": "mainIdea",
       "explanation": "The speaker says the talk has moved to Hartley Auditorium and now starts at four."
     },
     {
@@ -28,7 +29,7 @@
         "To praise the guest speaker's reputation"
       ],
       "correctIndex": 0,
-      "type": "inference",
+      "type": "purpose",
       "explanation": "The talk moved to the auditorium because so many people signed up."
     }
   ],

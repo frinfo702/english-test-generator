@@ -3,16 +3,17 @@
     "Speaker": "celeste"
   },
   "title": "Study Lounge Closure",
+  "setting": "in a dormitory",
   "transcript": "Good afternoon, residents. The second-floor study lounge in Maple Hall will be closed this Thursday and Friday while the carpet is replaced. The work is noisy, so we'd also suggest avoiding the rooms nearest the lounge during the day if you need to concentrate. The quiet room on the first floor will stay open twenty-four hours. Please remove any books or belongings from the lounge by Wednesday night.",
   "questions": [
     {
       "id": "q1",
       "stem": "Why will the study lounge be closed?",
       "options": [
-        "The furniture is being moved",
-        "The heating system is being repaired",
-        "The carpet is being replaced",
-        "The room is being painted"
+        "The furniture is being moved.",
+        "The heating system is being repaired.",
+        "The carpet is being replaced.",
+        "The room is being painted."
       ],
       "correctIndex": 2,
       "type": "detail",

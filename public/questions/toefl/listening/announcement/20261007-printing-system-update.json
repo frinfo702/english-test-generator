@@ -3,6 +3,7 @@
     "Speaker": "perseus"
   },
   "title": "Campus Printing Update",
+  "setting": "on the campus radio",
   "transcript": "Attention, students. Over the weekend, the IT department is updating the campus printing system. From Saturday morning until Sunday evening, none of the printers in the library or computer labs will work. If you have an assignment due Monday, we strongly suggest printing it before Friday night. When the system comes back, you'll need to log in again with your new campus password, so make sure you've reset it.",
   "questions": [
     {
@@ -22,10 +23,10 @@
       "id": "q2",
       "stem": "What can be inferred about students who have not reset their passwords?",
       "options": [
-        "They will be charged for printing",
-        "They will lose their saved files",
-        "They will receive an email from IT",
-        "They may not be able to print after the update"
+        "They will be charged for printing.",
+        "They will lose their saved files.",
+        "They will receive an email from IT.",
+        "They may not be able to print after the update."
       ],
       "correctIndex": 3,
       "type": "inference",

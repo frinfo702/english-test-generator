@@ -3,6 +3,7 @@
     "Speaker": "castor"
   },
   "title": "Campus Shuttle Detour",
+  "setting": "on a campus shuttle bus",
   "transcript": "Attention, shuttle riders. Because of road construction on College Avenue, the Blue Line will skip the stop at the bookstore for the next two weeks. Instead, buses will stop on Elm Street, about a block north. Morning service will start fifteen minutes earlier to make up for the longer route. You can check real-time bus locations in the campus app. We appreciate your patience during the construction.",
   "questions": [
     {
@@ -15,17 +16,17 @@
         "To explain a temporary change to a bus route"
       ],
       "correctIndex": 3,
-      "type": "inference",
+      "type": "mainIdea",
       "explanation": "The speaker explains that the Blue Line will skip a stop for two weeks due to construction."
     },
     {
       "id": "q2",
       "stem": "Why will morning service start earlier?",
       "options": [
-        "More students take classes in the morning",
-        "The bookstore will open earlier",
-        "The bus drivers' schedule has changed",
-        "The new route takes more time"
+        "More students take classes in the morning.",
+        "The bookstore will open earlier.",
+        "The bus drivers' schedule has changed.",
+        "The new route takes more time."
       ],
       "correctIndex": 3,
       "type": "detail",

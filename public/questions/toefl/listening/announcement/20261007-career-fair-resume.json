@@ -3,6 +3,7 @@
     "Speaker": "cosmo"
   },
   "title": "Career Fair Preparation",
+  "setting": "on the campus radio",
   "transcript": "Hello, seniors. The spring career fair is three weeks from today, and more than sixty employers have already confirmed. To help you prepare, the career center is offering résumé reviews every afternoon this week. You don't need an appointment. Just bring a printed copy. Employers have told us that a lot of students show up with résumés full of typos, so this really is worth your time.",
   "questions": [
     {
@@ -15,7 +16,7 @@
         "Make an appointment with an employer"
       ],
       "correctIndex": 1,
-      "type": "inference",
+      "type": "mainIdea",
       "explanation": "The speaker promotes résumé reviews to help students prepare for the fair."
     },
     {
@@ -28,7 +29,7 @@
         "To suggest that students write cover letters"
       ],
       "correctIndex": 2,
-      "type": "inference",
+      "type": "purpose",
       "explanation": "Employers notice typos, which shows why a résumé review is worthwhile."
     }
   ],

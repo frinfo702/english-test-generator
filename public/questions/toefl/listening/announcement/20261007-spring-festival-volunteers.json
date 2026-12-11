@@ -3,6 +3,7 @@
     "Speaker": "eve"
   },
   "title": "Spring Festival Volunteers",
+  "setting": "at a student activities meeting",
   "transcript": "Hey everyone, the Spring Festival is only two weeks away, and we're still short on volunteers for Saturday morning. We especially need people to help set up tables and tents on the main lawn starting at seven. I know that's early, but volunteers get a free festival T-shirt and lunch from the food trucks. If you can help, just add your name to the sheet outside the student activities office.",
   "questions": [
     {
@@ -15,7 +16,7 @@
         "Explaining how to buy festival T-shirts"
       ],
       "correctIndex": 1,
-      "type": "inference",
+      "type": "mainIdea",
       "explanation": "The speaker says they are short on volunteers and asks people to help set up."
     },
     {
@@ -28,7 +29,7 @@
         "To thank people who already volunteered"
       ],
       "correctIndex": 2,
-      "type": "inference",
+      "type": "purpose",
       "explanation": "Right after admitting seven is early, the speaker mentions the free shirt and lunch as a reward."
     }
   ],

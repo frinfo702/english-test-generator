@@ -3,6 +3,7 @@
     "Speaker": "luna"
   },
   "title": "Free Concert Tickets",
+  "setting": "on the campus radio",
   "transcript": "Hi everyone, this is a message from the music department. Our student orchestra is performing this Saturday night at the Rowan Concert Hall. Tickets are free for students, but you do need to pick one up at the box office beforehand, since seating is limited. Last semester, we turned away almost fifty people at the door. The program includes works by Dvořák and a new piece by one of our composition students.",
   "questions": [
     {
@@ -28,7 +29,7 @@
         "To prove that the orchestra is popular with faculty"
       ],
       "correctIndex": 0,
-      "type": "inference",
+      "type": "purpose",
       "explanation": "Fifty people were turned away, which shows why students should get tickets ahead of time."
     }
   ],

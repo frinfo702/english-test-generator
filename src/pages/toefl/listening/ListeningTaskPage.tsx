@@ -47,12 +47,23 @@ export function LecturePage() {
   );
 }
 
+/** Where the announcement is heard, e.g. "on the campus radio". */
+type AnnouncementData = ListeningProblemData & { setting?: string };
+
+/** "Listen to an announcement in a classroom." */
+function announcementPrompt(data: ListeningProblemData): string {
+  const { setting } = data as AnnouncementData;
+  return setting
+    ? `Listen to an announcement ${setting}.`
+    : "Listen to an announcement.";
+}
+
 export function AnnouncementPage() {
   return (
     <ListeningTaskBase
       taskId="toefl/listening/announcement"
       layout="talk"
-      listenPrompt={() => "Listen to an announcement."}
+      listenPrompt={announcementPrompt}
       title="Listen to an Announcement"
       subtitle="Listen to the audio and answer the questions."
       backTo="/toefl"

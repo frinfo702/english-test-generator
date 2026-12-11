@@ -3,6 +3,7 @@
     "Speaker": "zagan"
   },
   "title": "Geology Field Trip Reminder",
+  "setting": "in a classroom",
   "transcript": "Hi all, a reminder about Saturday's field trip to Pine Creek Canyon. The bus leaves from the science building parking lot at eight sharp, and it won't wait, so please arrive a few minutes early. The trail can get muddy, so wear boots, not sneakers. We'll eat lunch at the canyon, but there's nowhere to buy food out there. Oh, and the forecast says it'll be cold in the morning.",
   "questions": [
     {
@@ -15,17 +16,17 @@
         "To describe the geology of a canyon"
       ],
       "correctIndex": 0,
-      "type": "inference",
+      "type": "mainIdea",
       "explanation": "The speaker reminds students of the departure time, footwear, and food for the trip."
     },
     {
       "id": "q2",
       "stem": "What can be inferred about lunch?",
       "options": [
-        "It will be served on the bus",
-        "Students should bring their own food",
-        "It will be paid for by the department",
-        "Students will stop at a restaurant"
+        "It will be served on the bus.",
+        "Students should bring their own food.",
+        "It will be paid for by the department.",
+        "Students will stop at a restaurant."
       ],
       "correctIndex": 1,
       "type": "inference",

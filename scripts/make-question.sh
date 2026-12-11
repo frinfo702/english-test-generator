@@ -267,7 +267,8 @@ TMPL
       cat << 'TMPL'
 {
   "title": "TODO: Announcement title",
-  "transcript": "TODO: Full transcript of the announcement (20-40 sec reading)",
+  "setting": "TODO: in a classroom / on the campus radio / at a student club meeting",
+  "transcript": "TODO: One speaker, 55-85 words, 4-7 sentences",
   "questions": [
     {
       "id": "q1",
@@ -292,7 +293,7 @@ TMPL
         "TODO: Choice D"
       ],
       "correctIndex": 0,
-      "type": "detail",
+      "type": "inference",
       "explanation": "TODO: Explanation"
     }
   ],
