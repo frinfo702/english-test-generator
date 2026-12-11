@@ -23,7 +23,7 @@ description: >
 | Choose a Response | 2〜4秒（4〜10語）      | 1問（4択）          | 実用的な応答理解   |
 | Conversation      | 45〜100語・3〜7ターン  | 2問                 | 対話理解           |
 | Announcement      | 55〜85語・4〜7文       | 2問                 | 詳細・条件の把握   |
-| Academic Talk     | 150〜230語             | 4問                 | 講義理解・構造把握 |
+| Academic Talk     | 220〜260語             | 4問                 | 講義理解・構造把握 |
 
 ## 各タスクの保存先
 
@@ -200,7 +200,61 @@ Yes / No / Sure 始まりの誤答はどの発話型にも使える（否定疑�
 
 ### Academic Talk
 
-- Academic Talk: 授業かポッドキャスト。主題・例の目的・詳細・次に話す内容
+本番8本（4問1セット、設問14問を確認）から抜き出した形。
+
+**場面と話し手（`subject` / `format`）**
+
+- 導入文: Listen to a talk on a business podcast. / on a life sciences podcast. / on a physical sciences podcast. / in an environmental science class. / in a biology class. / in a geography class.
+- `subject` に分野（"biology"、"life sciences"）、ポッドキャストなら `format: "podcast"`。授業は `format` を省く。本番は podcast 4・class 3（＋不明1）なので、半分はポッドキャストにする
+- 分野: ビジネス（クラウドファンディング、企業統治、フランチャイズ）、生命科学（サンゴ礁、遺伝子変異、生物多様性）、物理（超伝導）、地理（都市化）。ビジネスを人文・歴史と同じくらい入れる
+- 話し手は1人、男女半々。授業でも学生とのやり取りはなく、1人で話し切る
+
+**長さと流れ**
+
+- 220〜260語、13〜22文（本番は222〜253語）。段落は2〜4。`audioSegments` は段落ごとに分ける
+- 出だしを散らす。"Today we will discuss X." を続けない:
+  - 用語の定義から: Let's talk about corporate governance. Corporate governance is the way a company is governed and managed.
+  - 現象から用語へ: Across the world, cities have grown a lot… We have a term for this phenomenon—urbanization—…
+  - 問いかけ: You might've heard about genetic mutations before. But, what is a genetic mutation, exactly?
+  - 歴史の発見から: In 1911, a Dutch physicist found that when mercury was cooled…
+  - 誘い: Let's dive into the fascinating world of coral reefs, which…
+- 骨組みは **定義 → 仕組み・利点（例つき）→ 転換（課題・脅威）→ 対策か今後**。8本中8本に転換がある: However, there are challenges. / But coral reefs are in trouble. / Of course, putting … into practice isn't always easy. / The story of urbanization isn't all roses, though. / But that system comes with strings attached.
+- 例を1〜2個、名前を出して置く（高性能クーラー、水銀、抗生物質への耐性、リニアモーターカー、ミツバチと菌類）。purpose の設問はここから作る
+- たとえを1つ: It's like hundreds of degrees colder than your freezer. / Think of it as buying a business with the instructions included. / kind of like how two magnets push apart
+- 3項目の列挙を2〜3回（shareholders, managers, customers, and suppliers / habitat destruction, pollution, and climate change）。自問自答（So why would a company share its brand this way? / So then, why are mutations so puzzling to scientists? Well, …）と話し言葉（OK, so, / Well,）を少し
+
+**設問**
+
+4問のうち、mainIdea 1・purpose 1 を必ず入れ、残り2問を detail と inference にする（完全な1セットの内訳が mainIdea・detail・purpose・inference）。確認した14問の内訳は detail 5・purpose 5・mainIdea 3・inference 1。vocabulary（"What does ATP stand for?"）と NOT 問題は出ていない。
+
+| type | 本番の stem |
+| --- | --- |
+| `mainIdea` | What is the main topic of the talk? |
+| `purpose` | Why does the speaker discuss a cooler? / Why does the speaker mention mercury? / Why does the speaker mention antibiotic resistance? / Why does the speaker mention overcrowded neighborhoods? / Why does the speaker compare franchising to buying a business with the instructions included? |
+| `detail` | The speaker mentions what factor that can help a product achieve long-term success on the market? / What does the speaker say about coral gardening? / What challenge related to biodiversity is mentioned? / According to the speaker, what are researchers trying to do? / Which challenge to the study of genetic mutations does the speaker discuss? |
+| `inference` | What can be inferred about the customers of a business that uses crowdfunding? |
+
+- 話し手は "the speaker"、話は "the talk"。"the professor" / "the lecture" は使わない
+- detail の5問中2問が「課題」を問う。転換の後ろに課題を2〜3個並べ、1つを正解、近い言い回しを誤答にする
+- purpose は例・たとえ・事例が支える主張を答えさせる: クーラー（遅延を伝えず倒産）→ To emphasize the importance of maintaining the trust of investors。水銀（1911年に発見）→ To identify the superconductor that was discovered first
+- inference は離れた2文を組み合わせる: 「最初の製品を eventually 受け取れる」＋「製造・発送の遅れ」→ They do not always receive their product very soon after paying for it.
+
+**選択肢**
+
+- 4つ。A〜D の記号は付けない。設問の形で文法形をそろえる:
+  - mainIdea: 名詞句か how 節。正解は**用語を使わずに言い換える**（crowdfunding → A way of raising money for business projects / corporate governance → How companies are directed and operated / biodiversity → The importance of diverse ecosystems）
+  - purpose: "To + 動詞"（To provide an example of / To emphasize / To identify / To illustrate / To stress / To demonstrate / To show / To explain / To discuss / To highlight / To describe / To suggest）
+  - detail: 名詞句・動名詞句（Predicting specific outcomes / Excitement among the public about the product）、動詞の原形（Find materials that superconduct at higher temperatures）、"say about" なら "It …." の文
+  - inference: "They …." の文
+- 書式: 文は大文字始まり・ピリオドあり。句は大文字始まり・ピリオドなし。1問の4つはそろえる（テストで確認）
+- 正解の言い換え: create buzz → Excitement among the public / transplant them to degraded reefs → moving healthy coral pieces to areas where coral reefs are damaged / Predicting the outcome of specific mutations → Predicting specific outcomes
+- 誤答の作り方:
+  1. mainIdea: 広すぎる（The risks and rewards of investing in new businesses）、ずれた（A new type of online business）、一部だけ（A reason that people donate money / Strategies for sustainable land use ← 最後の1文）、同じ分野の別の話題（Leadership styles in management / Marketing strategies for corporations ← marketing は列挙の1語）
+  2. purpose: 例の役割の読み違え（失敗例を To provide an example of a successful business project）、別の段落の話題（To discuss the development of maglev trains / To explain why pollution is an issue）、例の語を使った言われていない話（To illustrate how mercury reacts with magnets / To explain why franchise fees keep rising）
+  3. detail: 音声の語を使って意味をずらす（banks → Receiving a large investment from a bank / antibiotics → Administering antibiotics / conservation programs → The decline of conservation programs / friction → Collect and store some of the energy created by friction）、場面にありそうだが言われていない（Natural events, such as droughts / Understanding DNA replication / Use solar energy in making superconductors）
+  4. inference: 役割の取り違え（They are often banks and venture capitalists.）、語の流用（campaigns → They often personally participate in advertising campaigns.）
+- `correctIndex` は複数ファイルを通して0〜3に散らす（本番14問は A3・B6・C1・D4）
+- `explanation` は必須。根拠の一文を短く引用し、別の段落・用語を流用した誤答がなぜ違うかを1文で書く
 
 ## 注意
 

@@ -9,7 +9,7 @@
   "questions": [
     {
       "id": "q1",
-      "stem": "What is the main topic of the lecture?",
+      "stem": "What is the main topic of the talk?",
       "options": [
         "The discovery of the double helix model",
         "The structure and function of DNA in genetic inheritance",
@@ -18,41 +18,46 @@
       ],
       "correctIndex": 1,
       "type": "mainIdea",
-      "explanation": "The lecture covers DNA structure, its discovery, and its role in inheritance and genetic variation."
+      "explanation": "The talk covers DNA structure, its discovery, and its role in inheritance and genetic variation."
     },
     {
       "id": "q2",
-      "stem": "According to the lecture, what are the four bases found in DNA?",
+      "stem": "According to the speaker, what are the four bases found in DNA?",
       "options": [
-        "Adenine, thymine, cytosine, and guanine",
         "Alanine, tyrosine, cysteine, and glycine",
+        "Adenine, thymine, cytosine, and guanine",
         "Adenine, uracil, cytosine, and guanine",
         "Arginine, threonine, cysteine, and glutamine"
       ],
-      "correctIndex": 0,
+      "correctIndex": 1,
       "type": "detail",
       "explanation": "The four DNA bases are adenine, thymine, cytosine, and guanine."
     },
     {
       "id": "q3",
-      "stem": "What does the professor imply about mutations?",
+      "stem": "What does the speaker imply about mutations?",
       "options": [
-        "They are always harmful to the organism",
-        "They occur only in plants",
-        "They can be a source of genetic variation for evolution",
-        "They were discovered by Gregor Mendel"
+        "They are always harmful to the organism.",
+        "They occur only in plants.",
+        "They can be a source of genetic variation for evolution.",
+        "They were discovered by Gregor Mendel."
       ],
       "correctIndex": 2,
       "type": "inference",
-      "explanation": "The professor states mutations can contribute to evolution by providing raw material for natural selection, implying they are a source of genetic variation."
+      "explanation": "The speaker states mutations can contribute to evolution by providing raw material for natural selection, implying they are a source of genetic variation."
     },
     {
       "id": "q4",
-      "stem": "What is the term used for the units of inheritance that Mendel discovered?",
-      "options": ["Chromosomes", "Nucleotides", "Genes", "Proteins"],
-      "correctIndex": 2,
-      "type": "vocabulary",
-      "explanation": "The professor explains that Mendel discovered discrete units of inheritance that we now call genes."
+      "stem": "Why does the speaker mention Gregor Mendel's experiments with pea plants?",
+      "options": [
+        "To explain how the double helix model was discovered",
+        "To give an example of a harmful mutation",
+        "To describe how DNA is copied in plant cells",
+        "To show that inheritance was studied before DNA was understood"
+      ],
+      "correctIndex": 3,
+      "type": "purpose",
+      "explanation": "Mendel found that traits pass through units now called genes, but \"Mendel did not know about DNA.\" His work came almost a century before the double helix model."
     }
   ],
   "audioSegments": [

@@ -13,6 +13,7 @@ const VALID_QUESTION_TYPES = [
   "mainIdea",
   "detail",
   "inference",
+  "purpose",
   "vocabulary",
   "attitude",
 ];
@@ -34,6 +35,7 @@ interface AudioSegment {
 interface LectureData {
   title: string;
   subject?: string;
+  format?: string;
   speaker?: string;
   transcript: string;
   questions: LectureQuestion[];
@@ -153,6 +155,39 @@ describe("TOEFL Listening: Academic Talk (Lecture) JSON structure", () => {
       }
     }
     expect(allTypes.size).toBeGreaterThanOrEqual(3);
+  });
+
+  // 本番の4問1セットは mainIdea・detail・purpose・inference。
+  // "Why does the speaker mention X?" はどのセットにも出る
+  it.each(files)("%s has one main-idea and a purpose question", (file) => {
+    const types = loadJson(file).questions.map((q) => q.type);
+    expect(types.filter((t) => t === "mainIdea")).toHaveLength(1);
+    expect(types).toContain("purpose");
+  });
+
+  // 本番8本は222〜253語。旧データは174語からあるので下限だけ広げる
+  it.each(files)("%s runs 170〜260 words", (file) => {
+    const words = loadJson(file)
+      .audioSegments.map((s) => s.text)
+      .join(" ")
+      .split(/\s+/)
+      .filter(Boolean).length;
+    expect(words).toBeGreaterThanOrEqual(170);
+    expect(words).toBeLessThanOrEqual(260);
+  });
+
+  // "Listen to a talk in a biology class." / "…on a business podcast."
+  it.each(files)("%s is a class or a podcast", (file) => {
+    const { format } = loadJson(file);
+    expect([undefined, "class", "podcast"]).toContain(format);
+  });
+
+  // 文の選択肢はピリオドあり、句はなし。1問の4つはそろえる
+  it.each(files)("%s punctuates the four options alike", (file) => {
+    for (const q of loadJson(file).questions) {
+      const ends = new Set(q.options.map((o) => o.endsWith(".")));
+      expect(ends.size).toBe(1);
+    }
   });
 
   it.each(files)("%s speaker photo exists when set", (file) => {

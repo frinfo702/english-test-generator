@@ -9,55 +9,55 @@
   "questions": [
     {
       "id": "q1",
-      "stem": "What is the main topic of the lecture?",
+      "stem": "What is the main topic of the talk?",
       "options": [
-        "The technical evolution of photography from the 1800s to today",
+        "The business strategies of camera companies",
         "The artistic styles of famous photographers",
         "The chemistry behind film development",
-        "The business strategies of camera companies"
+        "The technical evolution of photography from the 1800s to today"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "type": "mainIdea",
-      "explanation": "The lecture traces photography from Niépce's first photograph through digital cameras and smartphones, focusing on technical evolution."
+      "explanation": "The talk traces photography from Niépce's first photograph through digital cameras and smartphones, focusing on technical evolution."
     },
     {
       "id": "q2",
       "stem": "What was a major limitation of Niépce's heliography process?",
       "options": [
-        "It could only produce black-and-white images",
-        "It required an extremely long exposure time",
-        "It used toxic chemicals that were dangerous",
-        "It could not be reproduced multiple times"
+        "It could only produce black-and-white images.",
+        "It required an extremely long exposure time.",
+        "It used toxic chemicals that were dangerous.",
+        "It could not be reproduced multiple times."
       ],
       "correctIndex": 1,
       "type": "detail",
-      "explanation": "The lecturer states that heliography required an exposure time of about eight hours."
+      "explanation": "The speaker states that heliography required an exposure time of about eight hours."
     },
     {
       "id": "q3",
-      "stem": "According to the lecture, what did George Eastman contribute to photography?",
+      "stem": "Why does the speaker mention the slogan \"You press the button, we do the rest\"?",
       "options": [
-        "He invented the first color film process",
-        "He created the first digital camera",
-        "He introduced flexible film and easy-to-use cameras",
-        "He developed the daguerreotype process"
+        "To explain why early cameras were expensive",
+        "To describe how professionals developed their own film",
+        "To introduce the beginning of digital photography",
+        "To show how photography became easy for ordinary people"
       ],
-      "correctIndex": 2,
-      "type": "detail",
-      "explanation": "Eastman introduced flexible film and the Kodak camera, making photography accessible to ordinary people."
+      "correctIndex": 3,
+      "type": "purpose",
+      "explanation": "Eastman's slogan \"made photography accessible to ordinary people for the first time.\" It shows that users no longer needed a professional's skills to take pictures."
     },
     {
       "id": "q4",
-      "stem": "What does the professor imply about smartphone photography?",
+      "stem": "What does the speaker imply about smartphone photography?",
       "options": [
-        "It has replaced professional photography entirely",
-        "It has made photography a common daily activity",
-        "It produces lower quality images than film cameras",
-        "It requires extensive training to use properly"
+        "It has replaced professional photography entirely.",
+        "It requires extensive training to use properly.",
+        "It produces lower quality images than film cameras.",
+        "It has made photography a common daily activity."
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "type": "inference",
-      "explanation": "The professor notes that smartphones have made photography an everyday activity, with billions of images shared daily."
+      "explanation": "The speaker notes that smartphones have made photography an everyday activity, with billions of images shared daily."
     }
   ],
   "audioSegments": [

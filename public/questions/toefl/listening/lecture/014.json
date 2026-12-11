@@ -9,7 +9,7 @@
   "questions": [
     {
       "id": "q1",
-      "stem": "What is the main topic of the lecture?",
+      "stem": "What is the main topic of the talk?",
       "options": [
         "The military tactics of the Roman army",
         "The rise, achievements, and decline of the Roman Empire",
@@ -18,7 +18,7 @@
       ],
       "correctIndex": 1,
       "type": "mainIdea",
-      "explanation": "The lecture covers the Roman Empire from its origins through its peak to its decline."
+      "explanation": "The talk covers the Roman Empire from its origins through its peak to its decline."
     },
     {
       "id": "q2",
@@ -35,29 +35,29 @@
     },
     {
       "id": "q3",
-      "stem": "What does the professor imply about the Pax Romana?",
+      "stem": "What does the speaker imply about the Pax Romana?",
       "options": [
-        "It was a period of constant warfare",
-        "It lasted for about two hundred years of stability",
-        "It was the least productive period in Roman history",
-        "It ended with the rise of the Byzantine Empire"
+        "It lasted for about two hundred years of stability.",
+        "It was a period of constant warfare.",
+        "It was the least productive period in Roman history.",
+        "It ended with the rise of the Byzantine Empire."
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "type": "inference",
-      "explanation": "The professor describes the Pax Romana as a period of relative peace and stability lasting about two hundred years."
+      "explanation": "The speaker describes the Pax Romana as a period of relative peace and stability lasting about two hundred years."
     },
     {
       "id": "q4",
-      "stem": "Which of the following is mentioned as a Roman contribution?",
+      "stem": "Why does the speaker mention the Colosseum?",
       "options": [
-        "The invention of paper",
-        "The development of democratic voting",
-        "The construction of roads and aqueducts",
-        "The discovery of electricity"
+        "To give an example of Roman use of arches and concrete",
+        "To describe where Roman laws were decided",
+        "To show how emperors entertained the public",
+        "To explain why the empire spent too much money"
       ],
-      "correctIndex": 2,
-      "type": "detail",
-      "explanation": "The lecture mentions that Romans built an extensive network of roads and aqueducts."
+      "correctIndex": 0,
+      "type": "purpose",
+      "explanation": "The Romans \"perfected the use of arches and concrete in structures like the Colosseum.\" It is an example of their engineering, not of their laws or spending."
     }
   ],
   "audioSegments": [

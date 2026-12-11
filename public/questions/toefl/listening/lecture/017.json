@@ -9,7 +9,7 @@
   "questions": [
     {
       "id": "q1",
-      "stem": "What is the main topic of the lecture?",
+      "stem": "What is the main topic of the talk?",
       "options": [
         "The debate between Skinner and Chomsky",
         "How children acquire their first language naturally",
@@ -18,16 +18,16 @@
       ],
       "correctIndex": 1,
       "type": "mainIdea",
-      "explanation": "The lecture discusses how children acquire language, comparing behaviorist and nativist perspectives."
+      "explanation": "The talk discusses how children acquire language, comparing behaviorist and nativist perspectives."
     },
     {
       "id": "q2",
       "stem": "What did B.F. Skinner propose about language learning?",
       "options": [
-        "Children are born with an innate language faculty",
-        "Children learn through imitation and reinforcement",
-        "Language acquisition is guided by biological maturation",
-        "Children create their own grammatical rules"
+        "Children are born with an innate language faculty.",
+        "Children learn through imitation and reinforcement.",
+        "Language acquisition is guided by biological maturation.",
+        "Children create their own grammatical rules."
       ],
       "correctIndex": 1,
       "type": "detail",
@@ -35,29 +35,29 @@
     },
     {
       "id": "q3",
-      "stem": "What does the professor suggest about children's language development?",
+      "stem": "What does the speaker suggest about children's language development?",
       "options": [
-        "It varies enormously across different cultures",
-        "It follows similar stages at similar ages worldwide",
-        "It depends entirely on the quality of parental input",
-        "It is faster for children who watch educational television"
+        "It varies enormously across different cultures.",
+        "It is faster for children who watch educational television.",
+        "It depends entirely on the quality of parental input.",
+        "It follows similar stages at similar ages worldwide."
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "type": "inference",
-      "explanation": "The professor states children across cultures go through similar stages at roughly the same ages, suggesting biological guidance."
+      "explanation": "The speaker states children across cultures go through similar stages at roughly the same ages, suggesting biological guidance."
     },
     {
       "id": "q4",
-      "stem": "What is universal grammar according to Chomsky?",
+      "stem": "Why does the speaker mention that the language children hear is often incomplete or ungrammatical?",
       "options": [
-        "A set of rules for writing grammatically correct sentences",
-        "An innate language faculty containing basic principles common to all languages",
-        "A grammar textbook used in schools worldwide",
-        "The grammatical structure of English specifically"
+        "To show that parents should correct their children's speech",
+        "To support Skinner's view of conditioning",
+        "To explain why children start school at age five",
+        "To explain Chomsky's argument against learning by imitation alone"
       ],
-      "correctIndex": 1,
-      "type": "vocabulary",
-      "explanation": "Chomsky's universal grammar is an innate language faculty containing basic principles common to all languages."
+      "correctIndex": 3,
+      "type": "purpose",
+      "explanation": "Chomsky argued children \"cannot possibly learn all the rules of language through imitation alone\" because what they hear is flawed. The point challenges Skinner's view rather than supporting it."
     }
   ],
   "audioSegments": [

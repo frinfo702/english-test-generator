@@ -34,11 +34,25 @@ export function ConversationPage() {
   );
 }
 
+/** A talk is given in a class or on a podcast; class is the default. */
+type LectureData = ListeningProblemData & { format?: "class" | "podcast" };
+
+/** "Listen to a talk in a biology class." / "…on a business podcast." */
+function lecturePrompt(data: ListeningProblemData): string {
+  const { subject, format } = data as LectureData;
+  if (!subject) return "Listen to an academic talk.";
+  const article = /^[aeiou]/i.test(subject) ? "an" : "a";
+  return format === "podcast"
+    ? `Listen to a talk on ${article} ${subject} podcast.`
+    : `Listen to a talk in ${article} ${subject} class.`;
+}
+
 export function LecturePage() {
   return (
     <ListeningTaskBase
       taskId="toefl/listening/lecture"
       layout="talk"
+      listenPrompt={lecturePrompt}
       title="Listen to a Lecture"
       subtitle="Listen to the audio and answer the questions."
       backTo="/toefl"

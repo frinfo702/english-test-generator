@@ -9,50 +9,55 @@
   "questions": [
     {
       "id": "q1",
-      "stem": "What is the main topic of the lecture?",
+      "stem": "What is the main topic of the talk?",
       "options": [
         "The political history of Italy",
-        "The Renaissance and its artistic innovations",
         "The lives of the Medici family",
+        "The Renaissance and its artistic innovations",
         "The philosophy of ancient Greece"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "type": "mainIdea",
-      "explanation": "The lecture discusses the Renaissance as a cultural movement, focusing on its art and innovations."
+      "explanation": "The talk discusses the Renaissance as a cultural movement, focusing on its art and innovations."
     },
     {
       "id": "q2",
-      "stem": "According to the lecture, what does the term 'Renaissance' mean?",
-      "options": ["Rebirth", "Revolution", "Realism", "Reason"],
-      "correctIndex": 0,
-      "type": "detail",
-      "explanation": "The lecturer states that 'Renaissance' means 'rebirth.'"
+      "stem": "Why does the speaker mention Leonardo da Vinci, Michelangelo, and Raphael?",
+      "options": [
+        "To compare the styles of three rival painters",
+        "To name the artists who developed linear perspective",
+        "To give examples of artists who depicted people and nature realistically",
+        "To show which artists the Church refused to support"
+      ],
+      "correctIndex": 2,
+      "type": "purpose",
+      "explanation": "The three artists \"sought to depict the human body and the natural world with unprecedented accuracy.\" Linear perspective is credited to Brunelleschi and Alberti, not to them."
     },
     {
       "id": "q3",
       "stem": "What was one key artistic innovation of the Renaissance?",
       "options": [
         "Abstract expressionism",
-        "Linear perspective",
         "Photographic realism",
+        "Linear perspective",
         "Cubism"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "type": "detail",
       "explanation": "The development of linear perspective was a key innovation of the Renaissance."
     },
     {
       "id": "q4",
-      "stem": "What does the professor imply about the role of patrons in Renaissance art?",
+      "stem": "What does the speaker imply about the role of patrons in Renaissance art?",
       "options": [
-        "They had little influence on artistic choices",
-        "They were primarily interested in secular themes",
-        "They were essential in supporting and commissioning art",
-        "They only funded works by unknown artists"
+        "They were essential in supporting and commissioning art.",
+        "They were primarily interested in secular themes.",
+        "They had little influence on artistic choices.",
+        "They only funded works by unknown artists."
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "type": "inference",
-      "explanation": "The professor discusses how wealthy families and the Church commissioned works, implying patrons were essential in supporting Renaissance art."
+      "explanation": "The speaker discusses how wealthy families and the Church commissioned works, implying patrons were essential in supporting Renaissance art."
     }
   ],
   "audioSegments": [

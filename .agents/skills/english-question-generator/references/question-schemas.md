@@ -647,17 +647,19 @@ everyday text（実用文）1本に2〜3問の設問を付ける（1ファイル
 
 ## TOEFL Listening: Academic Talk
 
-学術的な講義（45〜120秒）を聞き、4問に答える。
-講義理解・構造把握を評価。Lecturer 1名。
+授業かポッドキャストの話（220〜260語）を聞き、4問に答える。Lecturer 1名。
+導入文は "Listen to a talk in a biology class." / "Listen to a talk on a business podcast."。例は2問だけ載せる。
 
 ```json
 {
   "title": "The Formation of Coral Reefs",
+  "subject": "life sciences",
+  "format": "podcast",
   "transcript": "Today we'll discuss how coral reefs form. Coral reefs are built by tiny marine animals called coral polyps, which secrete calcium carbonate...",
   "questions": [
     {
       "id": "q1",
-      "stem": "What is the main topic of the lecture?",
+      "stem": "What is the main topic of the talk?",
       "options": [
         "Marine animal reproduction",
         "The formation of coral reefs",
@@ -666,20 +668,20 @@ everyday text（実用文）1本に2〜3問の設問を付ける（1ファイル
       ],
       "correctIndex": 1,
       "type": "mainIdea",
-      "explanation": "The lecture begins by stating they will discuss how coral reefs form."
+      "explanation": "The speaker opens by announcing the subject: how coral reefs form. The rest of the talk explains that process."
     },
     {
       "id": "q2",
       "stem": "What role do coral polyps play in reef formation?",
       "options": [
-        "They eat harmful algae",
-        "They secrete calcium carbonate",
-        "They attract fish species",
-        "They clean the water"
+        "They eat harmful algae.",
+        "They secrete calcium carbonate.",
+        "They attract fish species.",
+        "They clean the water."
       ],
       "correctIndex": 1,
       "type": "detail",
-      "explanation": "Coral polyps secrete calcium carbonate to form hard skeletons."
+      "explanation": "The speaker says polyps \"secrete calcium carbonate\" to build hard skeletons, which is their role in reef formation."
     }
   ],
   "audioSegments": [
@@ -693,13 +695,14 @@ everyday text（実用文）1本に2〜3問の設問を付ける（1ファイル
 
 **フィールド仕様:**
 
-- `transcript`: 全文文字起こし。150〜230語（上限250語）、1名
-- `questions[].type`: `"mainIdea"` / `"detail"` / `"inference"` / `"vocabulary"` / `"attitude"`
-- `options`: 配列形式（4択）
+- `subject`: 分野。導入文の "in a {subject} class" / "on a {subject} podcast" に入る（"biology"、"business"、"life sciences"）
+- `format`: ポッドキャストなら `"podcast"`。授業は省く。本番は半分強がポッドキャスト
+- `transcript`: 全文文字起こし。220〜260語、1名（本番8本は222〜253語。テストは旧データのため170語から許す）。`audioSegments` は段落ごと
+- `questions[].type`: `"mainIdea"` / `"detail"` / `"purpose"` / `"inference"`。4問で mainIdea 1・purpose 1・detail と inference。`"vocabulary"` は本番に出ていないので使わない
+- `options`: 配列形式（4択）。文はピリオドあり、句はなし。1問の4つはそろえる
 - `correctIndex`: 0始まり
-- 1講義あたり4問
-- 枠組み: 授業の一部（"a talk in an environmental science class"）またはポッドキャスト（"a podcast about psychology"）。`subject` で指定
-- 設問の型: 主題、例が挙げられた目的、詳細、次に話す内容（What will the speaker most likely discuss next?）
+- 話し手は "the speaker"、話は "the talk"
+- 書き方の詳細（流れ・誤答の作り方）は `toefl-listening-generator/SKILL.md`
 
 ---
 

@@ -9,7 +9,7 @@
   "questions": [
     {
       "id": "q1",
-      "stem": "What is the main topic of the lecture?",
+      "stem": "What is the main topic of the talk?",
       "options": [
         "The structure of mitochondria",
         "The process of cellular respiration and energy production",
@@ -18,46 +18,46 @@
       ],
       "correctIndex": 1,
       "type": "mainIdea",
-      "explanation": "The lecture explains cellular respiration, its stages, and how cells produce energy in the form of ATP."
+      "explanation": "The talk explains cellular respiration, its stages, and how cells produce energy in the form of ATP."
     },
     {
       "id": "q2",
-      "stem": "According to the lecture, where does glycolysis occur?",
+      "stem": "According to the speaker, where does glycolysis occur?",
       "options": [
-        "In the mitochondria",
         "In the cytoplasm",
+        "In the mitochondria",
         "In the nucleus",
         "In the chloroplasts"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "type": "detail",
       "explanation": "Glycolysis occurs in the cytoplasm and does not require oxygen."
     },
     {
       "id": "q3",
-      "stem": "What does the professor imply about fermentation?",
+      "stem": "What does the speaker imply about fermentation?",
       "options": [
-        "It produces more ATP than aerobic respiration",
-        "It is the preferred method of energy production",
-        "It allows energy production to continue when oxygen is scarce",
-        "It only occurs in plant cells"
+        "It allows energy production to continue when oxygen is scarce.",
+        "It is the preferred method of energy production.",
+        "It produces more ATP than aerobic respiration.",
+        "It only occurs in plant cells."
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "type": "inference",
-      "explanation": "The professor states that fermentation produces much less ATP but allows glycolysis to continue when oxygen is scarce."
+      "explanation": "The speaker states that fermentation produces much less ATP but allows glycolysis to continue when oxygen is scarce."
     },
     {
       "id": "q4",
-      "stem": "What does ATP stand for?",
+      "stem": "Why does the speaker mention photosynthesis?",
       "options": [
-        "Adenosine triphosphate",
-        "Amino acid protein",
-        "Active transport process",
-        "Adenine thymine phosphate"
+        "To explain where glucose is broken down",
+        "To contrast capturing energy with releasing it",
+        "To show that plants do not need cellular respiration",
+        "To introduce the role of oxygen in fermentation"
       ],
-      "correctIndex": 0,
-      "type": "vocabulary",
-      "explanation": "ATP stands for adenosine triphosphate, the primary energy currency of the cell."
+      "correctIndex": 1,
+      "type": "purpose",
+      "explanation": "\"While photosynthesis captures energy from sunlight, cellular respiration releases that energy.\" The comparison sets up respiration as the other half of the process."
     }
   ],
   "audioSegments": [

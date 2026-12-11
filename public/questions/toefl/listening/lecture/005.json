@@ -9,38 +9,38 @@
   "questions": [
     {
       "id": "q1",
-      "stem": "What is the main topic of the lecture?",
+      "stem": "What is the main topic of the talk?",
       "options": [
         "The causes of urban overcrowding",
-        "The Industrial Revolution and its impacts",
         "The invention of the steam engine",
+        "The Industrial Revolution and its impacts",
         "Labor laws in the 18th century"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "type": "mainIdea",
-      "explanation": "The lecture introduces the Industrial Revolution, its technological innovations, and its social consequences."
+      "explanation": "The talk introduces the Industrial Revolution, its technological innovations, and its social consequences."
     },
     {
       "id": "q2",
-      "stem": "According to the lecture, what did James Watt develop?",
+      "stem": "Why does the speaker mention the spinning jenny?",
       "options": [
-        "The spinning jenny",
-        "The water-powered loom",
-        "An improved steam engine",
-        "The factory system"
+        "To give an early example of machines changing how goods were made",
+        "To show that textile workers resisted new machines",
+        "To explain how steam power was first used",
+        "To compare handmade goods with factory goods"
       ],
-      "correctIndex": 2,
-      "type": "detail",
-      "explanation": "The lecturer mentions that James Watt developed the steam engine, which was especially significant as a reliable energy source."
+      "correctIndex": 0,
+      "type": "purpose",
+      "explanation": "Right after saying machinery changed how products were made, the speaker names the spinning jenny of 1764, which let one worker spin several threads at once."
     },
     {
       "id": "q3",
       "stem": "Why was the steam engine particularly important?",
       "options": [
-        "It was cheaper than water power",
-        "It did not depend on rivers or weather",
-        "It was invented first",
-        "It required fewer workers"
+        "It was cheaper than water power.",
+        "It did not depend on rivers or weather.",
+        "It was invented first.",
+        "It required fewer workers."
       ],
       "correctIndex": 1,
       "type": "detail",
@@ -48,16 +48,16 @@
     },
     {
       "id": "q4",
-      "stem": "What does the professor imply about the social effects of the Industrial Revolution?",
+      "stem": "What does the speaker imply about the social effects of the Industrial Revolution?",
       "options": [
-        "They were entirely positive",
-        "They were limited to rural areas",
-        "They included serious problems for workers",
-        "They only affected adult men"
+        "They were entirely positive.",
+        "They were limited to rural areas.",
+        "They only affected adult men.",
+        "They included serious problems for workers."
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "type": "inference",
-      "explanation": "The professor discusses dangerous working conditions, long hours, and overcrowded cities, implying serious social problems."
+      "explanation": "The speaker discusses dangerous working conditions, long hours, and overcrowded cities, implying serious social problems."
     }
   ],
   "audioSegments": [

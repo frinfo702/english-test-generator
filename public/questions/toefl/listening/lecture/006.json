@@ -9,7 +9,7 @@
   "questions": [
     {
       "id": "q1",
-      "stem": "What is the main topic of the lecture?",
+      "stem": "What is the main topic of the talk?",
       "options": [
         "The structure of plant cells",
         "The process of photosynthesis",
@@ -18,41 +18,46 @@
       ],
       "correctIndex": 1,
       "type": "mainIdea",
-      "explanation": "The lecture explains photosynthesis, its stages, and its importance."
+      "explanation": "The talk explains photosynthesis, its stages, and its importance."
     },
     {
       "id": "q2",
       "stem": "Where do the light-dependent reactions occur?",
       "options": [
         "In the stroma",
-        "In the thylakoid membranes",
         "In the nucleus",
+        "In the thylakoid membranes",
         "In the mitochondria"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "type": "detail",
-      "explanation": "The lecturer states that light-dependent reactions occur in the thylakoid membranes."
+      "explanation": "The speaker states that light-dependent reactions occur in the thylakoid membranes."
     },
     {
       "id": "q3",
-      "stem": "What is produced as a byproduct of the light-dependent reactions?",
-      "options": ["Glucose", "Carbon dioxide", "Oxygen", "ATP"],
-      "correctIndex": 2,
-      "type": "detail",
-      "explanation": "Water molecules are split during the light-dependent reactions, releasing oxygen as a byproduct."
+      "stem": "Why does the speaker explain where the word \"photosynthesis\" comes from?",
+      "options": [
+        "To show that the Greeks discovered the process",
+        "To show what the name says about the process",
+        "To introduce the two stages of the process",
+        "To explain why chlorophyll is green"
+      ],
+      "correctIndex": 1,
+      "type": "purpose",
+      "explanation": "\"Photo\" means light and \"synthesis\" means putting together, which matches a process that uses light to build glucose. The Greek roots explain the name, not who discovered it."
     },
     {
       "id": "q4",
-      "stem": "Why does the professor consider photosynthesis the most important biological process?",
+      "stem": "Why does the speaker consider photosynthesis the most important biological process?",
       "options": [
-        "It was the first process discovered by scientists",
-        "It produces oxygen and forms the base of food chains",
-        "It only occurs in green plants",
-        "It creates energy without using sunlight"
+        "It was the first process discovered by scientists.",
+        "It creates energy without using sunlight.",
+        "It only occurs in green plants.",
+        "It produces oxygen and forms the base of food chains."
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "type": "detail",
-      "explanation": "The professor says photosynthesis provides the oxygen we breathe and forms the base of nearly all food chains."
+      "explanation": "The speaker says photosynthesis provides the oxygen we breathe and forms the base of nearly all food chains."
     }
   ],
   "audioSegments": [

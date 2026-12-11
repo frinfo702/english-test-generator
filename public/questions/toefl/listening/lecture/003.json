@@ -4,60 +4,61 @@
     "Lecturer": "helios"
   },
   "subject": "economic history",
+  "format": "podcast",
   "speaker": "m3",
   "transcript": "Today we will explore a concept in economic history known as the Great Divergence. This term refers to the process by which Western Europe and parts of North America dramatically overtook the rest of the world in terms of economic output and living standards during the late eighteenth and nineteenth centuries. Prior to this period, the global distribution of wealth was relatively even. Regions such as China and India were economically comparable to Europe. So what changed? Historians and economists have proposed several explanations. One influential theory points to the Industrial Revolution, which began in Britain around 1760. Mechanization, steam power, and factory systems allowed for unprecedented productivity gains. Another theory emphasizes institutional factors, such as secure property rights and competitive markets, which encouraged innovation and investment. A third perspective focuses on geography and access to natural resources like coal. However, recent scholarship has challenged the idea that the divergence was purely a Western achievement. Some scholars argue that external factors, including colonial extraction and unequal trade relationships, played a major role in enabling European industrial growth while suppressing development elsewhere. Understanding the Great Divergence remains essential because it shaped the modern global economy and continues to influence discussions about development and inequality today.",
   "questions": [
     {
       "id": "q1",
-      "stem": "What is the main topic of the lecture?",
+      "stem": "What is the main topic of the talk?",
       "options": [
-        "The economic rise of Western Europe and North America relative to other regions",
-        "The causes of the Industrial Revolution in Britain",
         "The history of colonial trade in Asia and Africa",
+        "The causes of the Industrial Revolution in Britain",
+        "The economic rise of Western Europe and North America relative to other regions",
         "The development of factory systems in the nineteenth century"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "type": "mainIdea",
-      "explanation": "The lecture introduces the Great Divergence, explaining how Western Europe and North America overtook the rest of the world economically."
+      "explanation": "The talk introduces the Great Divergence, explaining how Western Europe and North America overtook the rest of the world economically."
     },
     {
       "id": "q2",
-      "stem": "According to the lecture, what was the global distribution of wealth like before the Great Divergence?",
+      "stem": "Why does the speaker mention China and India?",
       "options": [
-        "Relatively even across major regions",
-        "Heavily concentrated in Western Europe",
-        "Dominated entirely by Asian empires",
-        "Completely unknown to historians"
+        "To give examples of regions that industrialized first",
+        "To explain where coal was easiest to find",
+        "To show that other regions once matched Europe economically",
+        "To describe the trade routes of colonial powers"
       ],
-      "correctIndex": 0,
-      "type": "detail",
-      "explanation": "The lecturer states that prior to the Great Divergence, the global distribution of wealth was relatively even, with China and India comparable to Europe."
+      "correctIndex": 2,
+      "type": "purpose",
+      "explanation": "Before the divergence, wealth was \"relatively even,\" and China and India \"were economically comparable to Europe.\" They show what the world looked like before Europe pulled ahead."
     },
     {
       "id": "q3",
       "stem": "Which of the following is mentioned as an explanation for the Great Divergence?",
       "options": [
-        "Secure property rights and competitive markets",
+        "The invention of the printing press",
         "A sudden decline in Asian agricultural output",
         "The spread of democracy across Europe",
-        "The invention of the printing press"
+        "Secure property rights and competitive markets"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "type": "detail",
-      "explanation": "The lecture mentions institutional factors such as secure property rights and competitive markets as one explanation for the divergence."
+      "explanation": "The talk mentions institutional factors such as secure property rights and competitive markets as one explanation for the divergence."
     },
     {
       "id": "q5",
-      "stem": "What does the professor imply about understanding the Great Divergence?",
+      "stem": "What does the speaker imply about understanding the Great Divergence?",
       "options": [
-        "It is still relevant to modern discussions about inequality",
-        "It is only useful for understanding British history",
-        "It has been completely explained by economic models",
-        "It is less important than studying ancient civilizations"
+        "It is still relevant to modern discussions about inequality.",
+        "It is only useful for understanding British history.",
+        "It has been completely explained by economic models.",
+        "It is less important than studying ancient civilizations."
       ],
       "correctIndex": 0,
       "type": "inference",
-      "explanation": "The professor says understanding the Great Divergence remains essential because it shaped the modern global economy and influences current discussions about development and inequality."
+      "explanation": "The speaker says understanding the Great Divergence remains essential because it shaped the modern global economy and influences current discussions about development and inequality."
     }
   ],
   "audioSegments": [

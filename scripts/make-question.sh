@@ -308,7 +308,9 @@ TMPL
       cat << 'TMPL'
 {
   "title": "TODO: Lecture title",
-  "transcript": "TODO: Full transcript of the lecture (45-120 sec reading)",
+  "subject": "TODO: biology / business / life sciences",
+  "format": "podcast",
+  "transcript": "TODO: 220-260 words: define, explain with an example, turn to a challenge, end on a fix",
   "questions": [
     {
       "id": "q1",
@@ -359,7 +361,7 @@ TMPL
         "TODO: Choice D"
       ],
       "correctIndex": 0,
-      "type": "vocabulary",
+      "type": "purpose",
       "explanation": "TODO: Explanation"
     }
   ],

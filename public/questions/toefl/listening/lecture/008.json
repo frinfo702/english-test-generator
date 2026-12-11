@@ -9,55 +9,55 @@
   "questions": [
     {
       "id": "q1",
-      "stem": "What is the main topic of the lecture?",
+      "stem": "What is the main topic of the talk?",
       "options": [
         "Government regulation of businesses",
-        "The four primary market structures in economics",
+        "The history of economic theory",
         "Pricing strategies for new companies",
-        "The history of economic theory"
+        "The four primary market structures in economics"
       ],
-      "correctIndex": 1,
+      "correctIndex": 3,
       "type": "mainIdea",
-      "explanation": "The lecture introduces and explains the four primary market structures in economics."
+      "explanation": "The talk introduces and explains the four primary market structures in economics."
     },
     {
       "id": "q2",
-      "stem": "Which market structure has many firms selling identical products?",
+      "stem": "Why does the speaker mention restaurants and clothing brands?",
       "options": [
-        "Monopoly",
-        "Oligopoly",
-        "Monopolistic competition",
-        "Perfect competition"
+        "To give examples of markets with identical products",
+        "To show which industries governments regulate",
+        "To explain why oligopolies are common",
+        "To give examples of monopolistic competition"
       ],
       "correctIndex": 3,
-      "type": "detail",
-      "explanation": "In perfect competition, there are many firms selling identical products."
+      "type": "purpose",
+      "explanation": "Restaurants and clothing brands illustrate monopolistic competition: many firms, each selling \"a slightly differentiated product.\" Identical products belong to perfect competition instead."
     },
     {
       "id": "q3",
-      "stem": "According to the lecture, why is strategic behavior common in an oligopoly?",
+      "stem": "According to the speaker, why is strategic behavior common in an oligopoly?",
       "options": [
-        "Because firms sell identical products",
         "Because each firm's decisions affect the others",
+        "Because firms sell identical products",
         "Because there are no barriers to entry",
         "Because prices are set by the government"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "type": "detail",
       "explanation": "In an oligopoly, each firm's decisions affect the others, so strategic behavior is common."
     },
     {
       "id": "q4",
-      "stem": "What does the professor imply about monopolies?",
+      "stem": "What does the speaker imply about monopolies?",
       "options": [
-        "They are the most efficient market structure",
-        "They do not exist in modern economies",
-        "They are often regulated to protect consumers",
-        "They always result in lower prices"
+        "They are often regulated to protect consumers.",
+        "They do not exist in modern economies.",
+        "They are the most efficient market structure.",
+        "They always result in lower prices."
       ],
-      "correctIndex": 2,
+      "correctIndex": 0,
       "type": "inference",
-      "explanation": "The professor states monopolies are frequently regulated by governments to prevent abuse of market power, implying regulation protects consumers."
+      "explanation": "The speaker states monopolies are frequently regulated by governments to prevent abuse of market power, implying regulation protects consumers."
     }
   ],
   "audioSegments": [

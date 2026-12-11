@@ -36,6 +36,19 @@ describe("ListeningTaskPage wrappers", () => {
     );
   });
 
+  it("says whether a talk is in a class or on a podcast", () => {
+    render(<LecturePage />);
+    const prompt = lastProps.listenPrompt as (data: object) => string;
+    const base = { title: "t", audioSegments: [] };
+    expect(prompt({ ...base, subject: "biology" })).toBe(
+      "Listen to a talk in a biology class.",
+    );
+    expect(prompt({ ...base, subject: "business", format: "podcast" })).toBe(
+      "Listen to a talk on a business podcast.",
+    );
+    expect(prompt(base)).toBe("Listen to an academic talk.");
+  });
+
   it("says where an announcement is heard, as the test does", () => {
     render(<AnnouncementPage />);
     const prompt = lastProps.listenPrompt as (data: object) => string;

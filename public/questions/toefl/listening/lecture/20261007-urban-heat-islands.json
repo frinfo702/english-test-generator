@@ -12,29 +12,29 @@
       "options": [
         "How forests release water into the air",
         "Why summer heat waves are becoming longer",
-        "Why cities are often warmer than surrounding areas",
-        "How cities measure their energy use"
+        "How cities measure their energy use",
+        "Why cities are often warmer than surrounding areas"
       ],
-      "correctIndex": 2,
+      "correctIndex": 3,
       "type": "mainIdea",
-      "explanation": "The lecturer introduces the urban heat island effect: cities being warmer than the countryside around them."
+      "explanation": "The speaker introduces the urban heat island effect: cities being warmer than the countryside around them."
     },
     {
       "id": "q2",
-      "stem": "Why does the lecturer describe the two neighborhoods?",
+      "stem": "Why does the speaker describe the two neighborhoods?",
       "options": [
-        "To show how much trees can affect local temperatures",
-        "To explain why some neighborhoods use more energy",
         "To compare the weather in two different cities",
+        "To explain why some neighborhoods use more energy",
+        "To show how much trees can affect local temperatures",
         "To argue that parking lots should be removed"
       ],
-      "correctIndex": 0,
-      "type": "inference",
+      "correctIndex": 2,
+      "type": "purpose",
       "explanation": "The two areas had the same weather; the only difference was tree cover, yet one was nearly four degrees cooler."
     },
     {
       "id": "q3",
-      "stem": "According to the lecturer, what do asphalt and concrete do?",
+      "stem": "According to the speaker, what do asphalt and concrete do?",
       "options": [
         "They reflect most sunlight back into the sky.",
         "They release water that cools the air.",
@@ -43,20 +43,20 @@
       ],
       "correctIndex": 3,
       "type": "detail",
-      "explanation": "The lecturer says these surfaces absorb sunlight during the day and release the heat slowly after dark."
+      "explanation": "The speaker says these surfaces absorb sunlight during the day and release the heat slowly after dark."
     },
     {
       "id": "q4",
-      "stem": "What will the lecturer most likely discuss next?",
+      "stem": "What will the speaker most likely discuss next?",
       "options": [
-        "The health effects of heat waves on older people",
         "Ways cities are trying to reduce heat, such as cool roofs",
+        "The health effects of heat waves on older people",
         "How plants release water through their leaves",
         "The history of building materials in cities"
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "type": "inference",
-      "explanation": "The lecturer ends by saying the class will next walk through strategies cities are using, starting with cool roofs."
+      "explanation": "The speaker ends by saying the class will next walk through strategies cities are using, starting with cool roofs."
     }
   ],
   "audioSegments": [

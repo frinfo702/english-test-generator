@@ -9,55 +9,55 @@
   "questions": [
     {
       "id": "q1",
-      "stem": "What is the main topic of the lecture?",
+      "stem": "What is the main topic of the talk?",
       "options": [
-        "The water cycle and its key processes",
-        "The causes of climate change",
         "The formation of ocean currents",
+        "The causes of climate change",
+        "The water cycle and its key processes",
         "The history of Earth science"
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "type": "mainIdea",
-      "explanation": "The lecture introduces the water cycle and explains its main processes."
+      "explanation": "The talk introduces the water cycle and explains its main processes."
     },
     {
       "id": "q2",
       "stem": "What happens during evaporation?",
       "options": [
-        "The sun heats water and turns it into vapor",
-        "Water vapor cools and forms clouds",
-        "Water falls back to Earth as rain or snow",
-        "Water accumulates in rivers and oceans"
+        "Water accumulates in rivers and oceans.",
+        "Water vapor cools and forms clouds.",
+        "Water falls back to Earth as rain or snow.",
+        "The sun heats water and turns it into vapor."
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "type": "detail",
       "explanation": "Evaporation occurs when the sun heats water and turns it into vapor or steam."
     },
     {
       "id": "q3",
-      "stem": "According to the lecture, what causes precipitation?",
+      "stem": "Why does the speaker mention groundwater?",
       "options": [
-        "The air can no longer hold the condensed water",
-        "The sun stops heating the ocean",
-        "Groundwater rises to the surface",
-        "Clouds move closer to the mountains"
+        "To describe where some of the collected water goes",
+        "To explain how clouds form over land",
+        "To show that the water supply is shrinking",
+        "To give an example of evaporation"
       ],
       "correctIndex": 0,
-      "type": "detail",
-      "explanation": "Precipitation occurs when so much water has condensed that the air cannot hold it anymore."
+      "type": "purpose",
+      "explanation": "Groundwater comes up in the collection stage: some water that falls \"soaks into the ground and becomes groundwater.\" It names one place collected water ends up."
     },
     {
       "id": "q5",
-      "stem": "What does the professor imply about individual water molecules?",
+      "stem": "What does the speaker imply about individual water molecules?",
       "options": [
-        "They move quickly through the cycle",
-        "They remain in the same location forever",
-        "They only exist in the atmosphere",
-        "They are not affected by temperature"
+        "They only exist in the atmosphere.",
+        "They remain in the same location forever.",
+        "They move quickly through the cycle.",
+        "They are not affected by temperature."
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "type": "inference",
-      "explanation": "The professor says individual water molecules can come and go in a hurry, implying they move quickly."
+      "explanation": "The speaker says individual water molecules can come and go in a hurry, implying they move quickly."
     }
   ],
   "audioSegments": [

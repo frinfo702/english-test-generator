@@ -9,7 +9,7 @@
   "questions": [
     {
       "id": "q1",
-      "stem": "What is the main purpose of the lecture?",
+      "stem": "What is the main purpose of the talk?",
       "options": [
         "To explain cognitive dissonance theory and how people resolve mental conflict",
         "To criticize Festinger's experimental methods",
@@ -18,46 +18,46 @@
       ],
       "correctIndex": 0,
       "type": "mainIdea",
-      "explanation": "The lecture introduces cognitive dissonance theory, describes its core concept, and explains how people reduce mental discomfort."
+      "explanation": "The talk introduces cognitive dissonance theory, describes its core concept, and explains how people reduce mental discomfort."
     },
     {
       "id": "q2",
-      "stem": "According to the lecture, what does cognitive dissonance refer to?",
+      "stem": "According to the speaker, what does cognitive dissonance refer to?",
       "options": [
-        "Mental discomfort from holding contradictory beliefs",
+        "The desire to seek social approval from peers",
         "The process of learning new information quickly",
         "A type of memory loss caused by stress",
-        "The desire to seek social approval from peers"
+        "Mental discomfort from holding contradictory beliefs"
       ],
-      "correctIndex": 0,
+      "correctIndex": 3,
       "type": "detail",
-      "explanation": "The lecturer defines cognitive dissonance as the mental discomfort that occurs when a person holds contradictory beliefs, values, or attitudes."
+      "explanation": "The speaker defines cognitive dissonance as the mental discomfort that occurs when a person holds contradictory beliefs, values, or attitudes."
     },
     {
       "id": "q3",
-      "stem": "Which of the following is NOT mentioned as a way to resolve cognitive dissonance?",
+      "stem": "Why does the speaker mention rationalizing purchases?",
       "options": [
-        "Seeking professional psychological counseling",
-        "Changing one of the conflicting beliefs",
-        "Acquiring new information that outweighs the dissonant belief",
-        "Reducing the importance of one of the cognitions"
+        "To give advice about spending money wisely",
+        "To show that the theory applies to everyday behavior",
+        "To describe a second experiment by Festinger",
+        "To explain why people regret large purchases"
       ],
-      "correctIndex": 0,
-      "type": "detail",
-      "explanation": "The lecture lists three methods to resolve dissonance: changing a belief, acquiring new information, and reducing importance. Counseling is not mentioned."
+      "correctIndex": 1,
+      "type": "purpose",
+      "explanation": "The talk ends by saying the theory \"helps explain many everyday behaviors, from rationalizing purchases to justifying difficult decisions.\" Purchases are an everyday example, not advice."
     },
     {
       "id": "q5",
-      "stem": "What does the professor imply about the highly paid participants in the experiment?",
+      "stem": "What does the speaker imply about the highly paid participants in the experiment?",
       "options": [
-        "They had an external justification for their behavior",
-        "They experienced more dissonance than the others",
-        "They were less honest than the one-dollar group",
-        "They found the task genuinely enjoyable"
+        "They were less honest than the one-dollar group.",
+        "They experienced more dissonance than the others.",
+        "They had an external justification for their behavior.",
+        "They found the task genuinely enjoyable."
       ],
-      "correctIndex": 0,
+      "correctIndex": 2,
       "type": "inference",
-      "explanation": "The professor says the highly paid participants could justify their lie by the large reward, implying they had an external justification and thus less dissonance."
+      "explanation": "The speaker says the highly paid participants could justify their lie by the large reward, implying they had an external justification and thus less dissonance."
     }
   ],
   "audioSegments": [

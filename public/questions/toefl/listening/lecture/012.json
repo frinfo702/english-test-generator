@@ -9,20 +9,20 @@
   "questions": [
     {
       "id": "q1",
-      "stem": "What is the main concept discussed in the lecture?",
+      "stem": "What is the main concept discussed in the talk?",
       "options": [
         "Traditional economic theory",
-        "Loss aversion in behavioral economics",
         "Marketing strategies for new products",
+        "Loss aversion in behavioral economics",
         "Investment portfolio management"
       ],
-      "correctIndex": 1,
+      "correctIndex": 2,
       "type": "mainIdea",
-      "explanation": "The lecture focuses on loss aversion as a key concept in behavioral economics."
+      "explanation": "The talk focuses on loss aversion as a key concept in behavioral economics."
     },
     {
       "id": "q2",
-      "stem": "According to the lecture, how do companies use loss aversion in marketing?",
+      "stem": "According to the speaker, how do companies use loss aversion in marketing?",
       "options": [
         "By offering discounts on bulk purchases",
         "By framing offers as preventing a loss",
@@ -35,29 +35,29 @@
     },
     {
       "id": "q3",
-      "stem": "What is the status quo bias?",
+      "stem": "Why does the speaker mention investors who hold onto losing stocks?",
       "options": [
-        "The tendency to make impulsive decisions",
-        "The preference for things to stay the same",
-        "The belief that current options are always best",
-        "The habit of comparing multiple choices"
+        "To warn listeners about risky investments",
+        "To show that investors usually decide rationally",
+        "To give another example of behavior that loss aversion explains",
+        "To explain how the status quo bias was first identified"
       ],
-      "correctIndex": 1,
-      "type": "vocabulary",
-      "explanation": "Status quo bias is the tendency to prefer things to remain the same due to fear of potential loss."
+      "correctIndex": 2,
+      "type": "purpose",
+      "explanation": "Loss aversion \"also helps explain why investors often hold onto losing stocks too long,\" because they are unwilling to accept a loss. It is a second example after marketing."
     },
     {
       "id": "q4",
-      "stem": "What does the professor imply about traditional economic theory?",
+      "stem": "What does the speaker imply about traditional economic theory?",
       "options": [
-        "It fully explains consumer behavior",
-        "It does not account for psychological biases",
-        "It has been replaced by behavioral economics",
-        "It is only useful for financial markets"
+        "It does not account for psychological biases.",
+        "It fully explains consumer behavior.",
+        "It has been replaced by behavioral economics.",
+        "It is only useful for financial markets."
       ],
-      "correctIndex": 1,
+      "correctIndex": 0,
       "type": "inference",
-      "explanation": "The professor contrasts traditional theory's assumption of rational decision-making with behavioral economics' recognition of psychological biases."
+      "explanation": "The speaker contrasts traditional theory's assumption of rational decision-making with behavioral economics' recognition of psychological biases."
     }
   ],
   "audioSegments": [
