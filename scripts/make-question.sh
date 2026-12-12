@@ -212,7 +212,21 @@ TMPL
         "D": "TODO: Response D"
       },
       "correct": "A",
-      "explanation": "TODO: Why this response is the most appropriate"
+      "explanation": "TODO: 20-35 words on why this response is the most appropriate",
+      "walkthrough": [
+        {
+          "label": "TODO: Stage name",
+          "text": "TODO: What kind of utterance this is."
+        },
+        {
+          "label": "TODO: Stage name",
+          "text": "TODO: How the correct response fits, and which trap it rules out."
+        }
+      ],
+      "background": {
+        "title": "TODO: 2-5 word title",
+        "text": "TODO: 2-3 sentences of fun context. Include one fact not in the audio; do not use the answer words."
+      }
     }
   ],
   "audioSegments": [
@@ -239,7 +253,21 @@ TMPL
       ],
       "correctIndex": 0,
       "type": "detail",
-      "explanation": "TODO: Explanation"
+      "explanation": "TODO: 20-35 words on why the key is right.",
+      "walkthrough": [
+        {
+          "label": "TODO: Stage name",
+          "text": "TODO: Which line holds the evidence."
+        },
+        {
+          "label": "TODO: Stage name",
+          "text": "TODO: How it leads to the answer, and which trap it rules out."
+        }
+      ],
+      "background": {
+        "title": "TODO: 2-5 word title",
+        "text": "TODO: 2-3 sentences of fun context. Include one fact not in the conversation; do not use the answer words."
+      }
     },
     {
       "id": "q2",
@@ -252,7 +280,21 @@ TMPL
       ],
       "correctIndex": 0,
       "type": "inference",
-      "explanation": "TODO: Explanation"
+      "explanation": "TODO: 20-35 words on why the key is right.",
+      "walkthrough": [
+        {
+          "label": "TODO: Stage name",
+          "text": "TODO: Which two lines must be combined."
+        },
+        {
+          "label": "TODO: Stage name",
+          "text": "TODO: The one inference step, and the overreach it rules out."
+        }
+      ],
+      "background": {
+        "title": "TODO: 2-5 word title",
+        "text": "TODO: 2-3 sentences of fun context. Include one fact not in the conversation; do not use the answer words."
+      }
     }
   ],
   "audioSegments": [
@@ -281,7 +323,21 @@ TMPL
       ],
       "correctIndex": 0,
       "type": "detail",
-      "explanation": "TODO: Explanation"
+      "explanation": "TODO: 20-35 words on why the key is right.",
+      "walkthrough": [
+        {
+          "label": "TODO: Stage name",
+          "text": "TODO: Where the announcement gives the detail."
+        },
+        {
+          "label": "TODO: Stage name",
+          "text": "TODO: How it leads to the answer, and which trap it rules out."
+        }
+      ],
+      "background": {
+        "title": "TODO: 2-5 word title",
+        "text": "TODO: 2-3 sentences of campus context. Include one fact not in the audio; do not use the answer words."
+      }
     },
     {
       "id": "q2",
@@ -294,7 +350,21 @@ TMPL
       ],
       "correctIndex": 0,
       "type": "inference",
-      "explanation": "TODO: Explanation"
+      "explanation": "TODO: 20-35 words on why the key is right.",
+      "walkthrough": [
+        {
+          "label": "TODO: Stage name",
+          "text": "TODO: Where the evidence is and what it says."
+        },
+        {
+          "label": "TODO: Stage name",
+          "text": "TODO: How the evidence leads to the answer, and which trap it rules out."
+        }
+      ],
+      "background": {
+        "title": "TODO: 2-5 word title",
+        "text": "TODO: 2-3 sentences of campus context. Include one fact not in the audio; do not use the answer words."
+      }
     }
   ],
   "audioSegments": [
@@ -323,7 +393,21 @@ TMPL
       ],
       "correctIndex": 0,
       "type": "mainIdea",
-      "explanation": "TODO: Explanation"
+      "explanation": "TODO: 20-35 words on why the key is right.",
+      "walkthrough": [
+        {
+          "label": "TODO: Stage name",
+          "text": "TODO: Where the lecture states the topic."
+        },
+        {
+          "label": "TODO: Stage name",
+          "text": "TODO: How the rest of the talk supports it."
+        }
+      ],
+      "background": {
+        "title": "TODO: 2-5 word title",
+        "text": "TODO: 2-3 sentences about the lecture topic. Include one fact not in the audio; do not use the answer words."
+      }
     },
     {
       "id": "q2",
@@ -336,7 +420,21 @@ TMPL
       ],
       "correctIndex": 0,
       "type": "detail",
-      "explanation": "TODO: Explanation"
+      "explanation": "TODO: 20-35 words on why the key is right.",
+      "walkthrough": [
+        {
+          "label": "TODO: Stage name",
+          "text": "TODO: Where the evidence is and what it says."
+        },
+        {
+          "label": "TODO: Stage name",
+          "text": "TODO: How the evidence leads to the answer, and which trap it rules out."
+        }
+      ],
+      "background": {
+        "title": "TODO: 2-5 word title",
+        "text": "TODO: 2-3 sentences of the lecture topic. Include one fact not in the audio; do not use the answer words."
+      }
     },
     {
       "id": "q3",
@@ -349,7 +447,21 @@ TMPL
       ],
       "correctIndex": 0,
       "type": "inference",
-      "explanation": "TODO: Explanation"
+      "explanation": "TODO: 20-35 words on why the key is right.",
+      "walkthrough": [
+        {
+          "label": "TODO: Stage name",
+          "text": "TODO: Where the evidence is and what it says."
+        },
+        {
+          "label": "TODO: Stage name",
+          "text": "TODO: How the evidence leads to the answer, and which trap it rules out."
+        }
+      ],
+      "background": {
+        "title": "TODO: 2-5 word title",
+        "text": "TODO: 2-3 sentences of the lecture topic. Include one fact not in the audio; do not use the answer words."
+      }
     },
     {
       "id": "q4",
@@ -362,7 +474,21 @@ TMPL
       ],
       "correctIndex": 0,
       "type": "purpose",
-      "explanation": "TODO: Explanation"
+      "explanation": "TODO: 20-35 words on why the key is right.",
+      "walkthrough": [
+        {
+          "label": "TODO: Stage name",
+          "text": "TODO: Where the evidence is and what it says."
+        },
+        {
+          "label": "TODO: Stage name",
+          "text": "TODO: How the evidence leads to the answer, and which trap it rules out."
+        }
+      ],
+      "background": {
+        "title": "TODO: 2-5 word title",
+        "text": "TODO: 2-3 sentences of the lecture topic. Include one fact not in the audio; do not use the answer words."
+      }
     }
   ],
   "audioSegments": [

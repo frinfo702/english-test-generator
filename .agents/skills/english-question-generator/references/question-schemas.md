@@ -10,6 +10,10 @@
 - 既存の `001.json` などはそのまま有効なIDとして扱う。連番に揃える必要はない。
 - `index.json` は Vite（`npm run dev` / `npm run build`）がディレクトリ内容から自動生成するので、手で編集しない。
 
+## 解説と背景知識
+
+各設問の `explanation` / `walkthrough` / `background`、Complete the Words の `context` / `walkthrough` / `items[].explanation` の書き方は `explanation-and-background.md` が正。長さ・例・自己チェックはそちらに従う。
+
 ---
 
 ## ディレクトリ対応表
@@ -61,7 +65,25 @@ everyday text（実用文）1本に2〜3問の設問を付ける（1ファイル
           ],
           "correctIndex": 1,
           "type": "factual",
-          "explanation": "The email states the library will be closed 'for renovation.'"
+          "explanation": "The email says the closure is \"for renovation,\" which matches undergoing renovation. The other options name changes the email never mentions.",
+          "walkthrough": [
+            {
+              "label": "Find the word",
+              "text": "The email gives the reason in one phrase: the library will be closed \"for renovation.\""
+            },
+            {
+              "label": "Match the paraphrase",
+              "text": "\"Undergoing renovation\" says the same thing in different words. Expansion, digital-only access, and relocation are not in the text."
+            },
+            {
+              "label": "Check the date",
+              "text": "The March 15-22 closure is temporary, so it does not support a permanent change such as relocation."
+            }
+          ],
+          "background": {
+            "title": "More than books",
+            "text": "Many US public libraries lend tools, museum passes, and even seeds. A building project usually moves those services to a branch instead of suspending them."
+          }
         },
         {
           "id": "q2",
@@ -74,7 +96,25 @@ everyday text（実用文）1本に2〜3問の設問を付ける（1ファイル
           ],
           "correctIndex": 2,
           "type": "inference",
-          "explanation": "Resources are available 'digitally through the student portal.'"
+          "explanation": "The email says resources are available \"digitally through the student portal,\" so students can still reach them online during the closure.",
+          "walkthrough": [
+            {
+              "label": "Locate the line",
+              "text": "The second sentence names the alternative: resources are available \"digitally through the student portal.\""
+            },
+            {
+              "label": "Take one step",
+              "text": "If the resources are online, students do not lose access during the closure. C states exactly that."
+            },
+            {
+              "label": "Reject the extremes",
+              "text": "A says no access at all, and B says every service moves north. Both go beyond what the email says."
+            }
+          ],
+          "background": {
+            "title": "One login",
+            "text": "US campus libraries often lend laptops, chargers, and headphones for the semester. Some also run a 24-hour study space in a nearby building."
+          }
         }
       ]
     }
@@ -86,6 +126,7 @@ everyday text（実用文）1本に2〜3問の設問を付ける（1ファイル
 
 - 1ファイル = 1テキスト（`texts` は要素1つ）。アプリ側で2本を組み合わせてモジュールにする
 - `textType`: 実問題21問では email が約6割、message exchange / live chat が約2割、advertisement・news article・tips が残り。ほかに notice, social media post, sign, menu, schedule, form, receipt も使える。画面上部の「Read an email.」などの指示文は `layout` と `textType` から作られる
+- 各設問に `explanation`（20〜35語）、`walkthrough`（2〜4段・`{label?, text}`）、`background`（`{title?, text}`・text 25〜60語）を置く。`background` は本文にない事実を1つ入れ、正解の語は書かない。日本の学習者が知らない習慣（lease deposit, tip, donation center, co-op board）を優先する。書き方は `explanation-and-background.md`
 - `layout`（表示レイアウト。省略時は `textType` から推定）:
   - `"email"`: `content` を `From:` / `To:` / `Subject:` 行 → 空行 → 本文 の形で書く。ヘッダーが枠付きボックスで表示される
   - `"chat"`: スマホ画面の吹き出し。`content` の代わりに `messages: [{ "sender", "time", "text" }]`（2〜3人、最初の発言者が右寄せ）
@@ -124,7 +165,21 @@ everyday text（実用文）1本に2〜3問の設問を付ける（1ファイル
         "D. conceal"
       ],
       "correctIndex": 1,
-      "explanation": "'Secrete' means to produce and release a substance."
+      "explanation": "In context, \"secrete\" describes polyps building hard skeletons, so it means to produce and release a substance.",
+      "walkthrough": [
+        {
+          "label": "Read the context",
+          "text": "The polyp \"secretes calcium carbonate to form hard skeletons.\" The material is produced and left behind, which rules out taking something in."
+        },
+        {
+          "label": "Test the options",
+          "text": "\"Produce and release\" matches that action. \"Dissolve\" and \"absorb\" move the wrong way, and \"conceal\" means to hide."
+        }
+      ],
+      "background": {
+        "title": "Animal architects",
+        "text": "Coral polyps are tiny animals related to jellyfish. At night they open a ring of tentacles to catch plankton, and the reef becomes a busy feeding ground."
+      }
     },
     {
       "id": "q2",
@@ -137,7 +192,21 @@ everyday text（実用文）1本に2〜3問の設問を付ける（1ファイル
         "D. Its larger size"
       ],
       "correctIndex": 1,
-      "explanation": "Barrier reefs are 'separated from land by lagoons.'"
+      "explanation": "The passage defines barrier reefs as those \"separated from land by lagoons,\" which is exactly B.",
+      "walkthrough": [
+        {
+          "label": "Find the definition",
+          "text": "Paragraph 1 contrasts the two reef types: barrier reefs are \"separated from land by lagoons.\""
+        },
+        {
+          "label": "Match the wording",
+          "text": "B repeats that separation. Shape, depth, and size are not offered as the distinguishing feature."
+        }
+      ],
+      "background": {
+        "title": "Three reef types",
+        "text": "Reefs are usually classed as fringing, barrier, or atoll. The classes depend on the reef's position relative to the coast and on how the reef grows over time."
+      }
     }
   ]
 }
@@ -148,6 +217,7 @@ everyday text（実用文）1本に2〜3問の設問を付ける（1ファイル
 - `type`（設問種別）: `"vocabulary"`（closest in meaning）/ `"detail"` / `"rhetoricalPurpose"`（Why does the author mention X?）/ `"insertSentence"`（文挿入）/ `"negativeFactual"`（NOT / EXCEPT）/ `"inference"`。`"mainIdea"` は旧データ用で、実問題20問に1問もないので新規では作らない
 - `correctIndex`: 0始まり、4択、単一正解
 - パッセージ: 160〜250語（■ は数えない）、3段落（まれに4段落、`\n\n` 区切り）、タイトル付き
+- 各設問に `walkthrough`（2〜4段・`{label?, text}`）と `background`（`{title?, text}`・text 25〜60語）を置く。`background` はパッセージの概念の起源・数字・現在とのつながりから1つ選び、本文にない事実を入れる。正解の語は書かない
 - 設問数: 5問固定。本文の順に並べ、insertSentence は最後に置く
 - 書き方と誤答の作り方は `toefl-reading-generator` スキルを参照
 
@@ -163,7 +233,21 @@ everyday text（実用文）1本に2〜3問の設問を付ける（1ファイル
   "stem": "Where would the following sentence best fit in paragraph 3? \"These so-called urchin barrens could persist for decades, supporting only a fraction of the life that kelp forests once held.\"",
   "options": ["■ (A)", "■ (B)", "■ (C)", "■ (D)"],
   "correctIndex": 1,
-  "explanation": "'These so-called urchin barrens' refers back to the 'barren seafloors' in the sentence just before (B)."
+  "explanation": "\"These so-called urchin barrens\" refers back to the \"barren seafloors\" in the sentence just before (B).",
+  "walkthrough": [
+    {
+      "label": "Follow the pointer",
+      "text": "\"These so-called urchin barrens\" needs a plural noun phrase just before it. Only B ends with \"barren seafloors.\""
+    },
+    {
+      "label": "Check the fit",
+      "text": "Placed at B, the sentence explains what the barren areas are called. At the other marks, \"these\" has no clear referent."
+    }
+  ],
+  "background": {
+    "title": "Underwater forests",
+    "text": "Kelp forests shelter sea otters, fish, and urchins. When urchins lose their predators, they can strip a forest to bare rock."
+  }
 }
 ```
 
@@ -176,17 +260,82 @@ everyday text（実用文）1本に2〜3問の設問を付ける（1ファイル
 ```json
 {
   "paragraph": "Glaciers are large masses of ice that move slowly over land. They form in places where more snow falls in winter than melts in summer. Over many years, the snow is pressed into dense ice. As a glacier moves, it carves valleys and carries rocks over long distances. Today, many glaciers are shrinking because temperatures around the world are rising. Scientists study glaciers to learn how the climate has changed.",
+  "context": "Glaciers are slow-moving masses of ice that reshape the land and preserve a record of past climate. The paragraph moves from how they form to how they change the land.",
+  "walkthrough": [
+    {
+      "label": "First pass",
+      "text": "Fill the grammar words first: pronouns, articles, and prepositions. Their form is decided by the sentence, not by the topic."
+    },
+    {
+      "label": "Second pass",
+      "text": "For the rest, name the part of speech and the agreement, then choose the word that fits both the hint and the meaning."
+    }
+  ],
+  "background": {
+    "title": "Frozen fresh water",
+    "text": "Most of the world's fresh water is frozen in glaciers and ice sheets. The largest, in Antarctica, is more than four kilometers thick in places."
+  },
   "items": [
-    { "index": 0, "hint": "fo", "answer": "form" },
-    { "index": 1, "hint": "pla", "answer": "places" },
-    { "index": 2, "hint": "mo", "answer": "more" },
-    { "index": 3, "hint": "fa", "answer": "falls" },
-    { "index": 4, "hint": "win", "answer": "winter" },
-    { "index": 5, "hint": "me", "answer": "melts" },
-    { "index": 6, "hint": "sum", "answer": "summer" },
-    { "index": 7, "hint": "ma", "answer": "many" },
-    { "index": 8, "hint": "t", "answer": "the" },
-    { "index": 9, "hint": "i", "answer": "is" }
+    {
+      "index": 0,
+      "hint": "fo",
+      "answer": "form",
+      "explanation": "The subject \"They\" refers to glaciers, so the clause needs a plural present-tense verb. \"Form\" fits the hint and means \"come into being.\" \"For\" is a preposition and would leave the clause without a verb."
+    },
+    {
+      "index": 1,
+      "hint": "pla",
+      "answer": "places",
+      "explanation": "After \"in,\" the sentence needs a plural noun for locations. \"Places\" fits the hint and the idea that glaciers exist in specific regions. \"Plans\" is also plural, but glaciers do not form in plans."
+    },
+    {
+      "index": 2,
+      "hint": "mo",
+      "answer": "more",
+      "explanation": "The comparison \"more snow ... than melts\" needs a quantity word before \"snow.\" \"More\" fits the hint and pairs with \"than.\" \"Most\" would need \"of the\" and would change the comparison."
+    },
+    {
+      "index": 3,
+      "hint": "fa",
+      "answer": "falls",
+      "explanation": "The subject \"snow\" is uncountable, so the present-tense verb takes -s. \"Falls\" fits the hint and contrasts with \"melts\" in the same clause. \"Fell\" is past tense and breaks the present-tense description."
+    },
+    {
+      "index": 4,
+      "hint": "win",
+      "answer": "winter",
+      "explanation": "The pair \"winter ... summer\" names the two seasons being compared. \"Winter\" fits the hint and the snow-melting contrast. \"Wind\" is weather, but it does not pair with \"summer.\""
+    },
+    {
+      "index": 5,
+      "hint": "me",
+      "answer": "melts",
+      "explanation": "The subject is \"snow,\" so the present-tense verb takes -s. \"Melts\" fits the hint and completes the \"more ... than ...\" comparison. \"Melt\" would not agree with its subject."
+    },
+    {
+      "index": 6,
+      "hint": "sum",
+      "answer": "summer",
+      "explanation": "The comparison needs the second season after \"than.\" \"Summer\" fits the hint and contrasts with \"winter.\" \"Summit\" is a mountain top, not a season."
+    },
+    {
+      "index": 7,
+      "hint": "ma",
+      "answer": "many",
+      "explanation": "The phrase \"over many years\" needs a quantity word before the plural noun \"years.\" \"Many\" fits the hint. \"May\" is a modal and cannot modify \"years.\""
+    },
+    {
+      "index": 8,
+      "hint": "t",
+      "answer": "the",
+      "explanation": "The noun \"snow\" is specific here: it is the snow just mentioned. \"The\" fits the hint and marks that shared reference. \"To\" would turn the phrase into a prepositional one and break the clause."
+    },
+    {
+      "index": 9,
+      "hint": "i",
+      "answer": "is",
+      "explanation": "The subject \"snow\" is uncountable and singular, so the verb is \"is.\" \"Is\" fits the hint and carries the passive \"is pressed.\" \"In\" is a preposition and leaves the clause without a verb."
+    }
   ]
 }
 ```
@@ -194,6 +343,10 @@ everyday text（実用文）1本に2〜3問の設問を付ける（1ファイル
 **フィールド仕様:**
 
 - `paragraph`: 元の全文。伏せ字や `_` は保存しない
+- `context`: 1〜2文・15〜30語。段落が何について、どう進むか（Magoosh の "Determine the passage context" にあたる）
+- `walkthrough`: 2〜3段・合計40〜70語。`{ "label", "text" }` の配列。解く手順（first pass / second pass）を書く
+- `background`: `{ "title"?, "text" }`。`text` は2〜3文・25〜60語。段落の話題の余談で、本文にない事実を1つ入れる。正解の語は書かない
+- `items[].explanation`: 各25〜45語。空欄ごとに「品詞・形 → hint と文脈でなぜその語か → hint に合うが落ちる別の語」を書く。`items` の `hint` / `answer` は触らない
 - `items[].index`: 段落内の出現順（0始まり）
 - `items[].answer`: 正解の完全な単語（句読点を含めない）
 - `items[].hint` = `answer` の先頭 **floor(len/2) 文字**（例: of→o, the→t, and→a, each→ea, which→wh, moves→mo, places→pla, training→trai, increased→incr, flexibility→flexi）。UIでは hint が表示済みで、解答者は残り ceil(len/2) 文字を入力する
@@ -505,7 +658,25 @@ everyday text（実用文）1本に2〜3問の設問を付ける（1ファイル
         "D": "The city is paying for all of it."
       },
       "correct": "B",
-      "explanation": "B answers indirectly: nobody can say how long, because the work hasn't begun. A reuses \"long\" for length, and C answers since when."
+      "explanation": "B answers indirectly: nobody can give a duration because the work has not started. A reuses \"long\" for length, and C answers since when.",
+      "walkthrough": [
+        {
+          "label": "Read the question",
+          "text": "\"How long\" asks for a duration, so a length, a starting point, or a cost cannot answer it."
+        },
+        {
+          "label": "Test B",
+          "text": "\"They haven't even started yet\" explains why no duration is available. It responds to the question by giving the reason it cannot be answered."
+        },
+        {
+          "label": "Cut the traps",
+          "text": "A reuses \"long\" for physical length, C answers \"since when,\" and D answers who pays."
+        }
+      ],
+      "background": {
+        "title": "Repairs on hold",
+        "text": "In many US cities, bridge repairs are scheduled years in advance. A project can close lanes for months, and residents often hear the timeline through local news alerts."
+      }
     }
   ],
   "audioSegments": [
@@ -517,6 +688,7 @@ everyday text（実用文）1本に2〜3問の設問を付ける（1ファイル
 **フィールド仕様:**
 
 - `context`: 状況ラベル（例: "Asking about duration", "Making a suggestion"）。画面には出ない
+- `questions[]`: `explanation`（20〜35語）、`walkthrough`（2〜4段・`{label?, text}`）、`background`（`{title?, text}`・text 25〜60語）を置く。`background` は慣用句や社会習慣の余談で、答えの語は書かない
 - `questions[].options`: オブジェクト形式で `"A"`〜`"D"` の4択。旧データには3択もある
 - `questions[].correct`: アルファベット文字列
 - `audioSegments`: 発話1つ（応答は音声にしない）。`role` は `"Man"` / `"Woman"`（旧データは Student / Friend など）
@@ -546,7 +718,25 @@ everyday text（実用文）1本に2〜3問の設問を付ける（1ファイル
       ],
       "correctIndex": 1,
       "type": "detail",
-      "explanation": "He says, \"I'll leave them by my front door on Wednesday night.\" Thursday is the woman's day off, and Saturday was the original plan."
+      "explanation": "He says, \"I'll leave them by my front door on Wednesday night.\" Thursday is the woman's day off, not his.",
+      "walkthrough": [
+        {
+          "label": "Find the promise",
+          "text": "At the end, the man commits to a time: \"I'll leave them by my front door on Wednesday night.\""
+        },
+        {
+          "label": "Check the other days",
+          "text": "Saturday was the old plan, and Thursday belongs to the woman. Wednesday evening is the only time he names for himself."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "\"On Thursday morning\" borrows the woman's day off, which is when she will collect the bags, not when he will put them out."
+        }
+      ],
+      "background": {
+        "title": "Why the bins overflow",
+        "text": "US charity shops often close before residents get home from work, so the bins outside supermarkets fill up fast. Some towns fine people who leave bags beside a full bin."
+      }
     },
     {
       "id": "q2",
@@ -559,7 +749,21 @@ everyday text（実用文）1本に2〜3問の設問を付ける（1ファイル
       ],
       "correctIndex": 1,
       "type": "inference",
-      "explanation": "Donations are now weekdays nine to five, and the woman says that's \"awkward with your job.\" The bins were full, and Thursday is the woman's day off, not his."
+      "explanation": "Donations are now weekdays nine to five, and the woman calls that \"awkward with your job,\" so he must work on weekdays.",
+      "walkthrough": [
+        {
+          "label": "Connect two lines",
+          "text": "The new hours are weekdays only, and the woman says that is \"awkward with your job.\" The comment only makes sense if his job is also on weekdays."
+        },
+        {
+          "label": "Test the alternatives",
+          "text": "He tried the supermarket bins, so he does not prefer them. He still has the bags, and Thursday is the woman's day off."
+        }
+      ],
+      "background": {
+        "title": "The donation run",
+        "text": "US charity shops often close before residents get home from work, so the bins outside supermarkets fill up fast. Some towns fine people who leave bags beside a full bin."
+      }
     }
   ],
   "audioSegments": [
@@ -576,6 +780,7 @@ everyday text（実用文）1本に2〜3問の設問を付ける（1ファイル
 **フィールド仕様:**
 
 - `transcript`: 全文文字起こし。45〜100語、3〜7ターン（多くは5〜7）
+- 各設問に `walkthrough`（2〜4段・`{label?, text}`）と `background`（`{title?, text}`・text 25〜60語）を置く。`background` は場面の習慣や、会話に出た道具・サービスの余談で、答えの語は書かない
 - `audioSegments[].role`: `"Man"` と `"Woman"`。声はこの名前の性別で配役される。旧データには Student/Professor などの役割名がある
 - `questions[].type`: `"detail"` / `"inference"`（次の行動・提案を含む）/ `"attitude"` / `"purpose"`（「X に言及したのは〜を示すため」）
 - `options`: 配列形式（4択）。記号なしの短い句で、4つの文法形をそろえる
@@ -608,7 +813,21 @@ everyday text（実用文）1本に2〜3問の設問を付ける（1ファイル
       ],
       "correctIndex": 2,
       "type": "detail",
-      "explanation": "Tickets are \"free if you bring a canned food item for the campus food pantry,\" so giving food to the pantry is the way in."
+      "explanation": "Tickets are \"free if you bring a canned food item for the campus food pantry,\" so giving food to the pantry is the way in.",
+      "walkthrough": [
+        {
+          "label": "Find the condition",
+          "text": "After the price, the speaker adds an exception: tickets are free \"if you bring a canned food item for the campus food pantry.\""
+        },
+        {
+          "label": "Match the paraphrase",
+          "text": "Bringing a canned item for the pantry is donating food to it. The student cooks and the association are in the talk, but neither is tied to free entry."
+        }
+      ],
+      "background": {
+        "title": "Campus food pantries",
+        "text": "Many US colleges run a food pantry where students can pick up groceries without paying. Clubs often collect cans at their events to keep its shelves stocked during the semester."
+      }
     },
     {
       "id": "q2",
@@ -621,7 +840,21 @@ everyday text（実用文）1本に2〜3問の設問を付ける（1ファイル
       ],
       "correctIndex": 1,
       "type": "inference",
-      "explanation": "Tickets cost \"five dollars at the door\" unless you bring a can, so students who arrive without one will have to pay to enter."
+      "explanation": "Tickets cost \"five dollars at the door\" unless you bring a can, so students who arrive without one will have to pay to enter.",
+      "walkthrough": [
+        {
+          "label": "Read the rule both ways",
+          "text": "The speaker gives a price and an exception: five dollars at the door, but free with a canned food item for the campus food pantry."
+        },
+        {
+          "label": "Take one step",
+          "text": "Without a can, the exception does not apply, so the price does. Tickets are sold \"at the door,\" not in advance, and the performance and cooking are never limited."
+        }
+      ],
+      "background": {
+        "title": "Cultural nights",
+        "text": "International student groups at US universities often hold one big evening a year with home cooking, music and dance. Members may spend weeks rehearsing and testing recipes for it."
+      }
     }
   ],
   "audioSegments": [
@@ -637,6 +870,7 @@ everyday text（実用文）1本に2〜3問の設問を付ける（1ファイル
 
 - `setting`: 聞く場所。"in a classroom" / "on the campus radio" / "at a student club meeting" / "in an auditorium" / "at a school event" のように前置詞から書き、ピリオドなし
 - `transcript`: 全文文字起こし。55〜85語、4〜7文、1名（`audioSegments` と同じ文）
+- 各設問に `walkthrough`（2〜4段・`{label?, text}`）と `background`（`{title?, text}`・text 25〜60語）を置く。`background` はキャンパス文化の余談で、答えの語は書かない
 - `questions[].type`: `"detail"` / `"inference"` / `"mainIdea"` / `"purpose"`（本番10問は 6 / 2 / 1 / 1）
 - `options`: 配列形式（4択）。文はピリオドあり、句はなし。1問の4つはそろえる
 - `correctIndex`: 0始まり
@@ -668,7 +902,21 @@ everyday text（実用文）1本に2〜3問の設問を付ける（1ファイル
       ],
       "correctIndex": 1,
       "type": "mainIdea",
-      "explanation": "The speaker opens by announcing the subject: how coral reefs form. The rest of the talk explains that process."
+      "explanation": "The speaker opens by announcing the subject: how coral reefs form. The rest of the talk explains that process.",
+      "walkthrough": [
+        {
+          "label": "Listen to the opening",
+          "text": "The first sentence sets the agenda: \"Today we'll discuss how coral reefs form.\""
+        },
+        {
+          "label": "Check the scope",
+          "text": "Reproduction, temperature, and conservation may come up, but the opening promise is formation, so B is the topic."
+        }
+      ],
+      "background": {
+        "title": "Built from the bottom",
+        "text": "Coral reefs cover less than one percent of the ocean floor, yet they shelter about a quarter of all marine species. That makes them one of the densest habitats on Earth."
+      }
     },
     {
       "id": "q2",
@@ -681,7 +929,21 @@ everyday text（実用文）1本に2〜3問の設問を付ける（1ファイル
       ],
       "correctIndex": 1,
       "type": "detail",
-      "explanation": "The speaker says polyps \"secrete calcium carbonate\" to build hard skeletons, which is their role in reef formation."
+      "explanation": "The speaker says polyps \"secrete calcium carbonate\" to build hard skeletons, which is their role in reef formation.",
+      "walkthrough": [
+        {
+          "label": "Find the process",
+          "text": "Right after the topic sentence, the speaker explains that polyps \"secrete calcium carbonate to form hard skeletons.\""
+        },
+        {
+          "label": "Match the role",
+          "text": "That material becomes the reef structure. Eating algae, attracting fish, and cleaning water are not given as their building role."
+        }
+      ],
+      "background": {
+        "title": "A shared skeleton",
+        "text": "A reef is not one animal but a colony. Thousands of polyps can share a single structure, and each one opens a ring of tentacles at night to feed."
+      }
     }
   ],
   "audioSegments": [
@@ -698,6 +960,7 @@ everyday text（実用文）1本に2〜3問の設問を付ける（1ファイル
 - `subject`: 分野。導入文の "in a {subject} class" / "on a {subject} podcast" に入る（"biology"、"business"、"life sciences"）
 - `format`: ポッドキャストなら `"podcast"`。授業は省く。本番は半分強がポッドキャスト
 - `transcript`: 全文文字起こし。220〜260語、1名（本番8本は222〜253語。テストは旧データのため170語から許す）。`audioSegments` は段落ごと
+- 各設問に `walkthrough`（2〜4段・`{label?, text}`）と `background`（`{title?, text}`・text 25〜60語）を置く。`background` は講義の概念の起源・数字・現在とのつながりで、答えの語は書かない
 - `questions[].type`: `"mainIdea"` / `"detail"` / `"purpose"` / `"inference"`。4問で mainIdea 1・purpose 1・detail と inference。`"vocabulary"` は本番に出ていないので使わない
 - `options`: 配列形式（4択）。文はピリオドあり、句はなし。1問の4つはそろえる
 - `correctIndex`: 0始まり

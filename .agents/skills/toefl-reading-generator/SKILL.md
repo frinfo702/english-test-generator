@@ -12,6 +12,7 @@ description: >
 ## 先に確認すること
 
 - `../english-question-generator/references/question-schemas.md` を先に読む
+- `../english-question-generator/references/explanation-and-background.md` を先に読む
 - 生成対象タスクの既存サンプルを `public/questions/toefl/reading/` で確認する
 
 ## タスク一覧
@@ -45,6 +46,7 @@ description: >
   - 似た綴り: pa→part（past ではない）、w→way / w→why、re→relax（reach ではない）、gr→grain（grown ではない）、pla→plants（planet ではない）、astro→astronauts（astronomer ではない）、ra→range（ranger ではない）
   - 成句: for the most part / for example / on the other hand / such as / the higher …, the colder …
 - 正解はすべて小文字の1語。文頭の語・固有名詞・数字・ハイフン語（bottom-up, mid-twentieth）・1文字語は空欄にならず、そこで1語ずれる
+- **解説**: `items` を確定したあとに書く。`context`（1〜2文・15〜30語）、`walkthrough`（2〜3段・合計40〜70語）、`background`（`{title?, text}`・text 25〜60語）。各 `items[].explanation`（10個・各25〜45語）は「品詞・形 → hint と文脈でなぜその語か → hint に合うが落ちる別の語」の3点。`items` の `hint` / `answer` は触らない（`fill-blanks.py` を再実行しても、answer が変わらなければ explanation は残る）
 
 ### Read in Daily Life
 
@@ -83,6 +85,8 @@ description: >
 
 - 短い句で、4つの文型をそろえる（全部 By + -ing、全部 To + 動詞、全部 That she …、全部名詞句）。文末のピリオドは付けても付けなくてもよいが、4つでそろえる
 - 正解の位置を問題ごとに散らす
+- **解説**: 各設問に `explanation`（20〜35語）と `walkthrough`（2〜4段・合計50〜90語）。detail は最も紛らわしい誤答が本文のどの別情報をどう結び付けたかを `walkthrough` の最後で切る（例: 休暇の代理を問われて「本人の仕事」を選ばせる）。inference は根拠2つ→1歩を段にする
+- **背景知識**: 各設問に `background`（`{title?, text}`・text 25〜60語）。日本の学習者が知らない習慣（lease deposit, tip, donation center, co-op board, HOA）を優先し、本文にない事実を入れる
 
 ### Read an Academic Passage
 
@@ -96,6 +100,7 @@ description: >
 - 専門語はその場で言い換える: 同格（neonicotinoids, a class of pesticides）、ダッシュ（chemosynthesis—a process where …）、known as（granular ice known as firn）
 - 語彙は B2〜C1 の学術語（facilitate, arduous, exacerbate, mitigate, elusive, prevalent, imperceptible）。ヘッジ（may, might, likely, is believed to, suggests）と談話標識（However, Moreover, For instance, Consequently, In contrast, Despite …）を多めに使う
 - 話題: 人類史・考古学、歴史、心理学・脳科学、生物・生態、地学・環境、天文、経済、技術、芸術。背景知識なしで解けること
+- **背景知識**: 各設問に `background`（`{title?, text}`・text 25〜60語）。パッセージの概念の起源・数字・現在とのつながりから1つ選び、本文にない事実を入れる。5問で同じ話を繰り返さず、設問ごとに違う角度を選ぶ。正解の語は書かない
 
 `public/questions/toefl/reading/academic/` の既存データ（20261007-*）は旧方針で作ったもので mainIdea を含み、insertSentence がない。形式の参考にだけ使い、設問構成はこの節に従う。
 
@@ -117,7 +122,18 @@ description: >
 
 - 4つの長さと文型をそろえる（全部「It + 動詞 …」、全部「To + 動詞 …」、全部名詞句）
 - 正解の位置を問題ごとに散らす
-- explanation は本文を引用して、正解の根拠と、一番まぎらわしい誤答が違う理由を書く
+- explanation は正解の核心を1〜2文（20〜35語）。根拠→橋渡し→罠の切断の手順は `walkthrough` に分ける
+
+## 解説と背景知識
+
+書き方は `../english-question-generator/references/explanation-and-background.md`。全タスク共通で、各設問に次の3つを入れる。
+
+- `explanation`（20〜35語）: 正解の核心を1〜2文で言い切る
+- `walkthrough`（2〜4段・合計50〜90語）: `{label?, text}` の配列。根拠→橋渡し→罠の切断の順
+- `background`（`{title?, text}`・text 25〜60語）: 折りたたみで見せる余談。本文にない事実を1つ入れ、正解の語は書かない
+- Complete the Words: 設問がないので、ファイル直下に `context`（1〜2文）と `walkthrough`（2〜3段）と `background`、各空欄に `items[].explanation`（10個・各25〜45語）
+
+`explanation` と `walkthrough` は役割を分ける。前者は結論、後者は道。同じ文を繰り返さない。
 
 ## 自己チェック（保存前に必ず確認）
 
@@ -131,6 +147,10 @@ description: >
 - [ ] Academic: vocabulary の誤答3つが、どれもその文に入れて意味が通る
 - [ ] Academic: insertSentence の挿入文が指す語句が、正解の ■ の直前の文にしかない
 - [ ] 正解の根拠が本文中に1か所で特定でき、distractor が本文の語を流用している（vocabulary は除く。誤答はその文に入る語であればよい）
+- [ ] 各設問の explanation が20〜35語で、正解の核心を言い切っている
+- [ ] 各設問の walkthrough が2〜4段・合計50〜90語で、根拠→橋渡し→罠の切断を含む
+- [ ] 各設問の background が `{title?, text}` で、text が25〜60語、本文にない事実を含み、正解の語を含まない
+- [ ] Complete the Words: context が1〜2文、walkthrough が2〜3段、items[].explanation が10個・各25語以上
 - [ ] `npx vitest run src/lib/toefl-reading` が通る
 
 ## 実行手順
@@ -139,5 +159,6 @@ description: >
    - `generate-template.py` はスキル内の `scripts/` に同梱されているPythonスクリプト
    - 使用例: `python3 .agents/skills/toefl-reading-generator/scripts/generate-template.py daily-life`
 2. `TODO` を本番問題に置換（Complete the Words は paragraph だけ書き、`python3 .agents/skills/toefl-reading-generator/scripts/fill-blanks.py <json>` で items を埋める）
-3. JSON構造を `question-schemas.md` と照合
-4. 保存先パスを報告
+3. 解説と背景知識を書く。設問は `explanation` / `walkthrough` / `background`。Complete the Words は items 確定後に `context` / `walkthrough` / `items[].explanation` / `background`
+4. JSON構造を `question-schemas.md` と照合
+5. 保存先パスを報告

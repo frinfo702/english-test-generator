@@ -14,27 +14,20 @@ import { useElapsedTimer } from "../../../hooks/useElapsedTimer";
 import { useQuestion } from "../../../hooks/useQuestion";
 import { useScoreHistory } from "../../../hooks/useScoreHistory";
 import { NextQuestionButton } from "../../../components/question/NextQuestionButton";
-import {
-  findAnswerPosition,
-  getExpectedSuffix,
-  type CompleteWordsItem,
-} from "./completeWords";
+import { findAnswerPosition, getExpectedSuffix } from "./completeWords";
+import type { CompleteWordsData } from "./completeWords";
+import { CompleteWordsReview } from "./CompleteWordsReview";
 import styles from "./CompleteWordsPage.module.css";
 import { PixelCheckIcon } from "../../../components/ui/PixelCheckIcon";
 import { ResultSummary } from "../../../components/question/ResultSummary";
 
 const TASK_ID = "toefl/reading/complete-words";
 
-interface ProblemData {
-  paragraph: string;
-  items: CompleteWordsItem[];
-}
-
 export function CompleteWordsPage() {
   const navigate = useNavigate();
   const questionId = useQuestionId();
   const { data, file, loading, error, loadById } =
-    useQuestion<ProblemData>(TASK_ID);
+    useQuestion<CompleteWordsData>(TASK_ID);
   const { saveScore } = useScoreHistory();
   const trial = useTrialItem();
   const {
@@ -340,16 +333,27 @@ export function CompleteWordsPage() {
               <NextQuestionButton taskId={TASK_ID} variant="secondary" />
             </div>
           ) : (
-            <ResultSummary
-              correct={score?.correct ?? 0}
-              total={score?.total ?? 0}
-              actions={
-                <>
-                  <BackButton onClick={handleBackToList} variant="secondary" />
-                  <NextQuestionButton taskId={TASK_ID} />
-                </>
-              }
-            />
+            <>
+              <ResultSummary
+                correct={score?.correct ?? 0}
+                total={score?.total ?? 0}
+                actions={
+                  <>
+                    <BackButton
+                      onClick={handleBackToList}
+                      variant="secondary"
+                    />
+                    <NextQuestionButton taskId={TASK_ID} />
+                  </>
+                }
+              />
+              <CompleteWordsReview
+                items={data.items}
+                context={data.context}
+                walkthrough={data.walkthrough}
+                background={data.background}
+              />
+            </>
           )}
         </>
       )}

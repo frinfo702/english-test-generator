@@ -24,6 +24,10 @@ import {
 } from "../../../components/question/QuestionStepper";
 import { SpeakerFigure } from "../../../components/question/SpeakerFigure";
 import { ResultSummary } from "../../../components/question/ResultSummary";
+import type {
+  QuestionBackground,
+  WalkthroughStep,
+} from "../../../lib/questionFeedback";
 
 interface ResponseQuestion {
   id: string;
@@ -34,6 +38,8 @@ interface ResponseQuestion {
   options: { A: string; B: string; C: string; D?: string };
   correct: string;
   explanation: string;
+  walkthrough?: WalkthroughStep[];
+  background?: QuestionBackground;
 }
 
 interface ProblemData {
@@ -200,6 +206,8 @@ export function ListenResponsePage() {
     options: LETTERS.flatMap((l) => q.options[l] ?? []),
     correctIndex: LETTERS.indexOf(q.correct as (typeof LETTERS)[number]),
     explanation: q.explanation,
+    walkthrough: q.walkthrough,
+    background: q.background,
   }));
   const answersByIndex: Record<string, number> = {};
   for (const q of questions) {

@@ -1,7 +1,26 @@
+import type {
+  QuestionBackground,
+  WalkthroughStep,
+} from "../../../lib/questionFeedback";
+
 export interface CompleteWordsItem {
   index: number;
   hint: string;
   answer: string;
+  /** Why this word fits: part of speech, context clue, and the runner-up it rules out. */
+  explanation?: string;
+}
+
+/** The full question file, including the optional review material. */
+export interface CompleteWordsData {
+  paragraph: string;
+  /** What the paragraph is about and how it moves. */
+  context?: string;
+  /** Reading strategy, e.g. first pass and second pass. */
+  walkthrough?: WalkthroughStep[];
+  /** Optional context for the topic, shown collapsed. */
+  background?: QuestionBackground;
+  items: CompleteWordsItem[];
 }
 
 function escapeRegExp(text: string): string {

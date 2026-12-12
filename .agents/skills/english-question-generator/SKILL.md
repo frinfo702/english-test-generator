@@ -15,6 +15,7 @@ description: >
 ## 先に確認すること
 
 - `references/question-schemas.md` を先に読む
+- TOEFL Reading / Listening は `references/explanation-and-background.md` も読む
 - 生成対象タスクの既存サンプルを `public/questions/...` で確認する
 
 ## 実行手順
@@ -57,3 +58,4 @@ TOEFL の各タスクは `toefl-reading` / `toefl-writing` / `toefl-speaking` / 
 
 - 綴り・文法・語彙レベルを難易度要件に合わせる
 - TOEICはビジネス文脈、TOEFLは学習者向け学術/日常文脈に寄せる
+- TOEFL Reading / Listening は `explanation` / `walkthrough` / `background` を入れる（Complete the Words は `context` / `walkthrough` / `items[].explanation` / `background`）

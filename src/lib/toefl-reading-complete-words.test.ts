@@ -11,10 +11,14 @@ interface CompleteWordsItem {
   index: number;
   hint: string;
   answer: string;
+  explanation?: string;
 }
 
 interface CompleteWordsData {
   paragraph: string;
+  context?: string;
+  walkthrough?: { label?: string; text: string }[];
+  background?: { title?: string; text: string };
   items: CompleteWordsItem[];
 }
 
@@ -94,13 +98,44 @@ describe("TOEFL Reading: Complete the Words JSON structure", () => {
     expect(data.items.length).toBe(10);
   });
 
+  it.each(files)("%s review fields are well-formed when present", (file) => {
+    const data = loadJson(file);
+
+    if (data.context !== undefined) {
+      expect(typeof data.context).toBe("string");
+      expect(data.context.trim()).not.toBe("");
+    }
+    if (data.walkthrough !== undefined) {
+      expect(Array.isArray(data.walkthrough)).toBe(true);
+      for (const step of data.walkthrough) {
+        expect(typeof step.text).toBe("string");
+        expect(step.text.trim()).not.toBe("");
+        if (step.label !== undefined) expect(typeof step.label).toBe("string");
+      }
+    }
+    if (data.background !== undefined) {
+      expect(typeof data.background.text).toBe("string");
+      expect(data.background.text.trim()).not.toBe("");
+      if (data.background.title !== undefined) {
+        expect(typeof data.background.title).toBe("string");
+      }
+    }
+    for (const item of data.items) {
+      if (item.explanation !== undefined) {
+        expect(typeof item.explanation).toBe("string");
+        expect(item.explanation.trim()).not.toBe("");
+      }
+    }
+  });
+
   // Items in order, hint 2-3 chars, hint matches start of answer, at least 3 words gap
   it.each(files)("%s items have valid structure", (file) => {
     const data = loadJson(file);
     const words = data.paragraph.split(/\s+/).filter(Boolean);
     // Date-named files follow the 2026 C-test layout; NNN.json are legacy.
     const isNew = /^\d{8}-/.test(file);
-    const firstSentenceWords = data.paragraph.split(/(?<=[.!?])\s/)[0]
+    const firstSentenceWords = data.paragraph
+      .split(/(?<=[.!?])\s/)[0]
       .split(/\s+/).length;
     // Sentence 1 has no blanks, so an answer word there is not the blank.
     let prevWordIdx = isNew ? firstSentenceWords - 1 : -10;

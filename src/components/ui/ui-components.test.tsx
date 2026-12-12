@@ -1,6 +1,7 @@
-import { fireEvent, render, screen } from "@testing-library/react";
+import { fireEvent, render, screen, within } from "@testing-library/react";
 import { describe, expect, it, vi } from "vitest";
 import { BackButton } from "./BackButton";
+import { BackgroundNote } from "./BackgroundNote";
 import { Button } from "./Button";
 import { CardStack } from "./CardStack";
 import { FeedbackPanel } from "./FeedbackPanel";
@@ -97,6 +98,51 @@ describe("ui components", () => {
     expect(screen.getByText("Marked incorrect")).toBeTruthy();
     expect(screen.getByText(/Official response:/)).toBeTruthy();
     expect(screen.getByText("B")).toBeTruthy();
+  });
+
+  it("adds a reasoning path and a collapsed background note", () => {
+    const { container } = render(
+      <FeedbackPanel
+        correct={false}
+        explanation="The date is in the first line."
+        walkthrough={[
+          { label: "Find the evidence", text: "Read the first line." },
+          { text: "The other options name a different date." },
+        ]}
+        background={{
+          title: "Why hours change",
+          text: "Holiday schedules often differ from normal opening hours.",
+        }}
+      />,
+    );
+    const panel = within(container);
+
+    expect(panel.getByText("How to get there")).toBeTruthy();
+    expect(panel.getByText("Find the evidence")).toBeTruthy();
+    expect(panel.getByText("Background")).toBeTruthy();
+    expect(panel.getByText("Why hours change")).toBeTruthy();
+    expect(
+      panel.getByText(
+        "Holiday schedules often differ from normal opening hours.",
+      ),
+    ).toBeTruthy();
+    expect(container.querySelector("details")?.open).toBe(false);
+  });
+
+  it("renders a background note with an optional title", () => {
+    const { container } = render(
+      <BackgroundNote
+        title="A swimming furnace"
+        text="Sea otters burn energy quickly and eat often."
+      />,
+    );
+    const note = within(container);
+
+    expect(note.getByText("Background")).toBeTruthy();
+    expect(note.getByText("A swimming furnace")).toBeTruthy();
+    expect(
+      note.getByText("Sea otters burn energy quickly and eat often."),
+    ).toBeTruthy();
   });
 
   it("renders and updates GradingRequestPanel branches", () => {

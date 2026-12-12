@@ -50,3 +50,42 @@
   line-height: var(--lh-doc);
   font-size: var(--text-sm);
 }
+
+.walkthrough {
+  margin-top: var(--spacing-4);
+}
+
+.sectionLabel {
+  margin-bottom: var(--spacing-2);
+  color: var(--color-ink-tertiary);
+  font-size: var(--text-xs);
+  font-weight: var(--font-medium);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.steps {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-2);
+  padding-left: 1.25rem;
+  list-style: decimal;
+}
+
+.step {
+  padding-left: 2px;
+  color: var(--color-ink-secondary);
+  font-size: var(--text-sm);
+  line-height: var(--lh-doc);
+}
+
+.step::marker {
+  color: var(--color-ink-tertiary);
+  font-variant-numeric: tabular-nums;
+}
+
+.stepLabel {
+  display: block;
+  color: var(--color-ink);
+  font-weight: var(--font-medium);
+}

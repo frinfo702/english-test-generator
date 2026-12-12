@@ -15,6 +15,10 @@ import { useElapsedTimer } from "../../hooks/useElapsedTimer";
 import { useQuestion } from "../../hooks/useQuestion";
 import { useScoreHistory, type TaskId } from "../../hooks/useScoreHistory";
 import { useTts } from "../../hooks/useTts";
+import type {
+  QuestionBackground,
+  WalkthroughStep,
+} from "../../lib/questionFeedback";
 import { NextQuestionButton } from "./NextQuestionButton";
 import styles from "./ListeningTaskBase.module.css";
 import { PixelCheckIcon } from "../ui/PixelCheckIcon";
@@ -29,6 +33,8 @@ interface ListeningQuestion {
   correctIndex: number;
   type: string;
   explanation: string;
+  walkthrough?: WalkthroughStep[];
+  background?: QuestionBackground;
 }
 
 export interface ListeningProblemData {
@@ -435,6 +441,8 @@ export function ListeningTaskBase({
                   <FeedbackPanel
                     correct={isCorrect}
                     explanation={q.explanation}
+                    walkthrough={q.walkthrough}
+                    background={q.background}
                   />
                 )}
               </div>

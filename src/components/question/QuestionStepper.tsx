@@ -1,4 +1,8 @@
 import { useEffect, useRef, type ReactNode } from "react";
+import type {
+  QuestionBackground,
+  WalkthroughStep,
+} from "../../lib/questionFeedback";
 import { Button } from "../ui/Button";
 import { FeedbackPanel } from "../ui/FeedbackPanel";
 import { PixelArrowIcon } from "../ui/PixelArrowIcon";
@@ -14,6 +18,8 @@ export interface ChoiceQuestion {
   options: string[];
   correctIndex: number;
   explanation: string;
+  walkthrough?: WalkthroughStep[];
+  background?: QuestionBackground;
 }
 
 interface SplitViewProps {
@@ -101,6 +107,8 @@ export function ChoiceQuestionCard({
         <FeedbackPanel
           correct={selected === q.correctIndex}
           explanation={q.explanation}
+          walkthrough={q.walkthrough}
+          background={q.background}
           correctAnswer={`(${String.fromCharCode(
             65 + q.correctIndex,
           )}) ${cleanOptionText(q.options[q.correctIndex])}`}

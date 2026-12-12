@@ -27,6 +27,8 @@ interface AcademicQuestion {
   options: string[];
   correctIndex: number;
   explanation: string;
+  walkthrough?: { label?: string; text: string }[];
+  background?: { title?: string; text: string };
 }
 
 interface AcademicData {
@@ -96,6 +98,28 @@ describe("TOEFL Reading: Academic Passage JSON structure", () => {
   it.each(files)("%s has 5 questions", (file) => {
     const data = loadJson(file);
     expect(data.questions.length).toBe(5);
+  });
+
+  it.each(files)("%s review fields are well-formed when present", (file) => {
+    const data = loadJson(file);
+    for (const q of data.questions) {
+      if (q.walkthrough !== undefined) {
+        expect(Array.isArray(q.walkthrough)).toBe(true);
+        for (const step of q.walkthrough) {
+          expect(typeof step.text).toBe("string");
+          expect(step.text.trim()).not.toBe("");
+          if (step.label !== undefined)
+            expect(typeof step.label).toBe("string");
+        }
+      }
+      if (q.background !== undefined) {
+        expect(typeof q.background.text).toBe("string");
+        expect(q.background.text.trim()).not.toBe("");
+        if (q.background.title !== undefined) {
+          expect(typeof q.background.title).toBe("string");
+        }
+      }
+    }
   });
 
   it.each(files)("%s questions have required fields", (file) => {

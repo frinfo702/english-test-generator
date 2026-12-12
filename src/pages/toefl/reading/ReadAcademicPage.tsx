@@ -14,6 +14,10 @@ import { useElapsedTimer } from "../../../hooks/useElapsedTimer";
 import { useQuestion } from "../../../hooks/useQuestion";
 import { useScoreHistory } from "../../../hooks/useScoreHistory";
 import { NextQuestionButton } from "../../../components/question/NextQuestionButton";
+import type {
+  QuestionBackground,
+  WalkthroughStep,
+} from "../../../lib/questionFeedback";
 import styles from "./ReadAcademicPage.module.css";
 import {
   ChoiceQuestionCard,
@@ -29,6 +33,8 @@ interface Question {
   options: string[];
   correctIndex: number;
   explanation: string;
+  walkthrough?: WalkthroughStep[];
+  background?: QuestionBackground;
 }
 
 interface ProblemData {

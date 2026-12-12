@@ -18,6 +18,10 @@ import {
   withWritingAi,
 } from "../../lib/interviewScoring";
 import { pendingAiResponses } from "../../lib/trial";
+import type {
+  QuestionBackground,
+  WalkthroughStep,
+} from "../../lib/questionFeedback";
 import type { CompleteWordsItem } from "../toefl/reading/completeWords";
 import type { DailyLifeData } from "../toefl/reading/dailyLife";
 import { DailyLifeTextView } from "../toefl/reading/DailyLifeTextView";
@@ -44,6 +48,8 @@ interface LetterQuestion {
   options: Record<string, string>;
   correct: string;
   explanation: string;
+  walkthrough?: WalkthroughStep[];
+  background?: QuestionBackground;
 }
 interface ResponseData {
   questions: LetterQuestion[];
@@ -131,6 +137,8 @@ function LetterChoices({
       options: Object.values(q.options),
       correctIndex: keys.indexOf(q.correct),
       explanation: q.explanation,
+      walkthrough: q.walkthrough,
+      background: q.background,
     };
   });
   return <Choices questions={cards} choices={choices} />;

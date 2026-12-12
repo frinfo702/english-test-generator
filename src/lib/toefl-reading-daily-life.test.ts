@@ -97,6 +97,31 @@ describe("TOEFL Reading: Daily Life JSON structure", () => {
     }
   });
 
+  it.each(files)("%s review fields are well-formed when present", (file) => {
+    const data = loadJson(file);
+    for (const text of data.texts) {
+      for (const q of text.questions) {
+        if (q.walkthrough !== undefined) {
+          expect(Array.isArray(q.walkthrough)).toBe(true);
+          for (const step of q.walkthrough) {
+            expect(typeof step.text).toBe("string");
+            expect(step.text.trim()).not.toBe("");
+            if (step.label !== undefined) {
+              expect(typeof step.label).toBe("string");
+            }
+          }
+        }
+        if (q.background !== undefined) {
+          expect(typeof q.background.text).toBe("string");
+          expect(q.background.text.trim()).not.toBe("");
+          if (q.background.title !== undefined) {
+            expect(typeof q.background.title).toBe("string");
+          }
+        }
+      }
+    }
+  });
+
   it.each(files)("%s questions have required fields", (file) => {
     const data = loadJson(file);
     for (const text of data.texts) {

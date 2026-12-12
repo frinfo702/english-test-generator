@@ -13,6 +13,7 @@ Rule (observed on official-style items):
   a sentence-initial or capitalized word, a 1-letter word, a number, a hyphenated or
   apostrophe word (bottom-up, world's).
 - Stop at 10. hint = first floor(len/2) letters.
+- Re-running keeps an item's "explanation" when its index and answer are unchanged.
 """
 
 import json
@@ -95,7 +96,18 @@ def main() -> int:
     path = sys.argv[1]
     with open(path, encoding="utf-8") as f:
         data = json.load(f)
-    data["items"] = pick_blanks(data["paragraph"])
+    previous = {
+        item.get("index"): item
+        for item in data.get("items", [])
+        if isinstance(item, dict)
+    }
+    items = pick_blanks(data["paragraph"])
+    # Keep a hand-written explanation when the blank itself did not change.
+    for item in items:
+        old = previous.get(item["index"])
+        if old and old.get("answer") == item["answer"] and old.get("explanation"):
+            item["explanation"] = old["explanation"]
+    data["items"] = items
     with open(path, "w", encoding="utf-8") as f:
         json.dump(data, f, indent=2, ensure_ascii=False)
         f.write("\n")

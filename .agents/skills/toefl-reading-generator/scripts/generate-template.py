@@ -22,11 +22,27 @@ from pathlib import Path
 TEMPLATES = {
     "complete-words": {
         "paragraph": "TODO: Write the original full paragraph without masking any words.",
+        "context": "TODO: One or two sentences on what the paragraph is about and how it moves.",
+        "walkthrough": [
+            {
+                "label": "First pass",
+                "text": "TODO: Which blanks to fill first, and why.",
+            },
+            {
+                "label": "Second pass",
+                "text": "TODO: How to decide the remaining blanks.",
+            },
+        ],
+        "background": {
+            "title": "TODO: 2-5 word title",
+            "text": "TODO: 2-3 sentences of fun context. Include one fact not in the paragraph; do not use the answer words.",
+        },
         "items": [
             {
                 "index": 0,
                 "hint": "TODO: first floor(len/2) letters of answer",
                 "answer": "TODO: Correct word",
+                "explanation": "TODO: Part of speech/form, why this word fits, and the runner-up it rules out.",
             }
         ],
     },
@@ -49,7 +65,21 @@ TEMPLATES = {
                         ],
                         "correctIndex": 0,
                         "type": "factual",
-                        "explanation": "TODO: Explanation",
+                        "explanation": "TODO: 20-35 words on why the key is right.",
+                        "walkthrough": [
+                            {
+                                "label": "TODO: Stage name",
+                                "text": "TODO: Where the evidence is and what it says.",
+                            },
+                            {
+                                "label": "TODO: Stage name",
+                                "text": "TODO: How the evidence leads to the answer, and which trap it rules out.",
+                            },
+                        ],
+                        "background": {
+                            "title": "TODO: 2-5 word title",
+                            "text": "TODO: 2-3 sentences of fun context. Include one fact not in the text; do not use the answer words.",
+                        },
                     }
                 ],
             }
@@ -70,7 +100,21 @@ TEMPLATES = {
                 ],
                 "correctIndex": 0,
                 "type": "TODO: vocabulary | detail | rhetoricalPurpose | negativeFactual | inference | insertSentence",
-                "explanation": "TODO: Explanation",
+                "explanation": "TODO: 20-35 words on why the key is right.",
+                "walkthrough": [
+                    {
+                        "label": "TODO: Stage name",
+                        "text": "TODO: Where the evidence is and what it says.",
+                    },
+                    {
+                        "label": "TODO: Stage name",
+                        "text": "TODO: How the evidence leads to the answer, and which trap it rules out.",
+                    },
+                ],
+                "background": {
+                    "title": "TODO: 2-5 word title",
+                    "text": "TODO: 2-3 sentences of fun context. Include one fact not in the passage; do not use the answer words.",
+                },
             }
         ],
     },

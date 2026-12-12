@@ -14,6 +14,7 @@ description: >
 ## 先に確認すること
 
 - `../english-question-generator/references/question-schemas.md` を先に読む
+- `../english-question-generator/references/explanation-and-background.md` を先に読む
 - 生成対象タスクの既存サンプルを `public/questions/toefl/listening/` で確認する
 
 ## タスク一覧
@@ -33,6 +34,16 @@ description: >
 | Conversation      | `public/questions/toefl/listening/conversation/` |
 | Announcement      | `public/questions/toefl/listening/announcement/` |
 | Academic Talk     | `public/questions/toefl/listening/lecture/`      |
+
+## 解説と背景知識
+
+書き方は `../english-question-generator/references/explanation-and-background.md`。全タスク共通で、各設問に次の3つを入れる。
+
+- `explanation`（20〜35語）: 正解の核心を1〜2文で言い切る
+- `walkthrough`（2〜4段・合計50〜90語）: `{label?, text}` の配列。誰の発言か→橋渡し→罠の切断の順
+- `background`（`{title?, text}`・text 25〜60語）: 折りたたみで見せる余談。答えの語は書かない
+
+`explanation` と `walkthrough` は役割を分ける。前者は結論、後者は道。同じ文を繰り返さない。
 
 ## 本番との差を生まないための指針
 
@@ -80,7 +91,9 @@ Yes / No / Sure 始まりの誤答はどの発話型にも使える（否定疑�
 - 選択肢は3〜9語、最長と最短の差は4語以内。正解だけ長くしない
 - 大文字始まり、ピリオドか疑問符で終える。句だけの答えも可（Tomorrow at 10 a.m. / Since last Monday morning.）
 - `correct` は複数ファイルを通して A〜D に散らす
-- `explanation`: 正解がなぜ応答として成り立つか1文、目立つ誤答（語の繰り返し・別の wh）がなぜ違うか1文
+- `explanation`（20〜35語）: 正解の応答がなぜ噛み合うかを言い切る
+- `walkthrough`（2〜4段）: 発話の機能（wh 疑問 / 否定疑問 / 提案）→正解の応答の型→語の繰り返し・別の wh の誤答を切る
+- `background`（各設問・`{title?, text}`）: 慣用句や社会習慣の余談。答えの語は書かない
 
 ### Conversation
 
@@ -140,7 +153,9 @@ Yes / No / Sure 始まりの誤答はどの発話型にも使える（否定疑�
   2. 会話の語を使って意味をずらす: menu → Photos of the dishes on the menu / book → She works for a book publisher
   3. 場面にありそうだが会話に出ないもの: Take a bus / To stretch well before every run / Apply for a banking job
 - 正解だけ長い・具体的、にしない。`correctIndex` は複数ファイルを通して0〜3に散らす
-- `explanation` は必須。根拠の発言を引用し、目立つ誤答がなぜ違うかを1文で書く
+- `explanation`（20〜35語）: 根拠の発言を短く引用し、正解の核心を言い切る
+- `walkthrough`（2〜4段）: 根拠の発言→正解への橋渡し→目立つ誤答（別の曜日・却下された案）の切断
+- `background`（各設問・`{title?, text}`）: 場面の習慣（donation center, lease, potluck）や、会話に出た道具・サービスの余談
 
 ### Announcement
 
@@ -196,7 +211,9 @@ Yes / No / Sure 始まりの誤答はどの発話型にも使える（否定疑�
   4. 音声と矛盾するもの（時々）: free → There is a small fee for all students. / grand opening, newly renovated → It is still under construction.
   5. 数字の入れ替え（時々）: Room 305 → In Room 604
 - 正解だけ長い・具体的、にしない。`correctIndex` は複数ファイルを通して0〜3に散らす（本番10問は A3・B1・C4・D2）
-- `explanation` は必須。根拠の一文を短く引用し、役割の違う誤答がなぜ違うかを1文で書く
+- `explanation`（20〜35語）: 根拠の一文を短く引用し、正解の核心を言い切る
+- `walkthrough`（2〜4段）: 根拠の一文→言い換えの橋渡し→例・理由・別の行事など、役割の違う誤答の切断
+- `background`（各設問・`{title?, text}`）: キャンパス文化（add/drop, orientation, dining hall, office hours, student portal）の余談。答えの語は書かない
 
 ### Academic Talk
 
@@ -254,7 +271,20 @@ Yes / No / Sure 始まりの誤答はどの発話型にも使える（否定疑�
   3. detail: 音声の語を使って意味をずらす（banks → Receiving a large investment from a bank / antibiotics → Administering antibiotics / conservation programs → The decline of conservation programs / friction → Collect and store some of the energy created by friction）、場面にありそうだが言われていない（Natural events, such as droughts / Understanding DNA replication / Use solar energy in making superconductors）
   4. inference: 役割の取り違え（They are often banks and venture capitalists.）、語の流用（campaigns → They often personally participate in advertising campaigns.）
 - `correctIndex` は複数ファイルを通して0〜3に散らす（本番14問は A3・B6・C1・D4）
-- `explanation` は必須。根拠の一文を短く引用し、別の段落・用語を流用した誤答がなぜ違うかを1文で書く
+- `explanation`（20〜35語）: 根拠の一文を短く引用し、正解の核心を言い切る
+- `walkthrough`（2〜4段）: 根拠→言い換えの橋渡し→別の段落・用語を流用した誤答の切断
+- `background`（各設問・`{title?, text}`）: 講義の概念の起源・数字・現在とのつながり。4問で同じ話を繰り返さず、設問ごとに違う角度を選ぶ
+
+## 自己チェック
+
+- [ ] 各設問の explanation が20〜35語で、正解の核心を言い切っている
+- [ ] 各設問の walkthrough が2〜4段・合計50〜90語で、根拠→橋渡し→罠の切断を含む
+- [ ] 各設問の background が `{title?, text}` で、text が25〜60語、正解の語を含まない
+- [ ] Choose a Response: 正解が Yes / No / Sure で始まっていない
+- [ ] Conversation: 2問のうち1問が detail
+- [ ] Announcement: `setting` があり、2問のうち1問が detail。"Why does the speaker mention…?" に偏っていない
+- [ ] Academic Talk: mainIdea 1・purpose 1 を含み、vocabulary を使っていない。ポッドキャストなら `format: "podcast"`
+- [ ] `npx vitest run src/lib/toefl-listening` が通る
 
 ## 注意
 
@@ -265,5 +295,6 @@ Yes / No / Sure 始まりの誤答はどの発話型にも使える（否定疑�
 
 1. `scripts/make-question.sh <task>` で雛形JSONを作成（未対応のタスクは手動で作成）
 2. `TODO` を本番問題に置換
-3. JSON構造を `question-schemas.md` と照合
-4. 保存先パスを報告
+3. 各設問に `explanation` / `walkthrough` / `background` を書く
+4. JSON構造を `question-schemas.md` と照合
+5. 保存先パスを報告

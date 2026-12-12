@@ -1,3 +1,8 @@
+import type {
+  QuestionBackground,
+  WalkthroughStep,
+} from "../../../lib/questionFeedback";
+
 export interface DailyLifeQuestion {
   id: string;
   stem: string;
@@ -5,6 +10,8 @@ export interface DailyLifeQuestion {
   correctIndex: number;
   type: string;
   explanation: string;
+  walkthrough?: WalkthroughStep[];
+  background?: QuestionBackground;
 }
 
 export interface ChatMessage {
