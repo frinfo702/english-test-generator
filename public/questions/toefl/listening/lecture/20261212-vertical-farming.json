@@ -1,0 +1,150 @@
+{
+  "voices": {
+    "Lecturer": "luna"
+  },
+  "title": "Vertical Farming",
+  "subject": "agriculture",
+  "format": "podcast",
+  "transcript": "Could the farms of the future be inside city buildings? That's the idea behind vertical farming, which means growing crops in stacked layers indoors, usually in warehouses or old factories. Instead of soil, most vertical farms use water mixed with nutrients, and instead of sunlight, they use LED lights tuned to the colors plants use most.\n\nSupporters point to several advantages. Because the climate inside is completely controlled, crops can be harvested all year, no matter the weather outside. Vertical farms use far less water than open fields, since the water is recycled through the system rather than soaking into the ground. They need little or no pesticide, because insects can't easily get in. And because they can be built right in the city, lettuce picked in the morning can reach a grocery store the same day, instead of traveling for days in a truck.\n\nThe biggest problem is energy. A field gets its light for free from the sun, but a vertical farm has to pay for every hour of light. Electricity costs are so high that several well-funded vertical farming companies have gone out of business in recent years. That's also why these farms mostly grow leafy greens and herbs. They're light, they grow quickly, and they sell at good prices. Staple crops like wheat or rice need too much space and light to make sense indoors. Most experts now see vertical farms as a supplement to traditional farming, not a replacement for it.",
+  "questions": [
+    {
+      "id": "q1",
+      "stem": "What is the main topic of the talk?",
+      "options": [
+        "The rising price of electricity in cities",
+        "How LED lights were invented",
+        "Ways to reduce pesticide use on open fields",
+        "Growing food in controlled indoor spaces"
+      ],
+      "correctIndex": 3,
+      "type": "mainIdea",
+      "explanation": "The talk defines vertical farming, \"growing crops in stacked layers indoors,\" and weighs its advantages against its high energy cost.",
+      "walkthrough": [
+        {
+          "label": "Hear the question",
+          "text": "The speaker asks whether future farms could be inside city buildings, then defines vertical farming."
+        },
+        {
+          "label": "Follow the talk",
+          "text": "The second paragraph lists advantages, and the third explains the energy problem. Both concern indoor farming."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "Electricity prices matter only as the cause of one problem, so they are too narrow to be the topic."
+        }
+      ],
+      "background": {
+        "title": "Gardens without soil",
+        "text": "Growing plants in water with dissolved nutrients is called hydroponics. Astronauts on the International Space Station have also grown lettuce under LED lights and eaten some of the harvest."
+      }
+    },
+    {
+      "id": "q2",
+      "stem": "According to the speaker, why do vertical farms use less water than open fields?",
+      "options": [
+        "The water is recycled through the system.",
+        "Leafy greens need very little water.",
+        "LED lights reduce evaporation.",
+        "The crops grow without any nutrients."
+      ],
+      "correctIndex": 0,
+      "type": "detail",
+      "explanation": "In a vertical farm, the water \"is recycled through the system rather than soaking into the ground.\" In an open field, it soaks away.",
+      "walkthrough": [
+        {
+          "label": "Find the reason",
+          "text": "In the advantages paragraph, the speaker gives the cause with \"since\": the water \"is recycled through the system.\""
+        },
+        {
+          "label": "Read the contrast",
+          "text": "In open fields, water soaks into the ground and is lost. Indoors, the same water goes around again."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "Leafy greens are mentioned later because they are light and sell well, not because they need little water."
+        }
+      ],
+      "background": {
+        "title": "Pink light",
+        "text": "Plants absorb mostly red and blue light and reflect much of the green. That is why some indoor farms glow pink or purple when only red and blue lights are switched on."
+      }
+    },
+    {
+      "id": "q3",
+      "stem": "Why does the speaker mention companies that have gone out of business?",
+      "options": [
+        "To describe the risks of growing wheat indoors",
+        "To explain why cities are building more farms",
+        "To show that the demand for lettuce has fallen",
+        "To show how costly the energy for vertical farms can be"
+      ],
+      "correctIndex": 3,
+      "type": "purpose",
+      "explanation": "The failures follow the point that a vertical farm \"has to pay for every hour of light.\" They show that electricity costs can sink a business.",
+      "walkthrough": [
+        {
+          "label": "Find the claim",
+          "text": "The third paragraph calls energy \"the biggest problem,\" since farms must pay for every hour of light."
+        },
+        {
+          "label": "Read its role",
+          "text": "Companies failing despite good funding is strong evidence of that cost. It supports the claim with a real result."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "The talk never says demand for lettuce has fallen. Leafy greens are described as selling at good prices."
+        }
+      ],
+      "background": {
+        "title": "Farming in old mines",
+        "text": "Some growers have experimented with farms in tunnels and old mines. Underground spaces keep a steady temperature all year, which can reduce the cost of heating and cooling."
+      }
+    },
+    {
+      "id": "q4",
+      "stem": "What can be inferred about growing rice in a vertical farm?",
+      "options": [
+        "It would use more pesticide than lettuce.",
+        "It is already common in large cities.",
+        "It would probably cost more than it could earn.",
+        "It requires no artificial light."
+      ],
+      "correctIndex": 2,
+      "type": "inference",
+      "explanation": "Staple crops \"need too much space and light to make sense indoors,\" and light is the farm's biggest cost. So rice would likely lose money.",
+      "walkthrough": [
+        {
+          "label": "Add two facts",
+          "text": "Light is the main expense of a vertical farm. Rice needs \"too much space and light to make sense indoors.\""
+        },
+        {
+          "label": "Take one step",
+          "text": "Rice needs a lot of an expensive input and sells cheaply. So it would likely cost more to grow than it earns."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "Vertical farms need little or no pesticide, so the claim about more pesticide has no support."
+        }
+      ],
+      "background": {
+        "title": "Rice in water",
+        "text": "Rice is often grown in flooded fields called paddies. The standing water helps control weeds, which is one reason the method spread across much of Asia."
+      }
+    }
+  ],
+  "audioSegments": [
+    {
+      "role": "Lecturer",
+      "text": "Could the farms of the future be inside city buildings? That's the idea behind vertical farming, which means growing crops in stacked layers indoors, usually in warehouses or old factories. Instead of soil, most vertical farms use water mixed with nutrients, and instead of sunlight, they use LED lights tuned to the colors plants use most."
+    },
+    {
+      "role": "Lecturer",
+      "text": "Supporters point to several advantages. Because the climate inside is completely controlled, crops can be harvested all year, no matter the weather outside. Vertical farms use far less water than open fields, since the water is recycled through the system rather than soaking into the ground. They need little or no pesticide, because insects can't easily get in. And because they can be built right in the city, lettuce picked in the morning can reach a grocery store the same day, instead of traveling for days in a truck."
+    },
+    {
+      "role": "Lecturer",
+      "text": "The biggest problem is energy. A field gets its light for free from the sun, but a vertical farm has to pay for every hour of light. Electricity costs are so high that several well-funded vertical farming companies have gone out of business in recent years. That's also why these farms mostly grow leafy greens and herbs. They're light, they grow quickly, and they sell at good prices. Staple crops like wheat or rice need too much space and light to make sense indoors. Most experts now see vertical farms as a supplement to traditional farming, not a replacement for it."
+    }
+  ],
+  "speaker": "f2"
+}

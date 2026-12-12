@@ -1,0 +1,149 @@
+{
+  "voices": {
+    "Lecturer": "lux"
+  },
+  "title": "Thawing Permafrost",
+  "subject": "geology",
+  "transcript": "You might've heard the word permafrost in news stories about the Arctic. But what is it, exactly? Permafrost is ground that stays frozen for at least two years in a row. It's not just ice. It's soil, rock, and sand held together by ice, and in parts of Siberia and Canada it reaches hundreds of meters deep. On top of it sits a thin active layer that thaws every summer and freezes again every winter.\n\nPermafrost matters because a lot of things are built on it, or locked inside it. Roads, pipelines, and whole towns in the far north rest on ground that people assumed would stay frozen. When permafrost thaws, the ice that held the soil together turns to water, and the ground can sink unevenly. Buildings crack and roads buckle. You may have seen photos of trees leaning in every direction in thawing areas. People call these drunken forests.\n\nThere's a bigger concern, too. Permafrost contains huge amounts of plant and animal material that froze before it could decay. As the ground warms, microbes break that material down and release carbon dioxide and methane into the air. Those gases trap more heat, which in turn causes more thawing. Engineers in the north are adapting. Some buildings now stand on raised piles so their heat doesn't reach the ground, and some roads use pipes that carry cold air through the soil in winter to keep it frozen.",
+  "questions": [
+    {
+      "id": "q1",
+      "stem": "What is the main topic of the talk?",
+      "options": [
+        "Frozen ground and the effects of its thawing",
+        "How Arctic towns were first built",
+        "The plants that grow in Siberia",
+        "How microbes produce methane"
+      ],
+      "correctIndex": 0,
+      "type": "mainIdea",
+      "explanation": "The speaker defines permafrost and then explains two effects of its thawing. These are unstable ground under buildings and gases released into the air.",
+      "walkthrough": [
+        {
+          "label": "Hear the definition",
+          "text": "The speaker asks what permafrost is and answers: \"ground that stays frozen for at least two years in a row.\""
+        },
+        {
+          "label": "Follow the talk",
+          "text": "The next paragraphs cover what happens when it thaws, first to buildings and roads, then to the climate."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "Microbes appear in one step of the climate concern, so methane production is only a detail."
+        }
+      ],
+      "background": {
+        "title": "Frozen giants",
+        "text": "Siberian riverbanks have revealed woolly mammoths preserved for thousands of years. Some were so well kept that scientists could study their hair and stomach contents."
+      }
+    },
+    {
+      "id": "q2",
+      "stem": "Why does the speaker mention drunken forests?",
+      "options": [
+        "To show how trees protect permafrost",
+        "To describe forests that grow on the active layer only",
+        "To give a visible example of ground sinking unevenly",
+        "To explain how microbes break down wood"
+      ],
+      "correctIndex": 2,
+      "type": "purpose",
+      "explanation": "Trees \"leaning in every direction\" show what happens when thawing ground \"can sink unevenly.\" The same problem cracks buildings and buckles roads.",
+      "walkthrough": [
+        {
+          "label": "Find the example",
+          "text": "Drunken forests come right after the speaker says thawing ground can sink unevenly and damage buildings and roads."
+        },
+        {
+          "label": "Read its role",
+          "text": "Leaning trees are something people can see in photos, so they make the uneven sinking easy to picture."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "Microbes break down frozen material in the next paragraph. They are not connected to the leaning trees."
+        }
+      ],
+      "background": {
+        "title": "Holes in the tundra",
+        "text": "In parts of Siberia, large craters have suddenly appeared in the tundra. Scientists think gas builds up under the frozen ground until the surface bursts open."
+      }
+    },
+    {
+      "id": "q3",
+      "stem": "What does the speaker say about the active layer?",
+      "options": [
+        "It thaws and refreezes every year.",
+        "It stays frozen for at least two years.",
+        "It releases most of the Arctic's methane.",
+        "It is hundreds of meters deep."
+      ],
+      "correctIndex": 0,
+      "type": "detail",
+      "explanation": "The layer on top \"thaws every summer and freezes again every winter.\" So it melts and refreezes once each year rather than staying frozen.",
+      "walkthrough": [
+        {
+          "label": "Find the evidence",
+          "text": "At the end of the first paragraph, the active layer \"thaws every summer and freezes again every winter.\""
+        },
+        {
+          "label": "Match the paraphrase",
+          "text": "Thawing every summer and freezing every winter is a yearly cycle of thawing and refreezing."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "Staying frozen for two years and reaching hundreds of meters describe permafrost itself, not the layer on top."
+        }
+      ],
+      "background": {
+        "title": "Ice wedges",
+        "text": "In permafrost regions, cracks in the ground fill with water that freezes, year after year. The ice slowly grows into wedges that give the land a pattern of polygons visible from the air."
+      }
+    },
+    {
+      "id": "q4",
+      "stem": "What can be inferred about buildings placed on raised piles?",
+      "options": [
+        "They are designed to float during floods.",
+        "They are cheaper to build than other buildings.",
+        "Heat from inside them could otherwise thaw the ground.",
+        "They release less methane than older buildings."
+      ],
+      "correctIndex": 2,
+      "type": "inference",
+      "explanation": "The piles keep the buildings' \"heat\" from reaching the ground. This implies that a building sitting directly on permafrost could warm and thaw it.",
+      "walkthrough": [
+        {
+          "label": "Read the purpose",
+          "text": "Near the end, the speaker says some buildings stand on raised piles \"so their heat doesn't reach the ground.\""
+        },
+        {
+          "label": "Take one step",
+          "text": "If keeping heat away is the goal, a heated building on the soil would warm it. That warmth could cause thawing."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "Methane comes from decaying material in the ground, not from buildings, so that option mixes two parts of the talk."
+        }
+      ],
+      "background": {
+        "title": "A zigzag pipeline",
+        "text": "The Trans-Alaska Pipeline runs above the ground for about half its length. It was built in a zigzag pattern, so the pipe can shift during earthquakes and changes in temperature."
+      }
+    }
+  ],
+  "audioSegments": [
+    {
+      "role": "Lecturer",
+      "text": "You might've heard the word permafrost in news stories about the Arctic. But what is it, exactly? Permafrost is ground that stays frozen for at least two years in a row. It's not just ice. It's soil, rock, and sand held together by ice, and in parts of Siberia and Canada it reaches hundreds of meters deep. On top of it sits a thin active layer that thaws every summer and freezes again every winter."
+    },
+    {
+      "role": "Lecturer",
+      "text": "Permafrost matters because a lot of things are built on it, or locked inside it. Roads, pipelines, and whole towns in the far north rest on ground that people assumed would stay frozen. When permafrost thaws, the ice that held the soil together turns to water, and the ground can sink unevenly. Buildings crack and roads buckle. You may have seen photos of trees leaning in every direction in thawing areas. People call these drunken forests."
+    },
+    {
+      "role": "Lecturer",
+      "text": "There's a bigger concern, too. Permafrost contains huge amounts of plant and animal material that froze before it could decay. As the ground warms, microbes break that material down and release carbon dioxide and methane into the air. Those gases trap more heat, which in turn causes more thawing. Engineers in the north are adapting. Some buildings now stand on raised piles so their heat doesn't reach the ground, and some roads use pipes that carry cold air through the soil in winter to keep it frozen."
+    }
+  ],
+  "speaker": "m4"
+}

@@ -1,0 +1,150 @@
+{
+  "voices": {
+    "Lecturer": "zenith"
+  },
+  "title": "How Lightning Forms",
+  "subject": "physical sciences",
+  "format": "podcast",
+  "transcript": "What actually happens inside a thunderstorm to produce lightning? The process starts with ice. Inside a tall storm cloud, strong air currents carry water droplets high up, where they freeze. Small ice crystals rise, while heavier pellets of soft hail, called graupel, fall. As they collide, electric charge moves between them. The lighter crystals carried to the top of the cloud become mostly positive, and the lower part of the cloud becomes mostly negative.\n\nAir is normally a poor conductor of electricity, so the charge keeps building. Eventually the difference becomes so large that the air breaks down. A faint, branching channel called a leader starts working its way down from the cloud in steps. When it gets close to the ground, a spark often rises to meet it from a tall object, like a tree or a building. Once they connect, a powerful current rushes through the channel. That's the bright flash we see. The channel heats the air to temperatures hotter than the surface of the sun, and the air expands so suddenly that it creates a shock wave. We hear that shock wave as thunder.\n\nThere's still a lot scientists don't fully understand, though. For example, measurements inside clouds rarely show electric fields strong enough to start a spark on their own. So researchers suspect that something else helps, possibly high-energy particles from space, and they're testing that idea with instruments carried by balloons and planes.",
+  "questions": [
+    {
+      "id": "q1",
+      "stem": "What is the main topic of the talk?",
+      "options": [
+        "Why tall buildings attract storms",
+        "How weather balloons are designed",
+        "How electric charge in storms produces flashes and sound",
+        "The temperature of the sun's surface"
+      ],
+      "correctIndex": 2,
+      "type": "mainIdea",
+      "explanation": "The talk traces lightning from colliding ice in a cloud to the flash and the thunder. It then notes what scientists still cannot explain.",
+      "walkthrough": [
+        {
+          "label": "Hear the question",
+          "text": "The speaker opens by asking what happens in a thunderstorm \"to produce lightning,\" and the talk answers step by step."
+        },
+        {
+          "label": "Follow the steps",
+          "text": "Charge separates, the air breaks down, a current makes the flash, and heated air makes thunder. That chain is the topic."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "The sun's surface appears only as a comparison for the channel's heat, not as something the talk explains."
+        }
+      ],
+      "background": {
+        "title": "Counting the seconds",
+        "text": "Light arrives almost instantly, but sound travels about one kilometer every three seconds. Counting the seconds between the flash and the thunder gives a rough idea of how far away a storm is."
+      }
+    },
+    {
+      "id": "q2",
+      "stem": "According to the speaker, what causes thunder?",
+      "options": [
+        "Ice pellets hitting each other",
+        "Air currents inside the cloud",
+        "Electric charge moving up a tree",
+        "A shock wave from rapidly heated air"
+      ],
+      "correctIndex": 3,
+      "type": "detail",
+      "explanation": "The channel heats the air so much that it \"expands so suddenly that it creates a shock wave.\" That shock wave is what we hear as thunder.",
+      "walkthrough": [
+        {
+          "label": "Find the evidence",
+          "text": "At the end of the second paragraph, the heated air creates a shock wave. The speaker says \"we hear\" it as thunder."
+        },
+        {
+          "label": "Connect the steps",
+          "text": "First the current heats the channel, then the air expands suddenly. The sound comes from that sudden expansion."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "Colliding ice pellets move charge at the start of the process. They do not produce the sound."
+        }
+      ],
+      "background": {
+        "title": "Flashes without rain",
+        "text": "Lightning also appears in volcanic ash clouds, where tiny particles rub together and build up charge. Photographers have captured bright bolts above erupting volcanoes with no rain clouds nearby."
+      }
+    },
+    {
+      "id": "q3",
+      "stem": "Why does the speaker mention high-energy particles from space?",
+      "options": [
+        "To describe a possible explanation that scientists are testing",
+        "To show that lightning also occurs on other planets",
+        "To explain how ice crystals become positive",
+        "To identify the cause of thunder"
+      ],
+      "correctIndex": 0,
+      "type": "purpose",
+      "explanation": "Measured fields seem too weak to start a spark. So researchers \"suspect that something else helps, possibly high-energy particles from space,\" and they are testing that idea.",
+      "walkthrough": [
+        {
+          "label": "Find the gap",
+          "text": "The last paragraph says measured electric fields are rarely strong enough to start a spark on their own."
+        },
+        {
+          "label": "Read the role",
+          "text": "The particles are offered as a possible missing piece, introduced with \"possibly\" and followed by tests on balloons and planes."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "Thunder is fully explained earlier by the shock wave, so the particles have nothing to do with it."
+        }
+      ],
+      "background": {
+        "title": "Rare red flashes",
+        "text": "High above some large storms, pilots and cameras have spotted brief red flashes called sprites. They last only a fraction of a second and were not photographed clearly until 1989."
+      }
+    },
+    {
+      "id": "q4",
+      "stem": "What can be inferred about the spark that rises from a tall object?",
+      "options": [
+        "It is the brightest part of the flash.",
+        "It helps complete the path for the main current.",
+        "It forms before the leader leaves the cloud.",
+        "It happens only during winter storms."
+      ],
+      "correctIndex": 1,
+      "type": "inference",
+      "explanation": "The rising spark meets the leader, and \"once they connect,\" the powerful current flows. So the spark helps finish the channel the current uses.",
+      "walkthrough": [
+        {
+          "label": "Add two facts",
+          "text": "The leader comes down in steps, and a spark \"often rises to meet it\" from a tree or building."
+        },
+        {
+          "label": "Take one step",
+          "text": "The main current starts only \"once they connect,\" so the rising spark completes the path between cloud and ground."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "The spark rises only when the leader gets close to the ground. So it cannot form before the leader leaves the cloud."
+        }
+      ],
+      "background": {
+        "title": "A kite in a storm",
+        "text": "Benjamin Franklin is famous for his kite experiment of 1752, meant to show that lightning is electricity. Historians still debate exactly how he carried it out."
+      }
+    }
+  ],
+  "audioSegments": [
+    {
+      "role": "Lecturer",
+      "text": "What actually happens inside a thunderstorm to produce lightning? The process starts with ice. Inside a tall storm cloud, strong air currents carry water droplets high up, where they freeze. Small ice crystals rise, while heavier pellets of soft hail, called graupel, fall. As they collide, electric charge moves between them. The lighter crystals carried to the top of the cloud become mostly positive, and the lower part of the cloud becomes mostly negative."
+    },
+    {
+      "role": "Lecturer",
+      "text": "Air is normally a poor conductor of electricity, so the charge keeps building. Eventually the difference becomes so large that the air breaks down. A faint, branching channel called a leader starts working its way down from the cloud in steps. When it gets close to the ground, a spark often rises to meet it from a tall object, like a tree or a building. Once they connect, a powerful current rushes through the channel. That's the bright flash we see. The channel heats the air to temperatures hotter than the surface of the sun, and the air expands so suddenly that it creates a shock wave. We hear that shock wave as thunder."
+    },
+    {
+      "role": "Lecturer",
+      "text": "There's still a lot scientists don't fully understand, though. For example, measurements inside clouds rarely show electric fields strong enough to start a spark on their own. So researchers suspect that something else helps, possibly high-energy particles from space, and they're testing that idea with instruments carried by balloons and planes."
+    }
+  ],
+  "speaker": "m3"
+}

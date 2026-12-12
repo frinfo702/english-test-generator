@@ -1,0 +1,150 @@
+{
+  "voices": {
+    "Lecturer": "kepler"
+  },
+  "title": "Medieval Guilds",
+  "subject": "history",
+  "format": "podcast",
+  "transcript": "In many medieval European towns, if you wanted to work as a baker, a weaver, or a goldsmith, you couldn't simply open a shop. You first had to join a guild. A guild was an association of people in the same trade, and in its town it controlled almost everything about that trade: who could practice it, how products had to be made, and often what they could be sold for.\n\nGuilds trained new workers through a clear ladder. A boy, and occasionally a girl, started as an apprentice, living with a master for several years and learning the craft, usually without pay. Next came the stage of journeyman, a skilled worker who earned wages, often traveling from town to town to gain experience. Finally, a journeyman could apply to become a master, sometimes by presenting a finished piece of work to the guild for judgment. That's where our word masterpiece comes from.\n\nFor towns, guilds offered real benefits. They kept quality high, set standards for weights and measures, and supported members who fell ill, and even their widows. But guilds also had a downside. Because they decided who could join, they often kept the number of masters small, which protected members' incomes and kept prices high. Newcomers and outsiders found it hard to break in. As trade expanded and new industries appeared outside the guild system, many economists came to see guilds as obstacles to competition, and by the 1800s most of them had lost their power.",
+  "questions": [
+    {
+      "id": "q1",
+      "stem": "What is the main topic of the talk?",
+      "options": [
+        "The daily life of medieval bakers",
+        "Trade associations in medieval towns and their effects",
+        "How European towns measured goods",
+        "The origins of modern trade schools"
+      ],
+      "correctIndex": 1,
+      "type": "mainIdea",
+      "explanation": "The talk explains what a guild was and how it trained workers. It then shows how guilds helped towns but held back competition.",
+      "walkthrough": [
+        {
+          "label": "Hear the definition",
+          "text": "The speaker defines a guild as \"an association of people in the same trade.\" Each guild controlled that trade in its town."
+        },
+        {
+          "label": "Follow the talk",
+          "text": "The next paragraphs cover training and then benefits and downsides. Each part is about guilds and what they did."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "Bakers appear only as one example of a trade in the first sentence, so their daily life is too narrow."
+        }
+      ],
+      "background": {
+        "title": "Halls that still stand",
+        "text": "Some guilds built grand halls on town squares to show their wealth. In cities such as Brussels and London, buildings once owned by guilds still stand and are used today."
+      }
+    },
+    {
+      "id": "q2",
+      "stem": "Why does the speaker mention the word masterpiece?",
+      "options": [
+        "To give an example of a product sold by guilds",
+        "To explain why journeymen traveled between towns",
+        "To point out a word that comes from the final step of guild training",
+        "To describe the work of a famous goldsmith"
+      ],
+      "correctIndex": 2,
+      "type": "purpose",
+      "explanation": "A journeyman could become a master by presenting \"a finished piece of work to the guild.\" The speaker notes that this is where \"masterpiece\" comes from.",
+      "walkthrough": [
+        {
+          "label": "Find the mention",
+          "text": "The word comes right after the last step on the ladder, when a journeyman presents finished work for judgment."
+        },
+        {
+          "label": "Read its role",
+          "text": "The speaker links that test to an everyday English word. This shows that the guild step left a trace in the language."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "Journeymen traveled to gain experience, which the speaker mentions earlier. The word is not about that."
+        }
+      ],
+      "background": {
+        "title": "Walking years",
+        "text": "In German-speaking countries, a tradition of traveling journeymen still exists. A few young carpenters walk from town to town for years in black outfits, working for food and lodging."
+      }
+    },
+    {
+      "id": "q3",
+      "stem": "What does the speaker say about journeymen?",
+      "options": [
+        "They lived with a master without pay.",
+        "They decided who could join a guild.",
+        "They were paid for their work.",
+        "They judged the work of new masters."
+      ],
+      "correctIndex": 2,
+      "type": "detail",
+      "explanation": "A journeyman was \"a skilled worker who earned wages\" and often traveled between towns. An apprentice, by contrast, usually learned the craft without pay.",
+      "walkthrough": [
+        {
+          "label": "Find the evidence",
+          "text": "The second paragraph describes the journeyman as \"a skilled worker who earned wages,\" often traveling for experience."
+        },
+        {
+          "label": "Match the paraphrase",
+          "text": "Earning wages means being paid for work, so the correct option simply restates this description in plainer words."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "Living with a master without pay describes the apprentice, which is the first step on the ladder, before journeyman."
+        }
+      ],
+      "background": {
+        "title": "Signs above the door",
+        "text": "Many medieval shops hung picture signs, such as a boot or a loaf, because many customers could not read. Some old street names still come from the trades once practiced there."
+      }
+    },
+    {
+      "id": "q4",
+      "stem": "What can be inferred about customers in towns with strong guilds?",
+      "options": [
+        "They could easily become masters themselves.",
+        "They received support when they fell ill.",
+        "They rarely bought goods from local shops.",
+        "They often paid more than they would with open competition."
+      ],
+      "correctIndex": 3,
+      "type": "inference",
+      "explanation": "Guilds kept the number of masters small, which \"kept prices high,\" and economists later saw them as obstacles to competition. So customers likely paid more.",
+      "walkthrough": [
+        {
+          "label": "Add two facts",
+          "text": "Guilds limited the number of masters, which \"kept prices high,\" and economists called them \"obstacles to competition.\""
+        },
+        {
+          "label": "Take one step",
+          "text": "With fewer sellers and less competition, the people buying goods would usually pay higher prices."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "Support during illness went to guild members and even their widows, not to the customers who bought their goods."
+        }
+      ],
+      "background": {
+        "title": "Bread by law",
+        "text": "Many medieval towns set official bread prices and weights. Bakers caught selling light loaves could be fined, and some added an extra roll to a dozen to stay safe."
+      }
+    }
+  ],
+  "audioSegments": [
+    {
+      "role": "Lecturer",
+      "text": "In many medieval European towns, if you wanted to work as a baker, a weaver, or a goldsmith, you couldn't simply open a shop. You first had to join a guild. A guild was an association of people in the same trade, and in its town it controlled almost everything about that trade: who could practice it, how products had to be made, and often what they could be sold for."
+    },
+    {
+      "role": "Lecturer",
+      "text": "Guilds trained new workers through a clear ladder. A boy, and occasionally a girl, started as an apprentice, living with a master for several years and learning the craft, usually without pay. Next came the stage of journeyman, a skilled worker who earned wages, often traveling from town to town to gain experience. Finally, a journeyman could apply to become a master, sometimes by presenting a finished piece of work to the guild for judgment. That's where our word masterpiece comes from."
+    },
+    {
+      "role": "Lecturer",
+      "text": "For towns, guilds offered real benefits. They kept quality high, set standards for weights and measures, and supported members who fell ill, and even their widows. But guilds also had a downside. Because they decided who could join, they often kept the number of masters small, which protected members' incomes and kept prices high. Newcomers and outsiders found it hard to break in. As trade expanded and new industries appeared outside the guild system, many economists came to see guilds as obstacles to competition, and by the 1800s most of them had lost their power."
+    }
+  ],
+  "speaker": "m2"
+}

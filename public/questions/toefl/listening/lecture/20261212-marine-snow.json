@@ -1,0 +1,149 @@
+{
+  "voices": {
+    "Lecturer": "leo"
+  },
+  "title": "Marine Snow",
+  "subject": "oceanography",
+  "transcript": "If you could sink slowly through the deep ocean with a light, you'd see something that looks a lot like a snowstorm. White flakes drift down through the dark water, falling constantly, day and night. Ocean scientists call this marine snow. It isn't frozen water, of course. It's a mix of dead plankton, bits of algae, waste from animals, and dust, all clumped together by a sticky material that tiny organisms produce.\n\nMarine snow matters for two big reasons. The first is food. Sunlight reaches only the top couple of hundred meters of the ocean, so no plants can grow below that. Animals living in the deep sea depend largely on food that falls from above, and marine snow is the main delivery. Some deep-sea creatures, like the vampire squid, gather the flakes with long sticky threads. The second reason involves the climate. The plankton near the surface take in carbon dioxide from the air as they grow. When they die and sink as marine snow, some of that carbon is carried to the deep ocean, where it can stay for centuries. You can think of it as a slow elevator moving carbon from the air to the seafloor.\n\nMeasuring marine snow is surprisingly difficult, though. The flakes are fragile and break apart when scientists try to collect them with nets. So researchers now use underwater cameras and floating robots that drift at different depths, photographing and counting the particles as they fall.",
+  "questions": [
+    {
+      "id": "q1",
+      "stem": "What is the main topic of the talk?",
+      "options": [
+        "How deep-sea animals produce light",
+        "The effects of storms on ocean surfaces",
+        "How underwater robots are built",
+        "Material that sinks through the ocean and its importance"
+      ],
+      "correctIndex": 3,
+      "type": "mainIdea",
+      "explanation": "The talk describes marine snow and explains why it matters for deep-sea food and for carbon. It also notes how hard it is to measure.",
+      "walkthrough": [
+        {
+          "label": "Hear the definition",
+          "text": "The speaker describes white flakes drifting down through the dark deep ocean and then names them: \"marine snow.\""
+        },
+        {
+          "label": "Follow the talk",
+          "text": "The middle gives two reasons it matters, and the end covers measuring it. The sinking material links every part."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "Robots are only the newer measuring tool in the last paragraph, so how they are built is not the topic."
+        }
+      ],
+      "background": {
+        "title": "A slow fall",
+        "text": "Some flakes of marine snow can take weeks to reach the deep seafloor. Along the way, many are eaten, broken apart, or consumed by bacteria before they arrive."
+      }
+    },
+    {
+      "id": "q2",
+      "stem": "According to the speaker, why do deep-sea animals depend on food from above?",
+      "options": [
+        "No plants can grow without sunlight at those depths.",
+        "The water is too cold for most food.",
+        "Deep-sea animals cannot swim to the surface.",
+        "Plankton produce a sticky material."
+      ],
+      "correctIndex": 0,
+      "type": "detail",
+      "explanation": "Sunlight reaches only the top few hundred meters, \"so no plants can grow below that.\" This leaves deep-sea animals relying on food that sinks.",
+      "walkthrough": [
+        {
+          "label": "Find the chain",
+          "text": "The food reason starts with sunlight: it reaches only \"the top couple of hundred meters\" of the ocean."
+        },
+        {
+          "label": "Connect the steps",
+          "text": "Without light, no plants grow in the deep, so animals there must depend on food falling from above."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "The sticky material holds flakes together, but it does not explain why animals rely on food from above."
+        }
+      ],
+      "background": {
+        "title": "Gardens without sunlight",
+        "text": "Around some hot springs on the seafloor, whole communities live without depending on marine snow. Bacteria there make food from chemicals in the water, and tube worms and crabs live off them."
+      }
+    },
+    {
+      "id": "q3",
+      "stem": "Why does the speaker mention the vampire squid?",
+      "options": [
+        "To show how carbon reaches the deep ocean",
+        "To explain why scientists use nets",
+        "To describe an animal that produces the sticky material in flakes",
+        "To give an example of an animal that feeds on marine snow"
+      ],
+      "correctIndex": 3,
+      "type": "purpose",
+      "explanation": "Deep-sea animals depend on marine snow. Right after saying so, the speaker notes that the vampire squid gathers \"the flakes with long sticky threads.\"",
+      "walkthrough": [
+        {
+          "label": "Find the example",
+          "text": "The vampire squid appears in the food part of the talk, introduced with \"like\" as one deep-sea creature."
+        },
+        {
+          "label": "Read its role",
+          "text": "It gathers flakes with sticky threads, so it illustrates how animals actually collect marine snow to eat."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "The sticky material that holds flakes together comes from tiny organisms, not from the squid's long threads."
+        }
+      ],
+      "background": {
+        "title": "Not really a vampire",
+        "text": "Despite its name, the vampire squid does not drink blood, and it is not a true squid either. It got the name from its dark color and the cape-like web between its arms."
+      }
+    },
+    {
+      "id": "q4",
+      "stem": "What can be inferred about the nets that scientists used before?",
+      "options": [
+        "They caught too many vampire squid.",
+        "They gave an incomplete picture of marine snow.",
+        "They were used only near the surface.",
+        "They worked better than underwater cameras."
+      ],
+      "correctIndex": 1,
+      "type": "inference",
+      "explanation": "The flakes \"break apart when scientists try to collect them with nets.\" So nets could not show the flakes as they really were.",
+      "walkthrough": [
+        {
+          "label": "Add two facts",
+          "text": "The flakes are fragile, and they \"break apart\" when collected with nets. Now researchers photograph them instead."
+        },
+        {
+          "label": "Take one step",
+          "text": "If the flakes fall apart in the nets, the samples would not reflect the real size or number of flakes."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "Scientists switched to cameras and robots because of this problem, so nets did not work better."
+        }
+      ],
+      "background": {
+        "title": "Robots that sink and rise",
+        "text": "Thousands of floating robots now drift through the world's oceans, sinking and rising on a regular schedule. Each time they surface, they send their measurements to scientists by satellite."
+      }
+    }
+  ],
+  "audioSegments": [
+    {
+      "role": "Lecturer",
+      "text": "If you could sink slowly through the deep ocean with a light, you'd see something that looks a lot like a snowstorm. White flakes drift down through the dark water, falling constantly, day and night. Ocean scientists call this marine snow. It isn't frozen water, of course. It's a mix of dead plankton, bits of algae, waste from animals, and dust, all clumped together by a sticky material that tiny organisms produce."
+    },
+    {
+      "role": "Lecturer",
+      "text": "Marine snow matters for two big reasons. The first is food. Sunlight reaches only the top couple of hundred meters of the ocean, so no plants can grow below that. Animals living in the deep sea depend largely on food that falls from above, and marine snow is the main delivery. Some deep-sea creatures, like the vampire squid, gather the flakes with long sticky threads. The second reason involves the climate. The plankton near the surface take in carbon dioxide from the air as they grow. When they die and sink as marine snow, some of that carbon is carried to the deep ocean, where it can stay for centuries. You can think of it as a slow elevator moving carbon from the air to the seafloor."
+    },
+    {
+      "role": "Lecturer",
+      "text": "Measuring marine snow is surprisingly difficult, though. The flakes are fragile and break apart when scientists try to collect them with nets. So researchers now use underwater cameras and floating robots that drift at different depths, photographing and counting the particles as they fall."
+    }
+  ],
+  "speaker": "m3"
+}

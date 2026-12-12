@@ -1,0 +1,149 @@
+{
+  "voices": {
+    "Lecturer": "iris"
+  },
+  "title": "The Spacing Effect",
+  "subject": "psychology",
+  "transcript": "Picture two students preparing for the same vocabulary test. One studies for three hours the night before. The other studies for one hour on three different days. They put in the same amount of time, but the second student will usually remember far more, especially a month later. This is called the spacing effect, and it's one of the most reliable findings in the psychology of learning.\n\nIt was first described in the 1880s by the German psychologist Hermann Ebbinghaus, who tested himself on lists of nonsense syllables. He found that memory fades quickly after we learn something, along what he called a forgetting curve. But each time we review the material after a gap, the memory fades more slowly. Why would a gap help? One explanation is that retrieving something you've partly forgotten takes effort, and that effort strengthens the memory. Cramming feels productive because everything seems familiar while you're doing it. It's a bit like a footprint in wet sand. It looks clear right now, but the next wave washes it away.\n\nSo why don't more people study this way? Partly because spacing feels harder and slower. During the session, crammers often feel more confident than spacers, even though they do worse later. Spacing also requires planning ahead, which is difficult when a deadline is close. That's why many language apps now schedule reviews automatically, showing you a word again just as you're about to forget it.",
+  "questions": [
+    {
+      "id": "q1",
+      "stem": "What is the main topic of the talk?",
+      "options": [
+        "How language apps are designed",
+        "The life of Hermann Ebbinghaus",
+        "Why vocabulary tests are difficult",
+        "How the timing of study sessions affects memory"
+      ],
+      "correctIndex": 3,
+      "type": "mainIdea",
+      "explanation": "The talk compares studying all at once with studying in spaced sessions. It explains why spacing works and asks why people still cram.",
+      "walkthrough": [
+        {
+          "label": "Hear the opening",
+          "text": "Two students spend the same time studying, but the one who spreads it out remembers more. The speaker names this the spacing effect."
+        },
+        {
+          "label": "Follow the talk",
+          "text": "The rest explains why gaps help and why spacing is rarely used. Timing of study is the thread throughout."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "Ebbinghaus appears as the first researcher of the effect, so his life is only a detail of the history."
+        }
+      ],
+      "background": {
+        "title": "Words that mean nothing",
+        "text": "Ebbinghaus used made-up syllables such as consonant-vowel-consonant combinations. He wanted material with no existing meaning, so his earlier knowledge could not help him remember it."
+      }
+    },
+    {
+      "id": "q2",
+      "stem": "According to the speaker, why does reviewing after a gap strengthen memory?",
+      "options": [
+        "The material seems more familiar each time.",
+        "Students study for more hours in total.",
+        "Nonsense syllables are easier to recall.",
+        "Recalling partly forgotten material takes effort."
+      ],
+      "correctIndex": 3,
+      "type": "detail",
+      "explanation": "In the speaker's explanation, recalling half-forgotten material \"takes effort, and that effort strengthens the memory.\" A review right after studying would not require that effort.",
+      "walkthrough": [
+        {
+          "label": "Find the question",
+          "text": "After describing the forgetting curve, the speaker asks, \"Why would a gap help?\" and answers in the next sentence."
+        },
+        {
+          "label": "Read the answer",
+          "text": "Retrieving something \"you've partly forgotten takes effort,\" and that effort itself is what makes the memory stronger and last longer."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "Familiarity is what makes cramming feel productive. The speaker presents it as misleading, not as the reason gaps work."
+        }
+      ],
+      "background": {
+        "title": "Testing beats rereading",
+        "text": "Many experiments find that quizzing yourself helps memory more than rereading notes. Psychologists call this the testing effect, and it often works well together with spaced review."
+      }
+    },
+    {
+      "id": "q3",
+      "stem": "Why does the speaker mention a footprint in wet sand?",
+      "options": [
+        "To explain how Ebbinghaus designed his experiments",
+        "To illustrate how cramming produces memories that do not last",
+        "To show that memories grow stronger over time",
+        "To compare two kinds of language apps"
+      ],
+      "correctIndex": 1,
+      "type": "purpose",
+      "explanation": "Cramming feels productive because material seems familiar. The footprint \"looks clear right now, but the next wave washes it away,\" just like crammed memories.",
+      "walkthrough": [
+        {
+          "label": "Find the comparison",
+          "text": "The footprint follows the line that cramming \"feels productive because everything seems familiar\" during study."
+        },
+        {
+          "label": "Read its role",
+          "text": "A clear footprint that the next wave erases matches knowledge that feels solid tonight and fades soon after."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "The footprint is washed away by the next wave, so it cannot show memories growing stronger over time."
+        }
+      ],
+      "background": {
+        "title": "Boxes of cards",
+        "text": "Long before apps, a German science writer proposed a system of flashcards in boxes. Cards answered correctly moved to boxes reviewed less often, while missed cards went back to the first box."
+      }
+    },
+    {
+      "id": "q4",
+      "stem": "What can be inferred about students who cram?",
+      "options": [
+        "They may misjudge how well they have learned.",
+        "They usually study for fewer hours.",
+        "They remember more than spacers a month later.",
+        "They rely on language apps to plan reviews."
+      ],
+      "correctIndex": 0,
+      "type": "inference",
+      "explanation": "Crammers \"often feel more confident than spacers, even though they do worse later.\" So their confidence does not match what they actually remember.",
+      "walkthrough": [
+        {
+          "label": "Add two facts",
+          "text": "During the study session, crammers often feel more confident than spacers. Later, on the actual test, they \"do worse.\""
+        },
+        {
+          "label": "Take one step",
+          "text": "Feeling confident but performing worse means crammers may overestimate how much they have really learned."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "The two students in the opening study for the same amount of time, so crammers do not study fewer hours."
+        }
+      ],
+      "background": {
+        "title": "The fluency trap",
+        "text": "Reading a page for the second time feels easier, and people often mistake that ease for knowing the material. Psychologists call this an illusion of competence."
+      }
+    }
+  ],
+  "audioSegments": [
+    {
+      "role": "Lecturer",
+      "text": "Picture two students preparing for the same vocabulary test. One studies for three hours the night before. The other studies for one hour on three different days. They put in the same amount of time, but the second student will usually remember far more, especially a month later. This is called the spacing effect, and it's one of the most reliable findings in the psychology of learning."
+    },
+    {
+      "role": "Lecturer",
+      "text": "It was first described in the 1880s by the German psychologist Hermann Ebbinghaus, who tested himself on lists of nonsense syllables. He found that memory fades quickly after we learn something, along what he called a forgetting curve. But each time we review the material after a gap, the memory fades more slowly. Why would a gap help? One explanation is that retrieving something you've partly forgotten takes effort, and that effort strengthens the memory. Cramming feels productive because everything seems familiar while you're doing it. It's a bit like a footprint in wet sand. It looks clear right now, but the next wave washes it away."
+    },
+    {
+      "role": "Lecturer",
+      "text": "So why don't more people study this way? Partly because spacing feels harder and slower. During the session, crammers often feel more confident than spacers, even though they do worse later. Spacing also requires planning ahead, which is difficult when a deadline is close. That's why many language apps now schedule reviews automatically, showing you a word again just as you're about to forget it."
+    }
+  ],
+  "speaker": "f2"
+}

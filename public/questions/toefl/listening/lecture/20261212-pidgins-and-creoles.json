@@ -1,0 +1,150 @@
+{
+  "voices": {
+    "Lecturer": "sal"
+  },
+  "title": "Pidgins and Creoles",
+  "subject": "linguistics",
+  "format": "podcast",
+  "transcript": "Let's talk about what happens when people who share no common language need to work together. Throughout history, this has happened at trading ports, on plantations, and in large construction projects. In these situations, people often create a pidgin, a simplified language built from pieces of the languages around them. A pidgin usually takes most of its words from one language, often the language of the people with the most power, but its grammar is stripped down. There may be no word endings for tense or plural, and the vocabulary covers mainly practical topics like trade and work.\n\nA pidgin is nobody's first language. It's a tool, like a basic toolkit that has a hammer and a screwdriver but nothing fancy. But something remarkable happens when children grow up hearing a pidgin. They don't just copy it. Within a generation or two, they turn it into a full language, with consistent grammar, a much larger vocabulary, and the ability to express anything. At that point, linguists call it a creole. Tok Pisin, one of the official languages of Papua New Guinea, followed this path. It began as a pidgin based mostly on English words, and today it's used in newspapers, radio, and parliament.\n\nFor a long time, creoles were dismissed as broken versions of European languages, and children were sometimes punished for speaking them at school. Linguists now reject that view. Creoles have grammar rules as systematic as any other language, and many communities are working to use them in education.",
+  "questions": [
+    {
+      "id": "q1",
+      "stem": "What is the main topic of the talk?",
+      "options": [
+        "The history of trade in Papua New Guinea",
+        "Why children learn languages faster than adults",
+        "How new languages form when groups without a shared language meet",
+        "How European languages spread through schools"
+      ],
+      "correctIndex": 2,
+      "type": "mainIdea",
+      "explanation": "The talk explains how pidgins arise among people with no common language. It then shows how children turn them into creoles and how creoles are viewed.",
+      "walkthrough": [
+        {
+          "label": "Hear the opening",
+          "text": "The speaker asks what happens when people \"who share no common language\" must work together. The answer is the pidgin."
+        },
+        {
+          "label": "Follow the talk",
+          "text": "The talk then moves from pidgin to creole to how creoles are seen today. Each step is about these new languages."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "Papua New Guinea appears only as the home of one example, Tok Pisin, so its trade history is too narrow."
+        }
+      ],
+      "background": {
+        "title": "A language of many islands",
+        "text": "Papua New Guinea is one of the most linguistically varied countries on Earth, with several hundred tongues spoken. Tok Pisin lets people from different valleys and islands talk with one another."
+      }
+    },
+    {
+      "id": "q2",
+      "stem": "According to the speaker, what is true of a pidgin?",
+      "options": [
+        "It is not anyone's first language.",
+        "It is used mainly by children.",
+        "It has more grammar rules than a creole.",
+        "It takes its words equally from many languages."
+      ],
+      "correctIndex": 0,
+      "type": "detail",
+      "explanation": "The speaker says plainly that \"a pidgin is nobody's first language.\" It is a practical tool for adults who need to work together.",
+      "walkthrough": [
+        {
+          "label": "Find the evidence",
+          "text": "The second paragraph opens with \"A pidgin is nobody's first language,\" calling it a tool."
+        },
+        {
+          "label": "Match the paraphrase",
+          "text": "Nobody's first language means no one grows up speaking it as a native tongue, which matches the correct option exactly."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "A pidgin takes \"most of its words from one language,\" so it does not borrow equally from many."
+        }
+      ],
+      "background": {
+        "title": "Old words in new places",
+        "text": "Pidgins often keep words in surprising ways. In Tok Pisin, the word for hair is gras, from the English grass, because both grow in thin strands."
+      }
+    },
+    {
+      "id": "q3",
+      "stem": "Why does the speaker mention Tok Pisin?",
+      "options": [
+        "To show that pidgins are still used mainly for trade",
+        "To explain why English became a world language",
+        "To describe a language that children were punished for speaking",
+        "To give an example of a pidgin that became a full language"
+      ],
+      "correctIndex": 3,
+      "type": "purpose",
+      "explanation": "Tok Pisin \"began as a pidgin\" and is now used in newspapers, radio, and parliament. So it illustrates the change from pidgin to creole.",
+      "walkthrough": [
+        {
+          "label": "Find the example",
+          "text": "Tok Pisin comes right after the speaker explains how children turn a pidgin into a creole."
+        },
+        {
+          "label": "Read its role",
+          "text": "It \"followed this path,\" starting as a pidgin and ending as a language used in parliament. It shows the process in real life."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "Punishment at school appears in the last paragraph about creoles in general, not about Tok Pisin."
+        }
+      ],
+      "background": {
+        "title": "A sign-language creole",
+        "text": "In Nicaragua in the 1970s and 1980s, deaf children brought together at new schools created their own sign language. Linguists watched it grow more complex as younger children joined."
+      }
+    },
+    {
+      "id": "q4",
+      "stem": "What can be inferred about the speaker's view of creoles?",
+      "options": [
+        "The speaker thinks they should replace European languages.",
+        "The speaker regards them as complete languages.",
+        "The speaker believes they are simpler than pidgins.",
+        "The speaker considers them unsuitable for schools."
+      ],
+      "correctIndex": 1,
+      "type": "inference",
+      "explanation": "The speaker says children make a creole \"a full language\" that can \"express anything.\" The speaker also agrees that creoles have systematic grammar.",
+      "walkthrough": [
+        {
+          "label": "Add two statements",
+          "text": "Children turn a pidgin into \"a full language,\" and creoles have grammar rules \"as systematic as any other language.\""
+        },
+        {
+          "label": "Take one step",
+          "text": "Describing creoles this way shows the speaker treats them as complete languages, not broken ones."
+        },
+        {
+          "label": "Cut the overreach",
+          "text": "Supporting creoles in schools is not the same as wanting them to replace European languages, which the speaker never suggests."
+        }
+      ],
+      "background": {
+        "title": "Haiti's two languages",
+        "text": "In Haiti, almost everyone speaks Haitian Creole, while French has long been used in government and schools. Since 1987, both have been official languages of the country."
+      }
+    }
+  ],
+  "audioSegments": [
+    {
+      "role": "Lecturer",
+      "text": "Let's talk about what happens when people who share no common language need to work together. Throughout history, this has happened at trading ports, on plantations, and in large construction projects. In these situations, people often create a pidgin, a simplified language built from pieces of the languages around them. A pidgin usually takes most of its words from one language, often the language of the people with the most power, but its grammar is stripped down. There may be no word endings for tense or plural, and the vocabulary covers mainly practical topics like trade and work."
+    },
+    {
+      "role": "Lecturer",
+      "text": "A pidgin is nobody's first language. It's a tool, like a basic toolkit that has a hammer and a screwdriver but nothing fancy. But something remarkable happens when children grow up hearing a pidgin. They don't just copy it. Within a generation or two, they turn it into a full language, with consistent grammar, a much larger vocabulary, and the ability to express anything. At that point, linguists call it a creole. Tok Pisin, one of the official languages of Papua New Guinea, followed this path. It began as a pidgin based mostly on English words, and today it's used in newspapers, radio, and parliament."
+    },
+    {
+      "role": "Lecturer",
+      "text": "For a long time, creoles were dismissed as broken versions of European languages, and children were sometimes punished for speaking them at school. Linguists now reject that view. Creoles have grammar rules as systematic as any other language, and many communities are working to use them in education."
+    }
+  ],
+  "speaker": "m1"
+}

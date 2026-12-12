@@ -1,0 +1,150 @@
+{
+  "voices": {
+    "Lecturer": "zagan"
+  },
+  "title": "Customer Loyalty Programs",
+  "subject": "business",
+  "format": "podcast",
+  "transcript": "Have you ever wondered why so many coffee shops hand out punch cards? That's a loyalty program, and the idea is simple. A business rewards customers for coming back, usually with points, discounts, or free items once they've spent a certain amount. Companies love these programs for a few reasons. Keeping an existing customer generally costs less than finding a new one. And every time a member scans a card or an app, the company learns what that person buys, when, and how often. That data helps it plan inventory, time its promotions, and send offers people actually want.\n\nAirlines were early masters of this. Frequent flyer programs, which spread in the 1980s, turned miles into a kind of private currency. Travelers would choose one airline even when another was cheaper, just to keep their miles growing. Think of it as a savings account that only one store accepts.\n\nBut loyalty programs aren't free money. The rewards themselves cost something, and if a company promises too much, members can pile up points the business eventually has to honor. Many programs also suffer from members who sign up and then forget about them. A card sitting unused in a wallet does nothing for anyone. So the more successful programs keep rewards within reach. A free drink after ten visits feels possible, and customers who can see the goal tend to keep coming back to reach it.",
+  "questions": [
+    {
+      "id": "q1",
+      "stem": "What is the main topic of the talk?",
+      "options": [
+        "A way businesses encourage customers to return",
+        "The history of the airline industry",
+        "How coffee shops set their prices",
+        "Why customers prefer cheaper products"
+      ],
+      "correctIndex": 0,
+      "type": "mainIdea",
+      "explanation": "The speaker defines a program that rewards customers \"for coming back\" and spends the talk on its benefits and limits. Airlines and coffee shops are only examples.",
+      "walkthrough": [
+        {
+          "label": "Hear the definition",
+          "text": "Early on, the speaker says a business \"rewards customers for coming back,\" and every later paragraph returns to that idea."
+        },
+        {
+          "label": "Paraphrase the term",
+          "text": "The correct option describes loyalty programs without naming them, as the test often does with main-topic answers."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "Airlines fill only one paragraph as an example, so the history of the airline industry is far too narrow."
+        }
+      ],
+      "background": {
+        "title": "Paper before plastic",
+        "text": "Long before apps, some American shops handed out paper stamps that shoppers pasted into booklets. Full booklets could be traded for household goods, and stamp companies printed thick catalogs of the items on offer."
+      }
+    },
+    {
+      "id": "q2",
+      "stem": "Why does the speaker mention frequent flyer programs?",
+      "options": [
+        "To explain why airline tickets became cheaper",
+        "To show how rewards can keep customers with one company",
+        "To describe a program that most members forgot about",
+        "To compare airline miles with bank interest rates"
+      ],
+      "correctIndex": 1,
+      "type": "purpose",
+      "explanation": "Travelers picked one airline \"even when another was cheaper\" to keep their miles growing. This shows how rewards tie customers to a single company.",
+      "walkthrough": [
+        {
+          "label": "Find the example",
+          "text": "Airlines come right after the general benefits, introduced as \"early masters\" of the loyalty idea in the 1980s."
+        },
+        {
+          "label": "Read its role",
+          "text": "Travelers chose one airline even when another was cheaper, so the miles kept them from switching. That is the power of a reward."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "The savings account is only an analogy for miles. The talk never discusses banks or interest rates."
+        }
+      ],
+      "background": {
+        "title": "Miles in the sky",
+        "text": "Some travelers take extra flights at the end of the year just to keep their elite status. These short trips, flown for points rather than for a destination, are known as mileage runs."
+      }
+    },
+    {
+      "id": "q3",
+      "stem": "According to the speaker, what do companies learn when members scan a card or an app?",
+      "options": [
+        "Which competitors their customers also visit",
+        "What customers buy, when, and how often",
+        "How much money their customers earn",
+        "Where their customers live and work"
+      ],
+      "correctIndex": 1,
+      "type": "detail",
+      "explanation": "Each scan tells the company \"what that person buys, when, and how often.\" The data is about purchases, not income, home, or rival stores.",
+      "walkthrough": [
+        {
+          "label": "Find the evidence",
+          "text": "In the first paragraph, each scan lets the company learn \"what that person buys, when, and how often.\""
+        },
+        {
+          "label": "Connect the use",
+          "text": "That purchase data then helps with inventory, promotions, and offers, which confirms it is about buying habits."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "Income and home addresses sound like data a company might want, but the speaker never mentions either one."
+        }
+      ],
+      "background": {
+        "title": "Receipts that know you",
+        "text": "Some supermarkets print coupons at the checkout based on what is in the cart. A shopper buying diapers, for example, may receive a discount on baby wipes for the next visit."
+      }
+    },
+    {
+      "id": "q4",
+      "stem": "What can be inferred about rewards that seem hard to reach?",
+      "options": [
+        "They do less to bring customers back.",
+        "They are mainly offered by airlines.",
+        "They help companies collect more customer data.",
+        "They cost businesses nothing to offer."
+      ],
+      "correctIndex": 0,
+      "type": "inference",
+      "explanation": "The speaker says customers who \"can see the goal\" keep coming back. So a reward that feels out of reach is less likely to bring them back.",
+      "walkthrough": [
+        {
+          "label": "Read the ending",
+          "text": "Successful programs \"keep rewards within reach,\" and a free drink after ten visits \"feels possible\" to the customer."
+        },
+        {
+          "label": "Take one step",
+          "text": "If a visible goal keeps customers returning, a goal that seems impossible works less well. Customers stop trying, like members who forget their cards."
+        },
+        {
+          "label": "Cut the overreach",
+          "text": "The speaker says the rewards \"cost something,\" so the claim that they cost nothing contradicts the talk."
+        }
+      ],
+      "background": {
+        "title": "Cards become apps",
+        "text": "Many programs have moved from cards to phone apps. Some apps can send a member an offer when the phone shows they are walking near one of the stores."
+      }
+    }
+  ],
+  "audioSegments": [
+    {
+      "role": "Lecturer",
+      "text": "Have you ever wondered why so many coffee shops hand out punch cards? That's a loyalty program, and the idea is simple. A business rewards customers for coming back, usually with points, discounts, or free items once they've spent a certain amount. Companies love these programs for a few reasons. Keeping an existing customer generally costs less than finding a new one. And every time a member scans a card or an app, the company learns what that person buys, when, and how often. That data helps it plan inventory, time its promotions, and send offers people actually want."
+    },
+    {
+      "role": "Lecturer",
+      "text": "Airlines were early masters of this. Frequent flyer programs, which spread in the 1980s, turned miles into a kind of private currency. Travelers would choose one airline even when another was cheaper, just to keep their miles growing. Think of it as a savings account that only one store accepts."
+    },
+    {
+      "role": "Lecturer",
+      "text": "But loyalty programs aren't free money. The rewards themselves cost something, and if a company promises too much, members can pile up points the business eventually has to honor. Many programs also suffer from members who sign up and then forget about them. A card sitting unused in a wallet does nothing for anyone. So the more successful programs keep rewards within reach. A free drink after ten visits feels possible, and customers who can see the goal tend to keep coming back to reach it."
+    }
+  ],
+  "speaker": "m1"
+}

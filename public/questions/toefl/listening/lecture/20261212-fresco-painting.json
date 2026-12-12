@@ -1,0 +1,149 @@
+{
+  "voices": {
+    "Lecturer": "ursa"
+  },
+  "title": "Fresco Painting",
+  "subject": "art history",
+  "transcript": "Today we're looking at fresco, one of the oldest ways of painting on walls. The word comes from the Italian for fresh, and that tells you the key to the technique. In true fresco, the artist paints with pigments mixed only with water onto plaster that is still wet. As the plaster dries, a chemical reaction with the air forms a thin crystal layer that locks the color into the wall itself. The painting doesn't sit on the surface like a coat of paint. It becomes part of the wall.\n\nThis made frescoes extremely durable, but it also made them demanding to paint. Because the plaster stays wet for only a day or so, the artist could cover only a small area at a time. Each morning, a plasterer spread just enough fresh plaster for that day's work, a section called a giornata, the Italian for a day's work. If you look closely at a large fresco, you can sometimes see the faint seams between these daily patches, a bit like the lines between tiles on a floor. Mistakes were hard to fix. A painter usually had to cut out the dry plaster and start that section again.\n\nSome artists tried to save time by painting on dry plaster instead, a method called secco. It was more forgiving, but the paint never bonded with the wall, and over centuries much of it flaked away. That's one reason parts of Leonardo da Vinci's Last Supper, which used an experimental dry technique, began deteriorating within his own lifetime.",
+  "questions": [
+    {
+      "id": "q1",
+      "stem": "What is the main topic of the talk?",
+      "options": [
+        "The life and work of Leonardo da Vinci",
+        "A wall-painting method based on wet plaster",
+        "How floor tiles were made in Italy",
+        "Ways to repair damaged paintings"
+      ],
+      "correctIndex": 1,
+      "type": "mainIdea",
+      "explanation": "The talk explains true fresco, painting \"onto plaster that is still wet,\" and why it lasts. It also covers its difficulty and a dry alternative.",
+      "walkthrough": [
+        {
+          "label": "Hear the definition",
+          "text": "The speaker introduces fresco as an old way of painting on walls and explains that it uses wet plaster."
+        },
+        {
+          "label": "Follow the talk",
+          "text": "The middle covers its demands, and the end compares it with painting on dry plaster. The technique is the center throughout."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "Leonardo appears only in the final example of the dry method, so his life and work are too narrow."
+        }
+      ],
+      "background": {
+        "title": "A ceiling and a scaffold",
+        "text": "Michelangelo painted the Sistine Chapel ceiling in fresco while standing on a scaffold he designed. Contrary to legend, he mostly painted upright with his head tilted back, not lying down."
+      }
+    },
+    {
+      "id": "q2",
+      "stem": "According to the speaker, why could a fresco painter cover only a small area at a time?",
+      "options": [
+        "Pigments were too expensive to use widely.",
+        "The chemical reaction needed strong sunlight.",
+        "Plasterers worked only in the mornings.",
+        "The plaster stayed wet for only about a day."
+      ],
+      "correctIndex": 3,
+      "type": "detail",
+      "explanation": "The plaster \"stays wet for only a day or so,\" and paint must go on wet plaster. So each day's painting was limited to a small patch.",
+      "walkthrough": [
+        {
+          "label": "Find the reason",
+          "text": "The second paragraph begins the explanation with \"Because\": the plaster stays wet for only a day or so."
+        },
+        {
+          "label": "Connect the steps",
+          "text": "Paint must go on wet plaster, so each patch had to be finished before it dried. That limited the area per day."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "Plasterers did spread plaster each morning, but that is a result of the short drying time, not the cause."
+        }
+      ],
+      "background": {
+        "title": "Drawings in red",
+        "text": "Under some frescoes, restorers have found preparatory sketches drawn in reddish pigment on an earlier layer of plaster. These underdrawings show how artists planned a composition before painting."
+      }
+    },
+    {
+      "id": "q3",
+      "stem": "Why does the speaker compare the seams in a fresco to the lines between floor tiles?",
+      "options": [
+        "To explain how mistakes in frescoes were fixed",
+        "To show that frescoes were often painted on floors",
+        "To help listeners picture the edges of each day's work",
+        "To suggest that frescoes were assembled from tiles"
+      ],
+      "correctIndex": 2,
+      "type": "purpose",
+      "explanation": "Each day's patch of plaster leaves \"faint seams\" between sections. Tile lines give listeners a familiar picture of where one patch meets the next.",
+      "walkthrough": [
+        {
+          "label": "Find the comparison",
+          "text": "The tile comparison comes right after the speaker describes the daily sections called giornate and the seams between them."
+        },
+        {
+          "label": "Read its role",
+          "text": "Floor tiles are separate pieces with visible joints, so the comparison helps listeners imagine how daily patches meet."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "Fixing mistakes comes in the next sentence and involves cutting out plaster, which is unrelated to the tile picture."
+        }
+      ],
+      "background": {
+        "title": "Counting the days",
+        "text": "Because each giornata leaves a seam, art historians can count them to estimate how long a fresco took. Some large walls needed well over a hundred working days."
+      }
+    },
+    {
+      "id": "q4",
+      "stem": "What can be inferred about paintings done in the secco method?",
+      "options": [
+        "They took more days to complete than frescoes.",
+        "They used plaster that was still wet.",
+        "They were less likely to last for centuries.",
+        "They were preferred by most Italian painters."
+      ],
+      "correctIndex": 2,
+      "type": "inference",
+      "explanation": "In secco, the paint \"never bonded with the wall,\" and much of it \"flaked away\" over centuries. So such paintings were less durable than true frescoes.",
+      "walkthrough": [
+        {
+          "label": "Add two facts",
+          "text": "True fresco locks color into the wall and is \"extremely durable.\" Secco paint \"never bonded with the wall.\""
+        },
+        {
+          "label": "Take one step",
+          "text": "Paint that sits on the surface and flakes away over time is less likely to survive for centuries."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "Secco was meant to \"save time,\" so it did not take more days to finish than fresco."
+        }
+      ],
+      "background": {
+        "title": "A long restoration",
+        "text": "The Last Supper went through a restoration lasting about twenty years, finishing in 1999. Restorers removed dirt and earlier repaint, working on tiny areas with microscopes."
+      }
+    }
+  ],
+  "audioSegments": [
+    {
+      "role": "Lecturer",
+      "text": "Today we're looking at fresco, one of the oldest ways of painting on walls. The word comes from the Italian for fresh, and that tells you the key to the technique. In true fresco, the artist paints with pigments mixed only with water onto plaster that is still wet. As the plaster dries, a chemical reaction with the air forms a thin crystal layer that locks the color into the wall itself. The painting doesn't sit on the surface like a coat of paint. It becomes part of the wall."
+    },
+    {
+      "role": "Lecturer",
+      "text": "This made frescoes extremely durable, but it also made them demanding to paint. Because the plaster stays wet for only a day or so, the artist could cover only a small area at a time. Each morning, a plasterer spread just enough fresh plaster for that day's work, a section called a giornata, the Italian for a day's work. If you look closely at a large fresco, you can sometimes see the faint seams between these daily patches, a bit like the lines between tiles on a floor. Mistakes were hard to fix. A painter usually had to cut out the dry plaster and start that section again."
+    },
+    {
+      "role": "Lecturer",
+      "text": "Some artists tried to save time by painting on dry plaster instead, a method called secco. It was more forgiving, but the paint never bonded with the wall, and over centuries much of it flaked away. That's one reason parts of Leonardo da Vinci's Last Supper, which used an experimental dry technique, began deteriorating within his own lifetime."
+    }
+  ],
+  "speaker": "f2"
+}

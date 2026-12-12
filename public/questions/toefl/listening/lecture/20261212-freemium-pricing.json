@@ -1,0 +1,149 @@
+{
+  "voices": {
+    "Lecturer": "iris"
+  },
+  "title": "The Freemium Model",
+  "subject": "marketing",
+  "transcript": "Lots of the apps on your phone cost nothing to download. You can store photos, edit documents, or listen to music without paying a cent. So how do the companies behind them make money? Many use a model called freemium, a mix of the words free and premium. The basic version of the product is free, and a smaller set of extra features costs money.\n\nThe logic works like this. Because the basic version is free, millions of people try it. Most of them never pay. But if even a small share upgrade, say two or three percent, the company can earn a lot, because each additional free user costs very little to serve. Free users also help in another way. They recommend the product to friends and coworkers, which works like advertising the company doesn't have to buy. A music service, for example, may let free listeners play songs with ads, while paying subscribers skip the ads and listen offline.\n\nThe hard part is drawing the line between free and paid. If the free version is too generous, nobody has a reason to upgrade. If it's too limited, people get frustrated and leave before they ever see the value. Companies spend a lot of time testing that line, moving a feature from one side to the other and watching what users do. And the line can shift over time as the product grows and competitors change their offers.",
+  "questions": [
+    {
+      "id": "q1",
+      "stem": "What is the main topic of the talk?",
+      "options": [
+        "The rising cost of developing phone apps",
+        "How music services pay their artists",
+        "Why most people dislike advertising",
+        "A pricing approach that gives away a basic product"
+      ],
+      "correctIndex": 3,
+      "type": "mainIdea",
+      "explanation": "The speaker introduces freemium, where \"the basic version of the product is free.\" The talk explains why it earns money and where it gets difficult.",
+      "walkthrough": [
+        {
+          "label": "Hear the question",
+          "text": "The speaker asks how free apps make money, then answers with the freemium model. The rest of the talk explains that model."
+        },
+        {
+          "label": "Paraphrase the term",
+          "text": "\"A pricing approach that gives away a basic product\" describes freemium without using its name."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "The music service is one example of free and paid features. The talk says nothing about paying artists."
+        }
+      ],
+      "background": {
+        "title": "Shareware days",
+        "text": "In the 1980s and 1990s, some software spread on floppy disks as shareware. People could copy and try it freely, and the makers asked satisfied users to mail in a payment."
+      }
+    },
+    {
+      "id": "q2",
+      "stem": "According to the speaker, why can a company earn money even if most users never pay?",
+      "options": [
+        "Free users are charged for advertising.",
+        "Most users upgrade within the first month.",
+        "Each extra free user costs very little to serve.",
+        "Paying users are charged more each year."
+      ],
+      "correctIndex": 2,
+      "type": "detail",
+      "explanation": "A small paying share is enough \"because each additional free user costs very little to serve.\" So a huge free audience is cheap to support.",
+      "walkthrough": [
+        {
+          "label": "Find the reason",
+          "text": "A company can earn a lot from two or three percent of users. The reason is that \"each additional free user costs very little.\""
+        },
+        {
+          "label": "Follow the logic",
+          "text": "Free users are cheap to keep. So the money from the few who upgrade can cover everyone and still leave a profit."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "Free users see ads in the music example, but the speaker never says they are charged for advertising."
+        }
+      ],
+      "background": {
+        "title": "Testing in public",
+        "text": "Large apps often show slightly different versions to different groups of users at the same time. Comparing what each group does is called A/B testing, and it guides many design decisions."
+      }
+    },
+    {
+      "id": "q3",
+      "stem": "Why does the speaker mention a music service?",
+      "options": [
+        "To give an example of the difference between free and paid features",
+        "To explain why music apps are more popular than other apps",
+        "To describe a company that failed to make money",
+        "To show that free users never listen to ads"
+      ],
+      "correctIndex": 0,
+      "type": "purpose",
+      "explanation": "The music service shows the split in practice: free listeners hear ads. Meanwhile, paying subscribers \"skip the ads and listen offline.\"",
+      "walkthrough": [
+        {
+          "label": "Find the example",
+          "text": "The music service appears with \"for example,\" right after the speaker explains why free users still matter."
+        },
+        {
+          "label": "Read its role",
+          "text": "Free listeners get songs with ads, and subscribers get extra features. That is the free and paid line, shown with real features."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "Free users do hear ads in the example, so the claim that they never listen to ads reverses it."
+        }
+      ],
+      "background": {
+        "title": "Radio paid for it",
+        "text": "Commercial radio has long used a similar idea: music is free to hear, and advertisers pay for the airtime. Some early radio shows were even named after the soap brands that sponsored them."
+      }
+    },
+    {
+      "id": "q4",
+      "stem": "What can be inferred about a free version that includes almost every feature?",
+      "options": [
+        "It will attract fewer free users.",
+        "Few of its users will pay to upgrade.",
+        "It will be cheaper for the company to run.",
+        "Its users will stop recommending it."
+      ],
+      "correctIndex": 1,
+      "type": "inference",
+      "explanation": "The speaker warns that if the free version is \"too generous, nobody has a reason to upgrade.\" So an almost complete free version would win few payers.",
+      "walkthrough": [
+        {
+          "label": "Find the warning",
+          "text": "The last paragraph says a free version that is \"too generous\" leaves nobody with a reason to upgrade."
+        },
+        {
+          "label": "Take one step",
+          "text": "A free version with almost every feature is about as generous as it gets, so very few users would pay."
+        },
+        {
+          "label": "Cut the overreach",
+          "text": "Generous free versions might well attract more users, not fewer, so that option points the wrong way."
+        }
+      ],
+      "background": {
+        "title": "The word itself",
+        "text": "The word freemium became popular in the 2000s. An investor had asked readers of his blog to suggest a name for the model. It combines two familiar words in a way that is easy to remember."
+      }
+    }
+  ],
+  "audioSegments": [
+    {
+      "role": "Lecturer",
+      "text": "Lots of the apps on your phone cost nothing to download. You can store photos, edit documents, or listen to music without paying a cent. So how do the companies behind them make money? Many use a model called freemium, a mix of the words free and premium. The basic version of the product is free, and a smaller set of extra features costs money."
+    },
+    {
+      "role": "Lecturer",
+      "text": "The logic works like this. Because the basic version is free, millions of people try it. Most of them never pay. But if even a small share upgrade, say two or three percent, the company can earn a lot, because each additional free user costs very little to serve. Free users also help in another way. They recommend the product to friends and coworkers, which works like advertising the company doesn't have to buy. A music service, for example, may let free listeners play songs with ads, while paying subscribers skip the ads and listen offline."
+    },
+    {
+      "role": "Lecturer",
+      "text": "The hard part is drawing the line between free and paid. If the free version is too generous, nobody has a reason to upgrade. If it's too limited, people get frustrated and leave before they ever see the value. Companies spend a lot of time testing that line, moving a feature from one side to the other and watching what users do. And the line can shift over time as the product grows and competitors change their offers."
+    }
+  ],
+  "speaker": "f1"
+}

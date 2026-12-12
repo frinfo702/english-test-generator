@@ -1,0 +1,150 @@
+{
+  "voices": {
+    "Lecturer": "eve"
+  },
+  "title": "Desalination",
+  "subject": "engineering",
+  "format": "podcast",
+  "transcript": "About ninety-seven percent of the water on Earth is in the oceans, and it's far too salty to drink or to use on most crops. So it's natural to ask: why don't we just take the salt out? That process is called desalination, and in some places it already provides most of the drinking water. Several countries in the Middle East, for example, depend heavily on it.\n\nThere are two main methods. The older one is thermal desalination, which is basically boiling. Seawater is heated, the water evaporates and leaves the salt behind, and the steam is cooled back into fresh water. The method used in most new plants is called reverse osmosis. Seawater is pushed at very high pressure through a membrane with holes so small that water molecules can get through but salt can't. Think of a coffee filter that stops not just the coffee grounds but the flavor, too.\n\nDesalination has two major drawbacks. First, it takes a lot of energy, especially to create that high pressure, which makes the water expensive compared with water from rivers or underground. Second, for every glass of fresh water, a plant produces leftover water that's even saltier than the sea. This brine is often pumped back into the ocean, where it can sink and harm life on the seafloor. Engineers are working on both problems. Plants increasingly run on solar power, and some companies are testing ways to extract useful minerals from the brine instead of throwing it away.",
+  "questions": [
+    {
+      "id": "q1",
+      "stem": "What is the main topic of the talk?",
+      "options": [
+        "Methods of turning seawater into fresh water",
+        "The shortage of rivers in the Middle East",
+        "How coffee filters are manufactured",
+        "The use of solar power in large cities"
+      ],
+      "correctIndex": 0,
+      "type": "mainIdea",
+      "explanation": "The talk asks why we don't remove salt from seawater and explains two methods for doing it. It ends with their drawbacks and fixes.",
+      "walkthrough": [
+        {
+          "label": "Hear the question",
+          "text": "The speaker asks why we don't \"just take the salt out\" and names the process: desalination."
+        },
+        {
+          "label": "Follow the talk",
+          "text": "The middle explains thermal desalination and reverse osmosis, and the end discusses cost and brine. All concern the process."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "The Middle East is one example of where the process is used, so its rivers are not the topic."
+        }
+      ],
+      "background": {
+        "title": "Salt from the sun",
+        "text": "People have made salt by letting the sea evaporate in shallow ponds for thousands of years. In some coastal areas, these salt pans turn pink because of tiny organisms that thrive in very salty water."
+      }
+    },
+    {
+      "id": "q2",
+      "stem": "Why does the speaker mention a coffee filter?",
+      "options": [
+        "To explain how seawater is heated in older plants",
+        "To illustrate how a membrane lets water through but blocks salt",
+        "To describe a cheap way to remove salt at home",
+        "To show that desalinated water has a strong flavor"
+      ],
+      "correctIndex": 1,
+      "type": "purpose",
+      "explanation": "The membrane lets \"water molecules\" pass but stops salt. It is like a filter that holds back \"not just the coffee grounds but the flavor, too.\"",
+      "walkthrough": [
+        {
+          "label": "Find the comparison",
+          "text": "The coffee filter comes right after the description of a membrane with holes too small for salt."
+        },
+        {
+          "label": "Read its role",
+          "text": "A normal filter stops grounds, but this one would stop even the dissolved flavor. That pictures how salt is held back."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "Heating belongs to the older thermal method, described before reverse osmosis, so the filter is not about it."
+        }
+      ],
+      "background": {
+        "title": "Sailors' stills",
+        "text": "Long before modern plants, some sailing ships carried simple stills to boil seawater and collect the steam. The method worked but used a lot of fuel for very little water."
+      }
+    },
+    {
+      "id": "q3",
+      "stem": "What problem with desalination does the speaker discuss?",
+      "options": [
+        "Membranes that let salt pass through",
+        "A lack of engineers to run plants",
+        "Steam that escapes into the air",
+        "Salty leftover water that can harm sea life"
+      ],
+      "correctIndex": 3,
+      "type": "detail",
+      "explanation": "Plants produce leftover water \"even saltier than the sea.\" When this brine is pumped back, it \"can sink and harm life on the seafloor.\"",
+      "walkthrough": [
+        {
+          "label": "Find the drawbacks",
+          "text": "The last paragraph lists two drawbacks: high energy use and brine, the leftover water saltier than the sea."
+        },
+        {
+          "label": "Match the paraphrase",
+          "text": "Brine that sinks and harms seafloor life is \"salty leftover water that can harm sea life.\""
+        },
+        {
+          "label": "Cut the trap",
+          "text": "The membranes are described as working well, since salt \"can't\" get through, so leaking salt is not the problem."
+        }
+      ],
+      "background": {
+        "title": "Drinking from the sea",
+        "text": "Seabirds such as albatrosses drink seawater safely. Glands above their eyes remove extra salt. The salty liquid then drips out through their nostrils or runs down grooves in the beak."
+      }
+    },
+    {
+      "id": "q4",
+      "stem": "What can be inferred about desalination plants powered by the sun?",
+      "options": [
+        "They may produce water at a lower cost.",
+        "They no longer produce brine.",
+        "They use thermal rather than membrane methods.",
+        "They can be built only in the Middle East."
+      ],
+      "correctIndex": 0,
+      "type": "inference",
+      "explanation": "Energy is what makes desalinated water \"expensive,\" and solar power is presented as a fix for that problem. So solar plants may produce cheaper water.",
+      "walkthrough": [
+        {
+          "label": "Add two facts",
+          "text": "High energy use makes the water expensive, and plants \"increasingly run on solar power\" as engineers address the problems."
+        },
+        {
+          "label": "Take one step",
+          "text": "If energy is the main cost and the sun supplies it, the water these plants make could become cheaper."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "Solar power deals with energy, not brine. The speaker treats brine as a separate problem with its own solution."
+        }
+      ],
+      "background": {
+        "title": "Sunny and dry",
+        "text": "Many of the driest regions on Earth also get the most sunshine. That pairing makes coastal deserts some of the most promising places to combine solar energy with water production."
+      }
+    }
+  ],
+  "audioSegments": [
+    {
+      "role": "Lecturer",
+      "text": "About ninety-seven percent of the water on Earth is in the oceans, and it's far too salty to drink or to use on most crops. So it's natural to ask: why don't we just take the salt out? That process is called desalination, and in some places it already provides most of the drinking water. Several countries in the Middle East, for example, depend heavily on it."
+    },
+    {
+      "role": "Lecturer",
+      "text": "There are two main methods. The older one is thermal desalination, which is basically boiling. Seawater is heated, the water evaporates and leaves the salt behind, and the steam is cooled back into fresh water. The method used in most new plants is called reverse osmosis. Seawater is pushed at very high pressure through a membrane with holes so small that water molecules can get through but salt can't. Think of a coffee filter that stops not just the coffee grounds but the flavor, too."
+    },
+    {
+      "role": "Lecturer",
+      "text": "Desalination has two major drawbacks. First, it takes a lot of energy, especially to create that high pressure, which makes the water expensive compared with water from rivers or underground. Second, for every glass of fresh water, a plant produces leftover water that's even saltier than the sea. This brine is often pumped back into the ocean, where it can sink and harm life on the seafloor. Engineers are working on both problems. Plants increasingly run on solar power, and some companies are testing ways to extract useful minerals from the brine instead of throwing it away."
+    }
+  ],
+  "speaker": "f2"
+}

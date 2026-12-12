@@ -1,0 +1,149 @@
+{
+  "voices": {
+    "Lecturer": "lumen"
+  },
+  "title": "How Dogs Were Domesticated",
+  "subject": "anthropology",
+  "transcript": "Dogs were the first animals that humans domesticated, long before cattle, sheep, or even the first farms. Genetic studies suggest that dogs separated from wolves somewhere between fifteen thousand and forty thousand years ago, when all humans were still hunters and gatherers. That raises a puzzle. Why would hunters, who competed with wolves for the same prey, ever welcome them into their camps?\n\nOne popular explanation is that people didn't start the process at all. Wolves did. According to this idea, some wolves were a little less afraid of humans than others. They hung around camps and ate the scraps people threw away, like bones and leftover meat. Those calmer wolves got more food and had more pups, and over many generations, a population of tamer animals developed. Humans only later began to use them for hunting, guarding, and pulling loads. A famous experiment with foxes in Russia supports this. Starting in the 1950s, researchers bred only the calmest foxes in each generation. Within a few decades, the foxes wagged their tails, sought human attention, and even developed floppy ears and spotted coats.\n\nStill, there's no agreement on where it happened. Some evidence points to Europe, some to Siberia, and some to East Asia, and it's possible dogs were domesticated more than once. Ancient DNA from old bones is helping, but samples are scarce. So researchers keep searching for older remains, hoping to pin down when and where the partnership began.",
+  "questions": [
+    {
+      "id": "q1",
+      "stem": "What is the main topic of the talk?",
+      "options": [
+        "How wolves hunt in groups",
+        "Breeding experiments on Russian farms",
+        "The first farm animals in Europe",
+        "The origins of the relationship between humans and dogs"
+      ],
+      "correctIndex": 3,
+      "type": "mainIdea",
+      "explanation": "The talk asks why hunters would accept wolves and offers an explanation where wolves started the process. It admits that the location is unknown.",
+      "walkthrough": [
+        {
+          "label": "Hear the puzzle",
+          "text": "The speaker asks why hunters \"would ever welcome\" wolves into their camps. The talk is an attempt to answer it."
+        },
+        {
+          "label": "Follow the talk",
+          "text": "The middle gives one explanation with supporting evidence, and the end discusses where it happened. All of it concerns how dogs began."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "The fox experiment is evidence for one idea, so Russian breeding is only a supporting detail."
+        }
+      ],
+      "background": {
+        "title": "An old grave",
+        "text": "One of the earliest known burials of a dog with humans was found in Germany. The dog appears to have been cared for during an illness before it died, suggesting a close bond."
+      }
+    },
+    {
+      "id": "q2",
+      "stem": "Why does the speaker mention an experiment with foxes?",
+      "options": [
+        "To support the idea that taming can come from selecting calm animals",
+        "To show that foxes were domesticated before dogs",
+        "To explain how wolves and foxes compete for food",
+        "To describe how ancient DNA is collected"
+      ],
+      "correctIndex": 0,
+      "type": "purpose",
+      "explanation": "The speaker says the fox experiment \"supports this.\" Choosing only the calmest animals each generation produced tame, dog-like foxes within decades.",
+      "walkthrough": [
+        {
+          "label": "Find the link",
+          "text": "The foxes come right after the idea that calmer wolves had more pups, introduced with \"A famous experiment... supports this.\""
+        },
+        {
+          "label": "Read its role",
+          "text": "Breeding only calm foxes made them tame within decades, which shows that selecting calm animals can lead to domestication."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "Ancient DNA belongs to the last paragraph about where domestication happened, not to the fox experiment."
+        }
+      ],
+      "background": {
+        "title": "Pets for sale",
+        "text": "The Russian fox project still runs today, and some of its tame foxes have been sold as pets. They remain more independent than dogs and can be difficult to keep indoors."
+      }
+    },
+    {
+      "id": "q3",
+      "stem": "According to the speaker, what did the less fearful wolves gain by staying near camps?",
+      "options": [
+        "Protection from other predators",
+        "Food that people threw away",
+        "Shelter during cold winters",
+        "Help in hunting large prey"
+      ],
+      "correctIndex": 1,
+      "type": "detail",
+      "explanation": "The calmer wolves \"ate the scraps people threw away, like bones and leftover meat.\" That extra food helped them have more pups.",
+      "walkthrough": [
+        {
+          "label": "Find the evidence",
+          "text": "The second paragraph says those wolves \"hung around camps and ate the scraps people threw away.\""
+        },
+        {
+          "label": "Follow the result",
+          "text": "That extra food let calmer wolves have more pups, which is how a tamer population slowly developed."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "Hunting comes later and in the other direction: humans used the animals for hunting, not the reverse."
+        }
+      ],
+      "background": {
+        "title": "A nose for starch",
+        "text": "Dogs carry more copies of a gene for digesting starch than wolves do. Some scientists link this to living near humans who ate grains and other plant foods."
+      }
+    },
+    {
+      "id": "q4",
+      "stem": "What can be inferred about the explanation that wolves started the process?",
+      "options": [
+        "It has been proven by ancient DNA.",
+        "It does not require early humans to plan domestication.",
+        "It places domestication after the first farms.",
+        "It explains why dogs have spotted coats."
+      ],
+      "correctIndex": 1,
+      "type": "inference",
+      "explanation": "In this view, wolves came for scraps and tamer ones simply did better. \"Humans only later began to use them,\" so no human plan was needed.",
+      "walkthrough": [
+        {
+          "label": "Read the idea",
+          "text": "The speaker says \"people didn't start the process at all. Wolves did,\" by staying near camps for scraps."
+        },
+        {
+          "label": "Take one step",
+          "text": "If tameness grew because calm wolves got more food, the change happened without people deciding to domesticate anything."
+        },
+        {
+          "label": "Cut the overreach",
+          "text": "Ancient DNA is still limited because \"samples are scarce,\" so nothing has been proven yet."
+        }
+      ],
+      "background": {
+        "title": "Eyebrows for humans",
+        "text": "Dogs have a small facial muscle that lets them raise their inner eyebrows, making their eyes look larger. Wolves mostly lack it, and studies suggest dogs use it most when people are watching."
+      }
+    }
+  ],
+  "audioSegments": [
+    {
+      "role": "Lecturer",
+      "text": "Dogs were the first animals that humans domesticated, long before cattle, sheep, or even the first farms. Genetic studies suggest that dogs separated from wolves somewhere between fifteen thousand and forty thousand years ago, when all humans were still hunters and gatherers. That raises a puzzle. Why would hunters, who competed with wolves for the same prey, ever welcome them into their camps?"
+    },
+    {
+      "role": "Lecturer",
+      "text": "One popular explanation is that people didn't start the process at all. Wolves did. According to this idea, some wolves were a little less afraid of humans than others. They hung around camps and ate the scraps people threw away, like bones and leftover meat. Those calmer wolves got more food and had more pups, and over many generations, a population of tamer animals developed. Humans only later began to use them for hunting, guarding, and pulling loads. A famous experiment with foxes in Russia supports this. Starting in the 1950s, researchers bred only the calmest foxes in each generation. Within a few decades, the foxes wagged their tails, sought human attention, and even developed floppy ears and spotted coats."
+    },
+    {
+      "role": "Lecturer",
+      "text": "Still, there's no agreement on where it happened. Some evidence points to Europe, some to Siberia, and some to East Asia, and it's possible dogs were domesticated more than once. Ancient DNA from old bones is helping, but samples are scarce. So researchers keep searching for older remains, hoping to pin down when and where the partnership began."
+    }
+  ],
+  "speaker": "m1"
+}

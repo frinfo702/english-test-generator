@@ -1,0 +1,149 @@
+{
+  "voices": {
+    "Lecturer": "eve"
+  },
+  "title": "The Tragedy of the Commons",
+  "subject": "economics",
+  "transcript": "Imagine a village with a shared pasture where every family can graze its sheep. Each family thinks, if I add one more sheep, I get all the benefit of that animal, but the cost of the extra grazing is shared by everyone. So every family adds a sheep, and then another. Eventually the grass is eaten faster than it can grow back, and the pasture is ruined for all of them. Economists call this the tragedy of the commons. It happens when a resource is open to everyone but owned by no one.\n\nThe pasture is an old example, but the pattern shows up today. Ocean fisheries are a clear case. Each fishing boat has a reason to catch as many fish as it can, because any fish it leaves behind may simply be caught by another boat. When everyone follows that logic, fish populations can collapse.\n\nSo what can be done? One answer is rules set by a government, such as limits on how much each boat may catch. Another is to divide the resource into private shares, so each owner has a reason to protect their part. But the political economist Elinor Ostrom showed a third path. She studied communities around the world, from Swiss mountain villages to fishing towns, that managed shared resources well for centuries. They did it with local rules, monitoring by members, and penalties that everyone agreed on.",
+  "questions": [
+    {
+      "id": "q1",
+      "stem": "What is the main topic of the talk?",
+      "options": [
+        "The life and career of Elinor Ostrom",
+        "The history of sheep farming in Europe",
+        "How governments set prices for fish",
+        "The overuse of resources that everyone can access"
+      ],
+      "correctIndex": 3,
+      "type": "mainIdea",
+      "explanation": "The talk explains how a resource \"open to everyone but owned by no one\" gets overused. It then gives a modern case and ways to prevent it.",
+      "walkthrough": [
+        {
+          "label": "Hear the term",
+          "text": "After the pasture story, the speaker names the idea. It is the tragedy of the commons, when a resource is open to everyone."
+        },
+        {
+          "label": "Follow the talk",
+          "text": "Fisheries show the same pattern today, and the last paragraph lists ways to stop it. All three parts share one topic."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "Ostrom appears only in the final paragraph as one answer, so her career is too narrow for the main topic."
+        }
+      ],
+      "background": {
+        "title": "Commons still on the map",
+        "text": "Many English towns still have an open area called a common, once shared for grazing. Boston Common in the United States began the same way, as land where residents could graze cows."
+      }
+    },
+    {
+      "id": "q2",
+      "stem": "According to the speaker, why does each fishing boat try to catch as many fish as possible?",
+      "options": [
+        "Fish it leaves behind may be caught by another boat.",
+        "Governments pay boats for each fish they catch.",
+        "Fish populations grow faster when they are reduced.",
+        "Larger catches are required by local rules."
+      ],
+      "correctIndex": 0,
+      "type": "detail",
+      "explanation": "Each boat reasons that \"any fish it leaves behind may simply be caught by another boat.\" So holding back brings it no benefit.",
+      "walkthrough": [
+        {
+          "label": "Find the reason",
+          "text": "The fisheries paragraph gives the logic with \"because\": fish left behind \"may simply be caught by another boat.\""
+        },
+        {
+          "label": "Connect to the pasture",
+          "text": "It is the same reasoning as the families with sheep. A boat that holds back only leaves more for others."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "Local rules appear later as a way to limit catches, so they do not require larger ones."
+        }
+      ],
+      "background": {
+        "title": "Counting fish",
+        "text": "Fisheries scientists estimate fish populations partly by studying catches, ages, and survey trawls. Because fish cannot be counted directly, catch limits are often adjusted every year as new data arrive."
+      }
+    },
+    {
+      "id": "q3",
+      "stem": "Why does the speaker mention Elinor Ostrom?",
+      "options": [
+        "To give an example of a government limit on fishing",
+        "To argue that resources should be divided into private shares",
+        "To show that communities can manage shared resources themselves",
+        "To describe the first person to study sheep farming"
+      ],
+      "correctIndex": 2,
+      "type": "purpose",
+      "explanation": "Ostrom showed \"a third path.\" Her communities ran shared resources well for centuries with their own rules, monitoring, and agreed penalties.",
+      "walkthrough": [
+        {
+          "label": "Find the list",
+          "text": "The last paragraph lists three solutions in order: government rules, then private shares, then Ostrom's \"third path.\""
+        },
+        {
+          "label": "Read her role",
+          "text": "Her communities used local rules and monitoring by members, so the point is that users themselves can manage a resource."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "Government limits and private shares are the first two answers. Ostrom is introduced as a different option from both."
+        }
+      ],
+      "background": {
+        "title": "A first for economics",
+        "text": "In 2009, Elinor Ostrom became the first woman to receive the Nobel Prize in economics. Much of her research relied on fieldwork and case studies rather than only mathematical models."
+      }
+    },
+    {
+      "id": "q4",
+      "stem": "What can be inferred about the families in the speaker's example?",
+      "options": [
+        "They wanted to ruin the pasture for others.",
+        "They agreed on penalties for overgrazing.",
+        "Each made a choice that seemed sensible on its own.",
+        "They owned separate parts of the pasture."
+      ],
+      "correctIndex": 2,
+      "type": "inference",
+      "explanation": "Each family gets \"all the benefit\" of an extra sheep while sharing the cost. So each choice looks sensible, even though together the choices ruin the pasture.",
+      "walkthrough": [
+        {
+          "label": "Read the reasoning",
+          "text": "Each family thinks it gets \"all the benefit\" of one more sheep, while the extra grazing cost is shared."
+        },
+        {
+          "label": "Take one step",
+          "text": "From one family's view, adding a sheep is a reasonable decision. The damage only appears when everyone does it."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "Agreed penalties belong to Ostrom's communities, not to this village, where nothing stopped the extra sheep."
+        }
+      ],
+      "background": {
+        "title": "An old essay, a new life",
+        "text": "The phrase became famous through a 1968 essay by the ecologist Garrett Hardin. He borrowed the grazing example from a lecture given more than a century earlier."
+      }
+    }
+  ],
+  "audioSegments": [
+    {
+      "role": "Lecturer",
+      "text": "Imagine a village with a shared pasture where every family can graze its sheep. Each family thinks, if I add one more sheep, I get all the benefit of that animal, but the cost of the extra grazing is shared by everyone. So every family adds a sheep, and then another. Eventually the grass is eaten faster than it can grow back, and the pasture is ruined for all of them. Economists call this the tragedy of the commons. It happens when a resource is open to everyone but owned by no one."
+    },
+    {
+      "role": "Lecturer",
+      "text": "The pasture is an old example, but the pattern shows up today. Ocean fisheries are a clear case. Each fishing boat has a reason to catch as many fish as it can, because any fish it leaves behind may simply be caught by another boat. When everyone follows that logic, fish populations can collapse."
+    },
+    {
+      "role": "Lecturer",
+      "text": "So what can be done? One answer is rules set by a government, such as limits on how much each boat may catch. Another is to divide the resource into private shares, so each owner has a reason to protect their part. But the political economist Elinor Ostrom showed a third path. She studied communities around the world, from Swiss mountain villages to fishing towns, that managed shared resources well for centuries. They did it with local rules, monitoring by members, and penalties that everyone agreed on."
+    }
+  ],
+  "speaker": "f1"
+}

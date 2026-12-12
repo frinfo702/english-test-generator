@@ -1,0 +1,150 @@
+{
+  "voices": {
+    "Lecturer": "orion"
+  },
+  "title": "Tardigrades",
+  "subject": "life sciences",
+  "format": "podcast",
+  "transcript": "Let's take a closer look at one of the toughest animals on Earth, the tardigrade. Tardigrades are tiny, usually less than a millimeter long, with eight stubby legs and a plump body. Because of the way they move, people sometimes call them water bears. They live almost everywhere, from mountaintops to the deep sea, but you're most likely to find them in the thin film of water on moss and lichen.\n\nWhat makes tardigrades famous is their ability to survive conditions that would kill nearly anything else. When their surroundings dry out, they pull in their legs, lose almost all the water in their bodies, and curl into a dry little ball called a tun. In this state, their metabolism nearly stops. They can stay like that for years, and then, add water, and within hours they're walking around again. In the tun state, they've survived extreme cold, intense radiation, and even a trip to the vacuum of space, in a 2007 experiment on a European satellite.\n\nNow, it's easy to exaggerate this. Tardigrades aren't indestructible, and most of these records come from the tun state, not from active animals going about their day. An active tardigrade is actually quite fragile. Researchers today are interested in one specific question: how their cells avoid damage while drying out. Some tardigrades produce special proteins that seem to protect cell structures, and scientists hope this could one day help preserve vaccines without refrigeration.",
+  "questions": [
+    {
+      "id": "q1",
+      "stem": "What is the main topic of the talk?",
+      "options": [
+        "Life in the deep sea",
+        "A tiny animal's ability to survive harsh conditions",
+        "How moss and lichen grow",
+        "Experiments on European satellites"
+      ],
+      "correctIndex": 1,
+      "type": "mainIdea",
+      "explanation": "The talk introduces the tardigrade and explains how it survives drying, cold, and radiation. It ends with research into how its cells avoid damage.",
+      "walkthrough": [
+        {
+          "label": "Hear the opening",
+          "text": "The speaker calls the tardigrade \"one of the toughest animals on Earth,\" which sets up the whole talk."
+        },
+        {
+          "label": "Follow the talk",
+          "text": "The middle explains the tun state, and the end asks how its cells survive drying. Survival runs through every part."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "The satellite experiment is one record in a list, so it is a detail rather than the topic."
+        }
+      ],
+      "background": {
+        "title": "A long-lost relative",
+        "text": "Tardigrades were first described in the 1770s by a German pastor who studied tiny creatures under a microscope. He named them little water bears because of their slow, clumsy walk."
+      }
+    },
+    {
+      "id": "q2",
+      "stem": "What does the speaker say about active tardigrades?",
+      "options": [
+        "They survived a trip to space.",
+        "They are actually quite easy to harm.",
+        "They can live for years without water.",
+        "They produce proteins that protect vaccines."
+      ],
+      "correctIndex": 1,
+      "type": "detail",
+      "explanation": "The speaker warns against exaggeration, since most survival records come from the dry tun state. In fact, \"an active tardigrade is actually quite fragile.\"",
+      "walkthrough": [
+        {
+          "label": "Find the contrast",
+          "text": "The last paragraph separates the dry tun state, where the records come from, and \"active animals going about their day.\""
+        },
+        {
+          "label": "Match the paraphrase",
+          "text": "It then says an active tardigrade is \"quite fragile,\" which means it is easy to harm."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "The space trip happened in the tun state, so it does not describe active tardigrades going about their day."
+        }
+      ],
+      "background": {
+        "title": "Not on the Moon, probably",
+        "text": "In 2019 a crashed lunar lander was carrying dried tardigrades. Later lab tests suggested they would not have survived the force of such a hard impact."
+      }
+    },
+    {
+      "id": "q3",
+      "stem": "Why does the speaker mention vaccines?",
+      "options": [
+        "To explain how tardigrades avoid disease",
+        "To describe a substance used to dry out tardigrades",
+        "To show a possible practical use of tardigrade research",
+        "To give an example of a product tested in space"
+      ],
+      "correctIndex": 2,
+      "type": "purpose",
+      "explanation": "Scientists hope the protective proteins \"could one day help preserve vaccines without refrigeration.\" This is a practical use of the research.",
+      "walkthrough": [
+        {
+          "label": "Find the mention",
+          "text": "Vaccines come in the last sentence, right after the proteins that \"seem to protect cell structures.\""
+        },
+        {
+          "label": "Read its role",
+          "text": "The speaker moves from what tardigrades do to what people might gain, so vaccines show a possible application."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "Nothing in the talk says tardigrades get diseases. The vaccines are for people, not for the animals."
+        }
+      ],
+      "background": {
+        "title": "The cold chain",
+        "text": "Many vaccines must stay cold from the factory to the clinic. Keeping that chain of refrigerators, trucks, and cooler boxes working is hard. It is a major challenge for vaccination in hot or remote regions."
+      }
+    },
+    {
+      "id": "q4",
+      "stem": "What can be inferred about tardigrades that live on moss?",
+      "options": [
+        "They may often face periods without water.",
+        "They cannot survive in the deep sea.",
+        "They are larger than those in the ocean.",
+        "They stay active through every dry season."
+      ],
+      "correctIndex": 0,
+      "type": "inference",
+      "explanation": "Moss tardigrades live in \"the thin film of water\" on the plant. Their survival trick is for dry surroundings, so drying is a regular risk.",
+      "walkthrough": [
+        {
+          "label": "Add two facts",
+          "text": "Tardigrades are most often found in \"the thin film of water on moss.\" They form a tun \"when their surroundings dry out.\""
+        },
+        {
+          "label": "Take one step",
+          "text": "A thin film of water can disappear easily, so moss dwellers likely face dry periods and use the tun state."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "Staying active through dry seasons contradicts the talk, which says they curl into a dry ball instead."
+        }
+      ],
+      "background": {
+        "title": "Not insects",
+        "text": "Tardigrades are not insects or spiders. They form their own group of animals. More than a thousand species have been described, from the Himalayas to Antarctica."
+      }
+    }
+  ],
+  "audioSegments": [
+    {
+      "role": "Lecturer",
+      "text": "Let's take a closer look at one of the toughest animals on Earth, the tardigrade. Tardigrades are tiny, usually less than a millimeter long, with eight stubby legs and a plump body. Because of the way they move, people sometimes call them water bears. They live almost everywhere, from mountaintops to the deep sea, but you're most likely to find them in the thin film of water on moss and lichen."
+    },
+    {
+      "role": "Lecturer",
+      "text": "What makes tardigrades famous is their ability to survive conditions that would kill nearly anything else. When their surroundings dry out, they pull in their legs, lose almost all the water in their bodies, and curl into a dry little ball called a tun. In this state, their metabolism nearly stops. They can stay like that for years, and then, add water, and within hours they're walking around again. In the tun state, they've survived extreme cold, intense radiation, and even a trip to the vacuum of space, in a 2007 experiment on a European satellite."
+    },
+    {
+      "role": "Lecturer",
+      "text": "Now, it's easy to exaggerate this. Tardigrades aren't indestructible, and most of these records come from the tun state, not from active animals going about their day. An active tardigrade is actually quite fragile. Researchers today are interested in one specific question: how their cells avoid damage while drying out. Some tardigrades produce special proteins that seem to protect cell structures, and scientists hope this could one day help preserve vaccines without refrigeration."
+    }
+  ],
+  "speaker": "m1"
+}

@@ -1,0 +1,149 @@
+{
+  "voices": {
+    "Lecturer": "castor"
+  },
+  "title": "Mangrove Forests",
+  "subject": "environmental science",
+  "transcript": "Today we're going to look at mangroves. Mangroves are trees and shrubs that grow along tropical and subtropical coastlines, in the zone where the land meets the sea. That's a difficult place for a plant. The soil is muddy and low in oxygen, and twice a day it's covered by salt water. Mangroves deal with this in several ways. Some species filter salt out at their roots, while others push it out through their leaves. Many have roots that arch above the mud like the legs of a table, which helps the trees stay upright and take in air.\n\nThese forests do a lot of work for the people living nearby. Their dense roots slow down waves, so they reduce flooding and erosion during storms. In many places, mangroves act like a natural sea wall, one that repairs itself and grows over time. They also serve as nurseries. Young fish and shrimp hide among the roots, safe from larger predators, before moving out to open water. And mangrove mud stores a large amount of carbon, much more per area than many forests on land.\n\nUnfortunately, mangroves have been cleared in many countries to make room for shrimp farms, hotels, and harbors. Replanting can help, but early projects often failed because trees were planted in the wrong spots, where the tides didn't reach. Newer projects first restore the natural flow of water, and then let mangroves spread on their own or plant them where they once grew.",
+  "questions": [
+    {
+      "id": "q1",
+      "stem": "What is the main topic of the talk?",
+      "options": [
+        "The causes of coastal flooding",
+        "How shrimp farms are built",
+        "Coastal forests and the benefits they provide",
+        "The life cycle of tropical fish"
+      ],
+      "correctIndex": 2,
+      "type": "mainIdea",
+      "explanation": "The talk describes mangroves, how they survive salty coasts, and what they do for nearby people. It ends with how damaged forests are restored.",
+      "walkthrough": [
+        {
+          "label": "Hear the opening",
+          "text": "The speaker announces the subject directly: \"Today we're going to look at mangroves,\" then defines them as coastal trees."
+        },
+        {
+          "label": "Follow the talk",
+          "text": "The middle paragraph lists their benefits, and the last covers their loss and replanting. All of it concerns these forests."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "Flooding appears only as one problem mangroves reduce, so it is too narrow to be the topic."
+        }
+      ],
+      "background": {
+        "title": "Born on the branch",
+        "text": "Some mangrove seeds start growing while still attached to the parent tree. When they drop, they can float for weeks before taking root on a distant muddy shore."
+      }
+    },
+    {
+      "id": "q2",
+      "stem": "Why does the speaker compare mangroves to a sea wall?",
+      "options": [
+        "To explain why hotels are built near mangroves",
+        "To show that mangroves need to be repaired often",
+        "To emphasize how they protect the coast from waves",
+        "To describe how harbors are designed"
+      ],
+      "correctIndex": 2,
+      "type": "purpose",
+      "explanation": "Mangrove roots \"slow down waves\" and reduce flooding. So the sea wall comparison stresses their protective role, with the bonus that they repair themselves.",
+      "walkthrough": [
+        {
+          "label": "Find the comparison",
+          "text": "The sea wall line follows the claim that dense roots slow waves and reduce flooding and erosion during storms."
+        },
+        {
+          "label": "Read its role",
+          "text": "A sea wall stands between the ocean and the land, so the comparison highlights protection from waves."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "The speaker says this natural wall \"repairs itself\" and grows over time, so it does not need frequent repairs."
+        }
+      ],
+      "background": {
+        "title": "Fallen leaves as food",
+        "text": "Mangrove leaves that drop into the water are broken down by crabs, snails, and bacteria. This leaf litter starts a food chain that reaches many fish caught near the coast."
+      }
+    },
+    {
+      "id": "q3",
+      "stem": "According to the speaker, why did many early replanting projects fail?",
+      "options": [
+        "The trees were planted where tides did not reach.",
+        "The soil contained too much carbon.",
+        "Shrimp farms were built on the new sites.",
+        "The young trees were eaten by fish."
+      ],
+      "correctIndex": 0,
+      "type": "detail",
+      "explanation": "Early projects failed because trees went \"in the wrong spots, where the tides didn't reach.\" So the young mangroves lacked the conditions they need.",
+      "walkthrough": [
+        {
+          "label": "Find the reason",
+          "text": "The last paragraph gives the cause with \"because\": trees went \"in the wrong spots, where the tides didn't reach.\""
+        },
+        {
+          "label": "Check the fix",
+          "text": "Newer projects restore the natural flow of water first, which confirms that missing tides were the problem."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "Carbon in the mud is presented as a benefit of mangroves, not as a reason replanting failed."
+        }
+      ],
+      "background": {
+        "title": "Breathing roots",
+        "text": "Some mangroves send up pencil-like roots that stick out of the mud around the tree. They work a little like snorkels, letting the roots take in air when the soil has little oxygen."
+      }
+    },
+    {
+      "id": "q4",
+      "stem": "What can be inferred about the fishing industry in areas where mangroves are cleared?",
+      "options": [
+        "It will benefit from new harbors.",
+        "It may have fewer young fish to depend on.",
+        "It will move to tropical rivers.",
+        "It will no longer need open water."
+      ],
+      "correctIndex": 1,
+      "type": "inference",
+      "explanation": "Mangrove roots shelter \"young fish and shrimp\" before they move to open water. So clearing the forests likely removes a source of future catches.",
+      "walkthrough": [
+        {
+          "label": "Add two facts",
+          "text": "Mangroves serve as nurseries for young fish and shrimp, and they have been cleared for farms, hotels, and harbors."
+        },
+        {
+          "label": "Take one step",
+          "text": "Without the nurseries, fewer young fish survive to reach open water, so local fishing may suffer."
+        },
+        {
+          "label": "Cut the overreach",
+          "text": "Harbors are one reason mangroves are cleared, but the talk never says fishing gains from them."
+        }
+      ],
+      "background": {
+        "title": "Monkeys of the mangroves",
+        "text": "In Borneo, proboscis monkeys live in mangrove forests and swim well, sometimes crossing rivers between trees. Their large noses make them one of the most recognizable animals in the region."
+      }
+    }
+  ],
+  "audioSegments": [
+    {
+      "role": "Lecturer",
+      "text": "Today we're going to look at mangroves. Mangroves are trees and shrubs that grow along tropical and subtropical coastlines, in the zone where the land meets the sea. That's a difficult place for a plant. The soil is muddy and low in oxygen, and twice a day it's covered by salt water. Mangroves deal with this in several ways. Some species filter salt out at their roots, while others push it out through their leaves. Many have roots that arch above the mud like the legs of a table, which helps the trees stay upright and take in air."
+    },
+    {
+      "role": "Lecturer",
+      "text": "These forests do a lot of work for the people living nearby. Their dense roots slow down waves, so they reduce flooding and erosion during storms. In many places, mangroves act like a natural sea wall, one that repairs itself and grows over time. They also serve as nurseries. Young fish and shrimp hide among the roots, safe from larger predators, before moving out to open water. And mangrove mud stores a large amount of carbon, much more per area than many forests on land."
+    },
+    {
+      "role": "Lecturer",
+      "text": "Unfortunately, mangroves have been cleared in many countries to make room for shrimp farms, hotels, and harbors. Replanting can help, but early projects often failed because trees were planted in the wrong spots, where the tides didn't reach. Newer projects first restore the natural flow of water, and then let mangroves spread on their own or plant them where they once grew."
+    }
+  ],
+  "speaker": "m4"
+}

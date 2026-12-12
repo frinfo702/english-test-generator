@@ -1,0 +1,150 @@
+{
+  "voices": {
+    "Lecturer": "leo"
+  },
+  "title": "Just-in-Time Production",
+  "subject": "business",
+  "format": "podcast",
+  "transcript": "Let's talk about a production method called just-in-time, often shortened to JIT. The idea is that a factory doesn't keep large piles of parts in a warehouse. Instead, suppliers deliver parts right when they're needed on the production line, sometimes only hours before they're used. Toyota made this approach famous in Japan in the decades after the Second World War, and car makers around the world later copied it.\n\nWhy go to all that trouble? Mainly because storage is expensive. A warehouse full of parts costs money to rent, heat, and guard, and parts sitting on shelves can be damaged or become outdated before anyone uses them. JIT also exposes problems quickly. If a batch of parts is faulty, the factory finds out right away, because there's no large stock to hide the mistake. It's a bit like cooking with only the ingredients for tonight's dinner. Nothing goes bad in the back of the fridge.\n\nThe weakness is obvious once you think about it. If a single delivery is late, the whole line can stop. A storm, a fire at a supplier's plant, or a blocked shipping route can leave a factory waiting with nothing to build. That's what happened to many manufacturers during recent supply disruptions, when a shortage of tiny computer chips halted car production. Since then, some companies have kept the basic idea but added a safety stock of their most critical parts.",
+  "questions": [
+    {
+      "id": "q1",
+      "stem": "What is the main topic of the talk?",
+      "options": [
+        "The history of Japanese car companies",
+        "How computer chips are produced",
+        "Ways to reduce the cost of renting warehouses",
+        "A way of managing parts in manufacturing"
+      ],
+      "correctIndex": 3,
+      "type": "mainIdea",
+      "explanation": "The talk defines just-in-time, where parts arrive \"right when they're needed.\" It then weighs its savings against the risk of late deliveries.",
+      "walkthrough": [
+        {
+          "label": "Hear the definition",
+          "text": "The speaker opens with \"a production method called just-in-time\" and explains that parts arrive only when the line needs them."
+        },
+        {
+          "label": "Follow the talk",
+          "text": "Every later paragraph is about that method: why factories use it, and what goes wrong when a delivery is late."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "Toyota and computer chips are details inside the story. Neither one is what the whole talk is about."
+        }
+      ],
+      "background": {
+        "title": "Ideas from a supermarket",
+        "text": "Toyota managers are often said to have drawn ideas from American supermarkets. There, shelves were refilled only as customers took items. The factory version used cards to signal when parts ran low."
+      }
+    },
+    {
+      "id": "q2",
+      "stem": "Why does the speaker compare just-in-time to cooking with only the ingredients for tonight's dinner?",
+      "options": [
+        "To illustrate how keeping little stock prevents waste",
+        "To suggest that factories should plan their schedules daily",
+        "To show that suppliers often deliver food to factories",
+        "To explain why some deliveries arrive late"
+      ],
+      "correctIndex": 0,
+      "type": "purpose",
+      "explanation": "With only tonight's ingredients, \"nothing goes bad in the back of the fridge.\" In the same way, parts do not sit on shelves and become damaged or outdated.",
+      "walkthrough": [
+        {
+          "label": "Find the comparison",
+          "text": "The dinner comparison closes the paragraph about why storage is expensive and why stored parts can go to waste."
+        },
+        {
+          "label": "Read its role",
+          "text": "Buying only what tonight needs means nothing spoils. In the same way, small stocks keep parts from becoming outdated on shelves."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "Late deliveries come in the next paragraph as a weakness, so the comparison is not about them."
+        }
+      ],
+      "background": {
+        "title": "Cards on the line",
+        "text": "Toyota's system used paper cards called kanban. When a box of parts was used up, its card went back upstream as an order for more. So production followed actual use."
+      }
+    },
+    {
+      "id": "q3",
+      "stem": "What problem with just-in-time does the speaker discuss?",
+      "options": [
+        "Delays that can stop production",
+        "Workers who need special training",
+        "Parts that become outdated in storage",
+        "Higher prices charged by suppliers"
+      ],
+      "correctIndex": 0,
+      "type": "detail",
+      "explanation": "The weakness is that \"if a single delivery is late, the whole line can stop.\" Storms, fires, or blocked routes can leave a factory with nothing to build.",
+      "walkthrough": [
+        {
+          "label": "Find the turn",
+          "text": "The third paragraph starts with \"the weakness,\" then explains that one late delivery can stop the whole line."
+        },
+        {
+          "label": "Match the paraphrase",
+          "text": "\"Delays that can stop production\" restates that weakness. The chip shortage is the speaker's real-world case of it."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "Outdated parts are a problem of big warehouses, which just-in-time is meant to avoid. They are not its weakness."
+        }
+      ],
+      "background": {
+        "title": "Small chip, big car",
+        "text": "A modern car can contain more than a thousand small chips, controlling things from windows to brakes. Missing even a cheap one can keep an almost finished car from leaving the factory."
+      }
+    },
+    {
+      "id": "q4",
+      "stem": "What can be inferred about the companies that added a safety stock?",
+      "options": [
+        "They moved their factories closer to Japan.",
+        "They no longer use just-in-time at all.",
+        "They stopped buying computer chips.",
+        "They decided that some storage costs are worth paying."
+      ],
+      "correctIndex": 3,
+      "type": "inference",
+      "explanation": "These companies kept the basic idea but now store their most critical parts. They accept some storage cost to avoid a stopped line.",
+      "walkthrough": [
+        {
+          "label": "Add two facts",
+          "text": "Storage costs money, as the second paragraph says. Yet some companies now hold \"a safety stock of their most critical parts.\""
+        },
+        {
+          "label": "Take one step",
+          "text": "Paying for some storage on purpose means they judged it cheaper than the risk of the line stopping."
+        },
+        {
+          "label": "Cut the overreach",
+          "text": "The speaker says they \"kept the basic idea,\" so they did not abandon just-in-time completely."
+        }
+      ],
+      "background": {
+        "title": "Rainy day stock",
+        "text": "Hospitals often hold extra supplies of essentials such as gloves and masks for the same reason. The shelves cost money every day, but running out during an emergency would cost far more."
+      }
+    }
+  ],
+  "audioSegments": [
+    {
+      "role": "Lecturer",
+      "text": "Let's talk about a production method called just-in-time, often shortened to JIT. The idea is that a factory doesn't keep large piles of parts in a warehouse. Instead, suppliers deliver parts right when they're needed on the production line, sometimes only hours before they're used. Toyota made this approach famous in Japan in the decades after the Second World War, and car makers around the world later copied it."
+    },
+    {
+      "role": "Lecturer",
+      "text": "Why go to all that trouble? Mainly because storage is expensive. A warehouse full of parts costs money to rent, heat, and guard, and parts sitting on shelves can be damaged or become outdated before anyone uses them. JIT also exposes problems quickly. If a batch of parts is faulty, the factory finds out right away, because there's no large stock to hide the mistake. It's a bit like cooking with only the ingredients for tonight's dinner. Nothing goes bad in the back of the fridge."
+    },
+    {
+      "role": "Lecturer",
+      "text": "The weakness is obvious once you think about it. If a single delivery is late, the whole line can stop. A storm, a fire at a supplier's plant, or a blocked shipping route can leave a factory waiting with nothing to build. That's what happened to many manufacturers during recent supply disruptions, when a shortage of tiny computer chips halted car production. Since then, some companies have kept the basic idea but added a safety stock of their most critical parts."
+    }
+  ],
+  "speaker": "m4"
+}

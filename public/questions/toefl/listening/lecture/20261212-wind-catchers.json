@@ -1,0 +1,150 @@
+{
+  "voices": {
+    "Lecturer": "castor"
+  },
+  "title": "Wind Catchers",
+  "subject": "architecture",
+  "format": "podcast",
+  "transcript": "Long before electric air conditioning, people living in some of the hottest places on Earth found ways to keep their homes cool. One of the cleverest is the wind catcher, a tall tower built on the roof of a house. You can still see hundreds of them in the old city of Yazd, in central Iran, rising above the rooftops like chimneys.\n\nA wind catcher works in two ways. First, its openings face the direction of the wind. Air moving across the top is pushed down the tower and into the rooms below, creating a steady breeze inside. Second, even on still days, the tower can pull warm air out. Hot air inside the house rises up the shaft and escapes at the top, and cooler air flows in from shaded courtyards to replace it. In some buildings, the incoming air first passes over a pool of water or an underground channel, which cools it further as some of the water evaporates. It's the same reason you feel cold stepping out of a swimming pool on a breezy day.\n\nToday, architects are returning to these ideas. Air conditioning uses a great deal of electricity, and in hot regions it's one of the biggest drivers of energy demand. So designers are adding modern versions of wind catchers to schools, offices, and even shopping centers, often with sensors and adjustable vents. They don't replace air conditioning everywhere, but they can greatly reduce how much of it a building needs.",
+  "questions": [
+    {
+      "id": "q1",
+      "stem": "What is the main topic of the talk?",
+      "options": [
+        "The history of the city of Yazd",
+        "How modern air conditioners save energy",
+        "A traditional way of cooling buildings without machines",
+        "Why chimneys are built on tall houses"
+      ],
+      "correctIndex": 2,
+      "type": "mainIdea",
+      "explanation": "The talk introduces the wind catcher and explains how it cools a house with and without wind. It ends with architects using the idea again.",
+      "walkthrough": [
+        {
+          "label": "Hear the opening",
+          "text": "The speaker describes how people kept cool \"long before electric air conditioning\" and introduces the wind catcher."
+        },
+        {
+          "label": "Follow the talk",
+          "text": "The middle explains how the tower works, and the end shows modern versions. The cooling method runs through the whole talk."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "Yazd is named only as a place where many towers still stand, so its history is too narrow."
+        }
+      ],
+      "background": {
+        "title": "Ice in the desert",
+        "text": "Some old Persian towns also had domed ice houses. Water froze in shallow pools on winter nights, and the ice was stored in deep pits to last into summer."
+      }
+    },
+    {
+      "id": "q2",
+      "stem": "According to the speaker, how does a wind catcher work on days without wind?",
+      "options": [
+        "Water is pumped up the tower by hand.",
+        "Warm air rises and escapes through the top.",
+        "Cool air is stored in the walls overnight.",
+        "The openings turn to face the sun."
+      ],
+      "correctIndex": 1,
+      "type": "detail",
+      "explanation": "\"Even on still days,\" hot air \"rises up the shaft and escapes at the top.\" Cooler air from shaded courtyards flows in to replace it.",
+      "walkthrough": [
+        {
+          "label": "Find the second way",
+          "text": "The speaker lists two ways it works. The second begins with \"even on still days, the tower can pull warm air out.\""
+        },
+        {
+          "label": "Follow the flow",
+          "text": "Hot air rises up the shaft and leaves through the top, and cooler air from the courtyard takes its place."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "Water does help cool the air in some buildings, but nothing is pumped up the tower."
+        }
+      ],
+      "background": {
+        "title": "Termites did it first",
+        "text": "Some termite mounds in Africa have tall chimneys and tunnels that move air through the nest. Architects have studied them when designing buildings that cool themselves with little electricity."
+      }
+    },
+    {
+      "id": "q3",
+      "stem": "Why does the speaker mention stepping out of a swimming pool?",
+      "options": [
+        "To show that houses in Yazd have pools",
+        "To describe a common activity on hot days",
+        "To explain why breezes are stronger near water",
+        "To illustrate how evaporating water cools the air"
+      ],
+      "correctIndex": 3,
+      "type": "purpose",
+      "explanation": "The pool example follows the point that air over water is cooled \"as some of the water evaporates.\" People feel the same effect on wet skin in a breeze.",
+      "walkthrough": [
+        {
+          "label": "Find the comparison",
+          "text": "The pool comes right after air passes over water and is cooled \"as some of the water evaporates.\""
+        },
+        {
+          "label": "Read its role",
+          "text": "Feeling cold in a breeze after swimming is an everyday case of evaporation cooling, so it makes the idea familiar."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "The speaker mentions pools of water in some buildings. But the swimming pool is about the listener, not houses in Yazd."
+        }
+      ],
+      "background": {
+        "title": "Towers with many sides",
+        "text": "Wind catchers in Yazd can have four, six, or even eight sides. Towers with more openings can catch breezes coming from several directions instead of just one."
+      }
+    },
+    {
+      "id": "q4",
+      "stem": "What can be inferred about the modern versions of wind catchers?",
+      "options": [
+        "They can lower a building's electricity use.",
+        "They work only in desert cities.",
+        "They have replaced air conditioning in most offices.",
+        "They are cheaper to build than traditional towers."
+      ],
+      "correctIndex": 0,
+      "type": "inference",
+      "explanation": "Air conditioning uses \"a great deal of electricity,\" and wind catchers \"greatly reduce how much of it a building needs.\" So they cut electricity use.",
+      "walkthrough": [
+        {
+          "label": "Add two facts",
+          "text": "Air conditioning uses a great deal of electricity, and wind catchers reduce how much air conditioning a building needs."
+        },
+        {
+          "label": "Take one step",
+          "text": "Needing less air conditioning means running it for fewer hours, which lowers the building's electricity use and its energy bills."
+        },
+        {
+          "label": "Cut the overreach",
+          "text": "The speaker says they \"don't replace air conditioning everywhere,\" so they have not replaced it in most offices."
+        }
+      ],
+      "background": {
+        "title": "Cooling a whole city",
+        "text": "Cities can reduce heat with design, not only machines. Narrow streets, shaded walkways, and light-colored roofs are some of the old ideas planners are using again in hot climates."
+      }
+    }
+  ],
+  "audioSegments": [
+    {
+      "role": "Lecturer",
+      "text": "Long before electric air conditioning, people living in some of the hottest places on Earth found ways to keep their homes cool. One of the cleverest is the wind catcher, a tall tower built on the roof of a house. You can still see hundreds of them in the old city of Yazd, in central Iran, rising above the rooftops like chimneys."
+    },
+    {
+      "role": "Lecturer",
+      "text": "A wind catcher works in two ways. First, its openings face the direction of the wind. Air moving across the top is pushed down the tower and into the rooms below, creating a steady breeze inside. Second, even on still days, the tower can pull warm air out. Hot air inside the house rises up the shaft and escapes at the top, and cooler air flows in from shaded courtyards to replace it. In some buildings, the incoming air first passes over a pool of water or an underground channel, which cools it further as some of the water evaporates. It's the same reason you feel cold stepping out of a swimming pool on a breezy day."
+    },
+    {
+      "role": "Lecturer",
+      "text": "Today, architects are returning to these ideas. Air conditioning uses a great deal of electricity, and in hot regions it's one of the biggest drivers of energy demand. So designers are adding modern versions of wind catchers to schools, offices, and even shopping centers, often with sensors and adjustable vents. They don't replace air conditioning everywhere, but they can greatly reduce how much of it a building needs."
+    }
+  ],
+  "speaker": "m4"
+}

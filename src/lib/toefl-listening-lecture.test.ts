@@ -165,14 +165,14 @@ describe("TOEFL Listening: Academic Talk (Lecture) JSON structure", () => {
     expect(types).toContain("purpose");
   });
 
-  // 本番8本は222〜253語。旧データは174語からあるので下限だけ広げる
-  it.each(files)("%s runs 170〜260 words", (file) => {
+  // 本番8本は222〜253語
+  it.each(files)("%s runs 220〜260 words", (file) => {
     const words = loadJson(file)
       .audioSegments.map((s) => s.text)
       .join(" ")
       .split(/\s+/)
       .filter(Boolean).length;
-    expect(words).toBeGreaterThanOrEqual(170);
+    expect(words).toBeGreaterThanOrEqual(220);
     expect(words).toBeLessThanOrEqual(260);
   });
 

@@ -1,0 +1,150 @@
+{
+  "voices": {
+    "Lecturer": "perseus"
+  },
+  "title": "The Bystander Effect",
+  "subject": "psychology",
+  "format": "podcast",
+  "transcript": "In the late 1960s, two psychologists in New York, John Darley and Bibb Latane, ran a series of experiments with a simple question: are people more likely to help when they're alone or in a group? In one study, students sat filling out a questionnaire while smoke began pouring into the room through a vent. Students who were alone usually got up and reported the smoke within a few minutes. But when they were sitting with others who stayed calm, most of them kept working, even as the room filled with smoke.\n\nThis became known as the bystander effect: the more people who witness a problem, the less likely any one of them is to step in. Psychologists point to two main reasons. The first is a spreading of responsibility. When many people are present, each person assumes someone else will act. The second is that we look to others to decide whether something is really an emergency. If everyone around us seems calm, we conclude that nothing is wrong, while they're doing the exact same thing by watching us.\n\nThe effect isn't unbreakable, though. More recent research, including studies of real security camera footage, suggests that in serious, clearly dangerous situations, at least one bystander usually does help. And there are simple ways to break the pattern. If you need help in a crowd, experts recommend pointing at one specific person and making a direct request, like, you in the red jacket, call for help.",
+  "questions": [
+    {
+      "id": "q1",
+      "stem": "What is the main topic of the talk?",
+      "options": [
+        "How smoke detectors were tested in the 1960s",
+        "The careers of two New York psychologists",
+        "How security cameras reduce crime",
+        "Why people in a group can be slow to help"
+      ],
+      "correctIndex": 3,
+      "type": "mainIdea",
+      "explanation": "The talk explains why people in a group are \"less likely\" to step in when others are present. It then shows when the effect breaks down.",
+      "walkthrough": [
+        {
+          "label": "Hear the question",
+          "text": "The experiments ask whether people help more when alone or in a group, and the talk follows that question."
+        },
+        {
+          "label": "Name the effect",
+          "text": "The second paragraph names the bystander effect and explains it, and the third shows its limits. All of it concerns groups and helping."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "Smoke was only a tool in one experiment. The study tested whether people would help, not smoke detectors."
+        }
+      ],
+      "background": {
+        "title": "The actors in the room",
+        "text": "In studies like this, the calm people in the room are often actors working for the researchers. Psychologists call them confederates, and their behavior is planned in advance."
+      }
+    },
+    {
+      "id": "q2",
+      "stem": "Why does the speaker describe the study with smoke coming through a vent?",
+      "options": [
+        "To explain how fire safety rules were developed",
+        "To show how the presence of calm people affects action",
+        "To show that students ignore questionnaires",
+        "To give an example of a real emergency caught on camera"
+      ],
+      "correctIndex": 1,
+      "type": "purpose",
+      "explanation": "Alone, students reported the smoke within minutes. But next to others \"who stayed calm,\" most kept working, which shows the group's effect on action.",
+      "walkthrough": [
+        {
+          "label": "Find the contrast",
+          "text": "The study compares two cases: students alone, who reported the smoke, and students with calm others, who mostly did not."
+        },
+        {
+          "label": "Read its role",
+          "text": "The only difference is the people around them. So the study shows how a calm group can stop someone from acting."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "Camera footage comes from more recent research in the last paragraph. The smoke study was a laboratory experiment."
+        }
+      ],
+      "background": {
+        "title": "Behind a one-way mirror",
+        "text": "Many classic psychology labs had a one-way mirror, so researchers could watch without being seen. Participants usually learned the true purpose of the study only at the end."
+      }
+    },
+    {
+      "id": "q3",
+      "stem": "What does the speaker recommend for someone who needs help in a crowd?",
+      "options": [
+        "Shout as loudly as possible",
+        "Wait for the crowd to notice",
+        "Ask one particular person directly",
+        "Call the police before anyone else"
+      ],
+      "correctIndex": 2,
+      "type": "detail",
+      "explanation": "Experts recommend \"pointing at one specific person and making a direct request.\" This removes the sense that someone else will act.",
+      "walkthrough": [
+        {
+          "label": "Find the advice",
+          "text": "In the last paragraph, the speaker says experts recommend pointing at \"one specific person\" with a direct request."
+        },
+        {
+          "label": "Connect the reason",
+          "text": "Naming one person cancels the spreading of responsibility, because that person can no longer assume someone else will help."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "Shouting loudly still speaks to the whole crowd, so everyone can keep waiting for someone else."
+        }
+      ],
+      "background": {
+        "title": "Training to step in",
+        "text": "Some universities run bystander training programs. Students practice short phrases and small actions, such as asking a direct question. So that helping feels familiar in a real situation."
+      }
+    },
+    {
+      "id": "q4",
+      "stem": "What can be inferred about people who stay calm in a group?",
+      "options": [
+        "They are usually trained in first aid.",
+        "Their behavior may lead others to think nothing is wrong.",
+        "They help more often than people who are alone.",
+        "They have already reported the problem."
+      ],
+      "correctIndex": 1,
+      "type": "inference",
+      "explanation": "People decide whether something is an emergency by watching others. So calm faces can convince everyone, the calm people included, that nothing is wrong.",
+      "walkthrough": [
+        {
+          "label": "Find the reason",
+          "text": "The second reason says we \"look to others\" to decide whether something is really an emergency."
+        },
+        {
+          "label": "Take one step",
+          "text": "If everyone seems calm, each person concludes nothing is wrong. So one person's calm can mislead the rest of the group."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "People alone reported the smoke more often, so group members do not help more than people who are alone."
+        }
+      ],
+      "background": {
+        "title": "The crowded elevator",
+        "text": "Many people look at the floor or the door in a crowded elevator, avoiding eye contact. Sociologists describe this as civil inattention, a quiet way of giving strangers privacy in public."
+      }
+    }
+  ],
+  "audioSegments": [
+    {
+      "role": "Lecturer",
+      "text": "In the late 1960s, two psychologists in New York, John Darley and Bibb Latane, ran a series of experiments with a simple question: are people more likely to help when they're alone or in a group? In one study, students sat filling out a questionnaire while smoke began pouring into the room through a vent. Students who were alone usually got up and reported the smoke within a few minutes. But when they were sitting with others who stayed calm, most of them kept working, even as the room filled with smoke."
+    },
+    {
+      "role": "Lecturer",
+      "text": "This became known as the bystander effect: the more people who witness a problem, the less likely any one of them is to step in. Psychologists point to two main reasons. The first is a spreading of responsibility. When many people are present, each person assumes someone else will act. The second is that we look to others to decide whether something is really an emergency. If everyone around us seems calm, we conclude that nothing is wrong, while they're doing the exact same thing by watching us."
+    },
+    {
+      "role": "Lecturer",
+      "text": "The effect isn't unbreakable, though. More recent research, including studies of real security camera footage, suggests that in serious, clearly dangerous situations, at least one bystander usually does help. And there are simple ways to break the pattern. If you need help in a crowd, experts recommend pointing at one specific person and making a direct request, like, you in the red jacket, call for help."
+    }
+  ],
+  "speaker": "m1"
+}

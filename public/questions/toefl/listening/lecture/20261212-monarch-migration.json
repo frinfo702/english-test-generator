@@ -1,0 +1,149 @@
+{
+  "voices": {
+    "Lecturer": "iris"
+  },
+  "title": "The Monarch Butterfly Migration",
+  "subject": "biology",
+  "transcript": "For a long time, scientists knew that monarch butterflies disappeared from eastern North America every fall, but nobody knew where they went. It wasn't until 1975 that researchers found the answer: forests high in the mountains of central Mexico, where millions of monarchs gather on the branches of fir trees for the winter.\n\nWhat makes this journey remarkable is that no single butterfly makes the full round trip. The monarchs that fly south in the fall are a special generation. They delay reproducing, store fat, and can live for around eight months, while summer monarchs live only a few weeks. In spring, these long-lived butterflies start back north, lay eggs on milkweed plants, and die. Their children and grandchildren continue the trip, one generation after another, until monarchs reach Canada. So the butterflies heading south each fall have never been to Mexico, yet they find the same mountain forests. Scientists believe they use the position of the sun, adjusted by an internal clock, to keep heading in the right direction. It's a bit like steering by a compass that you reset every hour.\n\nThe migration is under pressure, though. Monarch caterpillars eat only milkweed, and milkweed has disappeared from large areas of farmland. The winter forests in Mexico have also been reduced by logging. In response, many people in the United States and Canada now plant milkweed in gardens and along roads, creating stops where traveling monarchs can feed and lay eggs.",
+  "questions": [
+    {
+      "id": "q1",
+      "stem": "What is the main topic of the talk?",
+      "options": [
+        "Why fir trees grow only in central Mexico",
+        "How a butterfly species completes a long seasonal journey",
+        "The life cycle of milkweed plants",
+        "How scientists track birds across continents"
+      ],
+      "correctIndex": 1,
+      "type": "mainIdea",
+      "explanation": "The talk follows the monarchs' trip to Mexico and back and explains how several generations complete it. It ends with threats to the route.",
+      "walkthrough": [
+        {
+          "label": "Hear the opening",
+          "text": "The speaker begins with a mystery: monarchs \"disappeared\" every fall, and nobody knew where they went."
+        },
+        {
+          "label": "Follow the talk",
+          "text": "The rest explains the trip itself, the special fall generation, the sun compass, and the pressures on the migration."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "Fir trees and milkweed are parts of the story, but each appears only as a stop or a food source."
+        }
+      ],
+      "background": {
+        "title": "Tagged by volunteers",
+        "text": "Much of what is known about the route comes from volunteers who place tiny stickers on monarch wings. When a tagged monarch is found later, its sticker shows how far it has flown."
+      }
+    },
+    {
+      "id": "q2",
+      "stem": "According to the speaker, how is the generation that flies south different from summer monarchs?",
+      "options": [
+        "It lays more eggs.",
+        "It feeds on different plants.",
+        "It lives much longer.",
+        "It travels only at night."
+      ],
+      "correctIndex": 2,
+      "type": "detail",
+      "explanation": "The fall generation \"can live for around eight months.\" Meanwhile, summer monarchs \"live only a few weeks.\" So the key difference is lifespan.",
+      "walkthrough": [
+        {
+          "label": "Find the comparison",
+          "text": "The second paragraph sets the two side by side with \"while\": eight months against \"only a few weeks.\""
+        },
+        {
+          "label": "Match the paraphrase",
+          "text": "Eight months compared with only a few weeks means the fall generation lives many times longer than summer butterflies."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "The fall butterflies actually delay reproducing, so the claim that they lay more eggs is not supported."
+        }
+      ],
+      "background": {
+        "title": "Bright for a reason",
+        "text": "A monarch's orange wings warn birds to stay away. Its caterpillars store bitter chemicals from the plants they eat, and a bird that tastes one usually avoids monarchs afterward."
+      }
+    },
+    {
+      "id": "q3",
+      "stem": "Why does the speaker mention a compass that you reset every hour?",
+      "options": [
+        "To show how scientists tracked monarchs to Mexico",
+        "To illustrate how monarchs use the sun to find their way",
+        "To describe a tool used to count butterflies",
+        "To explain why some monarchs get lost"
+      ],
+      "correctIndex": 1,
+      "type": "purpose",
+      "explanation": "The comparison follows the idea that monarchs steer by \"the position of the sun, adjusted by an internal clock.\" This works like a compass that keeps being reset.",
+      "walkthrough": [
+        {
+          "label": "Find the comparison",
+          "text": "The compass line comes right after scientists' explanation of how monarchs find forests they have never visited."
+        },
+        {
+          "label": "Read its role",
+          "text": "The sun moves during the day, so its position must be adjusted by time. A compass reset every hour pictures that idea."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "The 1975 discovery is in the first paragraph. The compass has nothing to do with how researchers found the forests."
+        }
+      ],
+      "background": {
+        "title": "A clock in the antennae",
+        "text": "Experiments suggest that part of the monarch's internal clock sits in its antennae. Butterflies with covered antennae had more trouble keeping a steady direction in flight."
+      }
+    },
+    {
+      "id": "q4",
+      "stem": "What can be inferred about the monarchs that reach Canada in summer?",
+      "options": [
+        "They will spend the winter in Canada.",
+        "They live for about eight months.",
+        "They no longer need milkweed.",
+        "They did not begin the journey in Mexico."
+      ],
+      "correctIndex": 3,
+      "type": "inference",
+      "explanation": "The fall butterflies die after laying eggs in spring, and \"children and grandchildren continue the trip.\" So those reaching Canada started life farther south.",
+      "walkthrough": [
+        {
+          "label": "Add two facts",
+          "text": "The long-lived generation lays eggs on milkweed and dies, and later generations \"continue the trip\" until monarchs reach Canada."
+        },
+        {
+          "label": "Take one step",
+          "text": "The butterflies arriving in Canada were born along the way, not in the Mexican forests. So they did not start there."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "Eight months is the lifespan of the fall generation. Summer monarchs live only a few weeks."
+        }
+      ],
+      "background": {
+        "title": "Weight of a paper clip",
+        "text": "A monarch weighs less than a gram, yet the fall generation can fly thousands of kilometers. It often glides on rising warm air to save energy, much as large birds do."
+      }
+    }
+  ],
+  "audioSegments": [
+    {
+      "role": "Lecturer",
+      "text": "For a long time, scientists knew that monarch butterflies disappeared from eastern North America every fall, but nobody knew where they went. It wasn't until 1975 that researchers found the answer: forests high in the mountains of central Mexico, where millions of monarchs gather on the branches of fir trees for the winter."
+    },
+    {
+      "role": "Lecturer",
+      "text": "What makes this journey remarkable is that no single butterfly makes the full round trip. The monarchs that fly south in the fall are a special generation. They delay reproducing, store fat, and can live for around eight months, while summer monarchs live only a few weeks. In spring, these long-lived butterflies start back north, lay eggs on milkweed plants, and die. Their children and grandchildren continue the trip, one generation after another, until monarchs reach Canada. So the butterflies heading south each fall have never been to Mexico, yet they find the same mountain forests. Scientists believe they use the position of the sun, adjusted by an internal clock, to keep heading in the right direction. It's a bit like steering by a compass that you reset every hour."
+    },
+    {
+      "role": "Lecturer",
+      "text": "The migration is under pressure, though. Monarch caterpillars eat only milkweed, and milkweed has disappeared from large areas of farmland. The winter forests in Mexico have also been reduced by logging. In response, many people in the United States and Canada now plant milkweed in gardens and along roads, creating stops where traveling monarchs can feed and lay eggs."
+    }
+  ],
+  "speaker": "f2"
+}

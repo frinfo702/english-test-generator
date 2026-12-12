@@ -1,0 +1,150 @@
+{
+  "voices": {
+    "Lecturer": "carina"
+  },
+  "title": "Finding Planets by Transit",
+  "subject": "astronomy",
+  "format": "podcast",
+  "transcript": "In 1995, two astronomers in Switzerland announced the first planet found orbiting a star like our sun. Today we know of more than five thousand of these exoplanets. Most of them were found with a surprisingly simple idea called the transit method.\n\nHere's how it works. When a planet passes in front of its star, as seen from Earth, it blocks a tiny bit of the star's light. A telescope that measures the star's brightness very precisely will record a small dip, and if that dip repeats at regular intervals, it's probably a planet going around and around. The size of the dip tells astronomers how big the planet is. A planet the size of Jupiter might dim a sun-like star by about one percent, while an Earth-sized planet dims it by less than a tenth of that. It's like watching a moth fly in front of a distant streetlight. You can't see the moth, but you notice the light flicker.\n\nThe method does have limits. It only works when a planet's orbit is lined up just right with our view, so for every planet we catch, many others pass unseen. Large planets close to their stars are also easier to detect than small, distant ones, because they block more light and pass in front more often. So the planets we've found so far aren't a fair sample of what's out there. Newer space telescopes are designed to watch stars for longer periods, which should help them catch smaller planets with longer orbits.",
+  "questions": [
+    {
+      "id": "q1",
+      "stem": "What is the main topic of the talk?",
+      "options": [
+        "The discovery of the first planet in our solar system",
+        "How streetlights affect observations of the sky",
+        "A technique for finding planets around other stars",
+        "Why Jupiter is the largest planet"
+      ],
+      "correctIndex": 2,
+      "type": "mainIdea",
+      "explanation": "After noting how many exoplanets are known, the speaker explains the transit method. The talk covers how it works and why it misses many planets.",
+      "walkthrough": [
+        {
+          "label": "Hear the setup",
+          "text": "The first paragraph says most exoplanets were found with \"the transit method,\" and the talk then explains it."
+        },
+        {
+          "label": "Follow the talk",
+          "text": "The middle shows how a dip in starlight reveals a planet, and the end lists the method's limits."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "The 1995 discovery was a planet around another star, not in our solar system, and it only opens the talk."
+        }
+      ],
+      "background": {
+        "title": "A star named after a horse",
+        "text": "The 1995 planet orbits a star in the constellation Pegasus, the winged horse. Its planet circles the star in just four days, far closer than Mercury is to our sun."
+      }
+    },
+    {
+      "id": "q2",
+      "stem": "Why does the speaker mention a moth flying in front of a streetlight?",
+      "options": [
+        "To explain why telescopes work better at night",
+        "To describe how starlight changes color",
+        "To show that small planets are easy to find",
+        "To illustrate how a planet can be detected without being seen"
+      ],
+      "correctIndex": 3,
+      "type": "purpose",
+      "explanation": "\"You can't see the moth, but you notice the light flicker.\" In the same way, astronomers detect a planet only through the dip in its star's brightness.",
+      "walkthrough": [
+        {
+          "label": "Find the comparison",
+          "text": "The moth comes right after the numbers on how much a planet dims its star."
+        },
+        {
+          "label": "Read its role",
+          "text": "The moth stands for the planet and the streetlight for the star. The planet is noticed only through the flicker."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "The speaker later says small planets are harder to detect, so the moth does not suggest they are easy."
+        }
+      ],
+      "background": {
+        "title": "Shadows in our own sky",
+        "text": "Transits happen in our solar system too. A few times each century, Venus can be seen crossing the face of the sun as a small black dot."
+      }
+    },
+    {
+      "id": "q3",
+      "stem": "According to the speaker, what does the size of the dip in brightness show?",
+      "options": [
+        "How far the planet is from Earth",
+        "How hot the star is",
+        "How big the planet is",
+        "How long the planet's year lasts"
+      ],
+      "correctIndex": 2,
+      "type": "detail",
+      "explanation": "The speaker says directly that \"the size of the dip tells astronomers how big the planet is.\" It then compares a Jupiter-sized planet with an Earth-sized one.",
+      "walkthrough": [
+        {
+          "label": "Find the evidence",
+          "text": "In the second paragraph: \"The size of the dip tells astronomers how big the planet is.\""
+        },
+        {
+          "label": "Check the example",
+          "text": "A Jupiter-sized planet dims a star more than an Earth-sized one, which confirms that the dip measures size."
+        },
+        {
+          "label": "Cut the trap",
+          "text": "The repeating timing of the dips relates to the orbit, but the question asks about the size of each dip."
+        }
+      ],
+      "background": {
+        "title": "Hot Jupiters",
+        "text": "Many early discoveries were giant planets orbiting so close to their stars that a year lasts only days. Astronomers nicknamed them hot Jupiters, and nothing like them exists in our solar system."
+      }
+    },
+    {
+      "id": "q4",
+      "stem": "What can be inferred about small planets far from their stars?",
+      "options": [
+        "Many of them have probably not been found yet.",
+        "They are less common than large planets.",
+        "They cannot be studied by any telescope.",
+        "They block more light than Jupiter-sized planets."
+      ],
+      "correctIndex": 0,
+      "type": "inference",
+      "explanation": "Such planets are harder to detect. So the known planets \"aren't a fair sample,\" which suggests many small, distant planets remain undiscovered.",
+      "walkthrough": [
+        {
+          "label": "Add two facts",
+          "text": "Large planets close to their stars are \"easier to detect,\" and the planets found so far \"aren't a fair sample.\""
+        },
+        {
+          "label": "Take one step",
+          "text": "If small, distant planets are hard to catch, many of them probably exist but have not been found yet."
+        },
+        {
+          "label": "Cut the overreach",
+          "text": "Being harder to find is not the same as being rare. So the talk does not say they are less common."
+        }
+      ],
+      "background": {
+        "title": "Too many stars to watch",
+        "text": "One space telescope stared at the same patch of sky for about four years. It measured the brightness of over a hundred thousand stars at once. Its data are still being searched today."
+      }
+    }
+  ],
+  "audioSegments": [
+    {
+      "role": "Lecturer",
+      "text": "In 1995, two astronomers in Switzerland announced the first planet found orbiting a star like our sun. Today we know of more than five thousand of these exoplanets. Most of them were found with a surprisingly simple idea called the transit method."
+    },
+    {
+      "role": "Lecturer",
+      "text": "Here's how it works. When a planet passes in front of its star, as seen from Earth, it blocks a tiny bit of the star's light. A telescope that measures the star's brightness very precisely will record a small dip, and if that dip repeats at regular intervals, it's probably a planet going around and around. The size of the dip tells astronomers how big the planet is. A planet the size of Jupiter might dim a sun-like star by about one percent, while an Earth-sized planet dims it by less than a tenth of that. It's like watching a moth fly in front of a distant streetlight. You can't see the moth, but you notice the light flicker."
+    },
+    {
+      "role": "Lecturer",
+      "text": "The method does have limits. It only works when a planet's orbit is lined up just right with our view, so for every planet we catch, many others pass unseen. Large planets close to their stars are also easier to detect than small, distant ones, because they block more light and pass in front more often. So the planets we've found so far aren't a fair sample of what's out there. Newer space telescopes are designed to watch stars for longer periods, which should help them catch smaller planets with longer orbits."
+    }
+  ],
+  "speaker": "f2"
+}
