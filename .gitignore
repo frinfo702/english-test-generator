@@ -39,3 +39,7 @@ _worker.bundle/
 *.tfstate
 *.tfstate.*
 *.tfvars
+
+# Python bytecode
+__pycache__/
+*.pyc
