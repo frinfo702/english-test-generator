@@ -57,14 +57,14 @@ export function ScoreTrendChart({
             </defs>
             <CartesianGrid
               vertical={false}
-              stroke="var(--color-chart-grid)"
+              stroke="var(--color-border)"
               strokeDasharray="0"
             />
             <XAxis
               dataKey="id"
               tickFormatter={(id: string) => tickLabel.get(id) ?? ""}
               tickLine={false}
-              axisLine={{ stroke: "var(--color-chart-grid)" }}
+              axisLine={{ stroke: "var(--color-border)" }}
               tick={{ fill: "var(--color-chart-label)", fontSize: 11 }}
               minTickGap={24}
               interval="preserveStartEnd"
@@ -98,7 +98,9 @@ export function ScoreTrendChart({
                     {point.time && (
                       <p className={styles.tooltipRow}>
                         <span>Time</span>
-                        <span className={styles.tooltipValue}>{point.time}</span>
+                        <span className={styles.tooltipValue}>
+                          {point.time}
+                        </span>
                       </p>
                     )}
                   </div>

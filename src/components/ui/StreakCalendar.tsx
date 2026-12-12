@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { MouseEvent } from "react";
-import { buildActivity, type ActivityDay } from "../../lib/activity";
+import { buildActivity, dayKey, type ActivityDay } from "../../lib/activity";
 import styles from "./StreakCalendar.module.css";
 
 const MONTHS = [
@@ -22,6 +22,8 @@ const DAY_LABELS = ["", "Mon", "", "Wed", "", "Fri", ""];
 interface StreakCalendarProps {
   /** ISO timestamps, one per completed session. */
   dates: string[];
+  /** The grid alone: no totals, no legend words (the home page). */
+  minimal?: boolean;
 }
 
 interface Hover {
@@ -40,8 +42,12 @@ function describe(day: ActivityDay): string {
   return `${day.count} session${day.count === 1 ? "" : "s"} on ${when}`;
 }
 
-export function StreakCalendar({ dates }: StreakCalendarProps) {
+export function StreakCalendar({
+  dates,
+  minimal = false,
+}: StreakCalendarProps) {
   const summary = useMemo(() => buildActivity(dates), [dates]);
+  const todayKey = dayKey(new Date());
   const cardRef = useRef<HTMLElement>(null);
   const scrollRef = useRef<HTMLDivElement>(null);
   const [hover, setHover] = useState<Hover | null>(null);
@@ -88,35 +94,38 @@ export function StreakCalendar({ dates }: StreakCalendarProps) {
   return (
     <section
       ref={cardRef}
-      className={styles.card}
-      aria-labelledby="streak-heading"
+      className={[styles.card, minimal ? styles.minimal : ""].join(" ")}
+      aria-labelledby={minimal ? undefined : "streak-heading"}
+      aria-label={minimal ? "Practice activity" : undefined}
     >
-      <div className={styles.head}>
-        <h2 id="streak-heading" className={styles.title}>
-          {summary.totalSessions} session
-          {summary.totalSessions === 1 ? "" : "s"} in the last year
-        </h2>
-        <dl className={styles.streaks}>
-          <div className={styles.streak}>
-            <dt>Current streak</dt>
-            <dd>
-              {summary.currentStreak}
-              <span>d</span>
-            </dd>
-          </div>
-          <div className={styles.streak}>
-            <dt>Longest</dt>
-            <dd>
-              {summary.longestStreak}
-              <span>d</span>
-            </dd>
-          </div>
-          <div className={styles.streak}>
-            <dt>Active days</dt>
-            <dd>{summary.activeDays}</dd>
-          </div>
-        </dl>
-      </div>
+      {!minimal && (
+        <div className={styles.head}>
+          <h2 id="streak-heading" className={styles.title}>
+            {summary.totalSessions} session
+            {summary.totalSessions === 1 ? "" : "s"} in the last year
+          </h2>
+          <dl className={styles.streaks}>
+            <div className={styles.streak}>
+              <dt>Current streak</dt>
+              <dd>
+                {summary.currentStreak}
+                <span>d</span>
+              </dd>
+            </div>
+            <div className={styles.streak}>
+              <dt>Longest</dt>
+              <dd>
+                {summary.longestStreak}
+                <span>d</span>
+              </dd>
+            </div>
+            <div className={styles.streak}>
+              <dt>Active days</dt>
+              <dd>{summary.activeDays}</dd>
+            </div>
+          </dl>
+        </div>
+      )}
 
       <div className={styles.scroll} ref={scrollRef}>
         <div
@@ -148,6 +157,7 @@ export function StreakCalendar({ dates }: StreakCalendarProps) {
                   data-w={w}
                   data-d={d}
                   data-level={day.level}
+                  data-today={day.key === todayKey ? "" : undefined}
                   className={day.future ? styles.future : styles.cell}
                   style={{ gridColumn: w + 1, gridRow: d + 1 }}
                 />
@@ -168,11 +178,11 @@ export function StreakCalendar({ dates }: StreakCalendarProps) {
       )}
 
       <div className={styles.legend} aria-hidden="true">
-        <span>Less</span>
+        {!minimal && <span>Less</span>}
         {[0, 1, 2, 3, 4].map((l) => (
           <span key={l} className={styles.cell} data-level={l} />
         ))}
-        <span>More</span>
+        {!minimal && <span>More</span>}
       </div>
     </section>
   );

@@ -294,7 +294,7 @@ export function CompleteWordsPage() {
 
       <SectionHeader
         title="Complete the Words"
-        subtitle="Type only the missing continuation after the visible prefix. Tab / Enter to move between blanks."
+        subtitle="Type the rest of each word. Tab or Enter moves to the next blank."
         backTo="/toefl"
         actions={
           <Button

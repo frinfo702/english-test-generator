@@ -192,7 +192,6 @@ export function WriteEmailPage() {
 
       <SectionHeader
         title="Write an Email"
-        subtitle="Read the scenario and write an email (7 minutes)."
         backTo="/toefl"
         actions={
           <Button
@@ -240,7 +239,6 @@ export function WriteEmailPage() {
             </div>
 
             <div className={task.right}>
-              <p className={task.responseLabel}>Your Response:</p>
               <div className={task.responseMeta}>
                 <p>
                   <strong>To:</strong> {data.scenario.recipient}
@@ -330,7 +328,6 @@ export function WriteEmailPage() {
                 </Button>
                 {showModel && (
                   <div className={styles.modelAnswer}>
-                    <h3>Model answer</h3>
                     <p>{data.modelAnswer}</p>
                   </div>
                 )}

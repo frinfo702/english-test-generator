@@ -1,14 +1,10 @@
-/* Shared row list — the question index. Ruled rows under an ink rule; the
- * header speaks in the mono meta voice; a solved row earns an ink tick,
- * not a tinted fill. */
+/* The question index: a flat grey panel of rows split by white hairlines.
+ * A solved row earns an ink tick, not a tinted fill. */
 
 .container {
   overflow: hidden;
-  border: var(--rule);
   border-radius: var(--radius-panel);
-  background: var(--glass-bg);
-  backdrop-filter: var(--glass-blur);
-  -webkit-backdrop-filter: var(--glass-blur);
+  background: var(--color-surface-subtle);
 }
 
 .container > :last-child {
@@ -20,13 +16,8 @@
   grid-template-columns: 36px 1fr auto;
   align-items: center;
   gap: var(--spacing-3);
-  padding: 10px var(--spacing-3);
-  border-bottom: var(--rule);
-  font-family: var(--font-mono);
-  font-size: var(--text-2xs);
-  font-weight: var(--font-medium);
-  letter-spacing: var(--tracking-meta);
-  text-transform: uppercase;
+  padding: 14px 20px 10px;
+  font-size: 13px;
   color: var(--color-ink-tertiary);
 }
 
@@ -37,9 +28,9 @@
   align-items: center;
   gap: var(--spacing-3);
   width: 100%;
-  padding: 14px var(--spacing-3);
+  padding: 14px 20px;
   border: none;
-  border-bottom: var(--rule);
+  border-top: 1px solid var(--color-surface);
   cursor: pointer;
   background: transparent;
   color: var(--color-ink);
@@ -47,14 +38,14 @@
   text-decoration: none;
   font-family: inherit;
   font-size: inherit;
-  transition:
-    background var(--duration-fast) var(--ease-out),
-    color var(--duration-fast) var(--ease-out);
+  transition: background-color var(--duration-fast) ease;
 }
 
-.row:hover {
-  background: var(--color-surface-hover);
-  color: var(--color-ink);
+@media (hover: hover) and (pointer: fine) {
+  .row:hover,
+  .rowCompleted:hover {
+    background: var(--color-surface-hover);
+  }
 }
 
 .row:focus-visible {
@@ -65,10 +56,6 @@
 
 .rowCompleted {
   background: transparent;
-}
-
-.rowCompleted:hover {
-  background: var(--color-surface-hover);
 }
 
 .statusCol {
@@ -82,7 +69,7 @@
   place-items: center;
   width: 18px;
   height: 18px;
-  border-radius: var(--radius-xs);
+  border-radius: 50%;
   background: var(--color-ink);
   color: var(--color-ink-inverse);
   font-weight: var(--font-semibold);
@@ -91,8 +78,7 @@
 }
 
 .statusNone {
-  font-family: var(--font-mono);
-  font-size: var(--text-xs);
+  font-size: 13px;
   color: var(--color-ink-tertiary);
   font-variant-numeric: tabular-nums;
 }
@@ -101,12 +87,12 @@
   .header {
     grid-template-columns: 30px 1fr auto;
     gap: var(--spacing-2);
-    padding: 8px 0;
+    padding: 12px 14px 8px;
   }
 
   .row {
     grid-template-columns: 30px 1fr auto;
     gap: var(--spacing-2);
-    padding: 12px 0;
+    padding: 12px 14px;
   }
 }

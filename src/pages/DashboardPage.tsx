@@ -181,7 +181,7 @@ function TaskRow({ taskId, entries, focus }: TaskRowProps) {
               .reverse()
               .map((e, i) => (
                 <div key={i} className={styles.recentRow}>
-                  <span className={styles.recentDate}>{shortDate(e.date)}</span>
+                  <span>{shortDate(e.date)}</span>
                   <div className={styles.recentBar}>
                     <div
                       className={styles.recentFill}
@@ -295,12 +295,7 @@ export function DashboardPage() {
         )
       : "—";
 
-  const header = (
-    <SectionHeader
-      title="Dashboard"
-      backTo="/"
-    />
-  );
+  const header = <SectionHeader title="Dashboard" />;
 
   // Nothing yet: a page of zeros and an empty calendar says less than this.
   // Waiting for the load keeps the empty state from flashing over real data.
@@ -321,21 +316,21 @@ export function DashboardPage() {
 
       <div className={styles.summary}>
         <div className={styles.summaryCard}>
-          <span className={styles.summaryLabel}>Total Sessions</span>
+          <span className={styles.summaryLabel}>Sessions</span>
           <span className={styles.summaryValue}>{totalSessions}</span>
         </div>
         <div className={styles.summaryCard}>
-          <span className={styles.summaryLabel}>Tasks Practiced</span>
+          <span className={styles.summaryLabel}>Tasks practised</span>
           <span className={styles.summaryValue}>{taskIds.length}</span>
         </div>
         <div className={styles.summaryCard}>
-          <span className={styles.summaryLabel}>Overall Avg Accuracy</span>
+          <span className={styles.summaryLabel}>Average accuracy</span>
           <span className={styles.summaryValue}>
             {totalSessions > 0 ? `${overallAvg}%` : "—"}
           </span>
         </div>
         <div className={styles.summaryCard}>
-          <span className={styles.summaryLabel}>Overall Avg Time</span>
+          <span className={styles.summaryLabel}>Average time</span>
           <span className={styles.summaryValue}>{overallAvgElapsed}</span>
         </div>
       </div>
@@ -351,44 +346,45 @@ export function DashboardPage() {
       ) : (
         <>
           <section className={styles.tasks} aria-labelledby="tasks-heading">
-            <h2 id="tasks-heading" className={styles.tasksHeading}>
+            <h2 id="tasks-heading" className={styles.sectionLabel}>
               Tasks
             </h2>
-            <div className={styles.tableHead} aria-hidden="true">
-              <span>Task</span>
-              <span>Last 12</span>
-              <span>Latest</span>
-              <span>Best</span>
-              <span>Avg</span>
-              <span className={styles.minor}>Runs</span>
-              <span className={styles.minor}>Avg time</span>
-              <span />
+            <div className={styles.panel}>
+              <div className={styles.tableHead} aria-hidden="true">
+                <span>Task</span>
+                <span>Last 12</span>
+                <span>Latest</span>
+                <span>Best</span>
+                <span>Avg</span>
+                <span className={styles.minor}>Runs</span>
+                <span className={styles.minor}>Avg time</span>
+                <span />
+              </div>
+              {TASK_GROUPS.map((group) => {
+                const ids = taskIds.filter(group.has);
+                if (ids.length === 0) return null;
+                return (
+                  <div key={group.label}>
+                    <h3 className={styles.groupLabel}>{group.label}</h3>
+                    {ids.map((taskId) => (
+                      <TaskRow
+                        key={taskId}
+                        taskId={taskId}
+                        entries={byTask[taskId]!}
+                        focus={taskId === focusTask}
+                      />
+                    ))}
+                  </div>
+                );
+              })}
             </div>
-            {TASK_GROUPS.map((group) => {
-              const ids = taskIds.filter(group.has);
-              if (ids.length === 0) return null;
-              return (
-                <div key={group.label} className={styles.taskGroup}>
-                  <h3 className={styles.groupLabel}>{group.label}</h3>
-                  {ids.map((taskId) => (
-                    <TaskRow
-                      key={taskId}
-                      taskId={taskId}
-                      entries={byTask[taskId]!}
-                      focus={taskId === focusTask}
-                    />
-                  ))}
-                </div>
-              );
-            })}
           </section>
 
           <div className={styles.clearSection}>
             <Button
-              variant="secondary"
+              variant={confirmClear ? "danger" : "secondary"}
               size="sm"
               onClick={handleClear}
-              className={confirmClear ? styles.clearDanger : ""}
             >
               {confirmClear
                 ? "Delete all scores, answers, and recordings? (Press again)"
@@ -408,8 +404,8 @@ export function DashboardPage() {
 
       {results.length > 0 && (
         <section className={styles.answersSection}>
-          <h2 className={styles.answersHeading}>Results</h2>
-          <div className={styles.answersList}>
+          <h2 className={styles.sectionLabel}>Results</h2>
+          <div className={styles.panel}>
             {results.map((a) => (
               <Link
                 key={a.id}
@@ -433,8 +429,8 @@ export function DashboardPage() {
 
       {answers.length > 0 && (
         <section className={styles.answersSection}>
-          <h2 className={styles.answersHeading}>Answer history</h2>
-          <div className={styles.answersList}>
+          <h2 className={styles.sectionLabel}>Answer history</h2>
+          <div className={styles.panel}>
             {answers.map((a) => {
               const text = a.responses
                 .map((r) => r.text ?? r.transcript ?? "")
@@ -465,10 +461,7 @@ function EmptyHistory() {
   const navigate = useNavigate();
   return (
     <div className={styles.empty}>
-      <p className={styles.emptyText}>No answer history yet.</p>
-      <p className={styles.emptyHint}>
-        Finish a question and your scores, streak and trends show up here.
-      </p>
+      <p className={styles.emptyText}>No answers yet.</p>
       <div className={styles.emptyActions}>
         <Button onClick={() => navigate("/toefl")}>Practice TOEFL</Button>
         <Button variant="secondary" onClick={() => navigate("/toeic")}>

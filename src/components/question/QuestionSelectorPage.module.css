@@ -17,8 +17,7 @@
 }
 
 .metricValue {
-  font-family: var(--font-mono);
-  font-size: var(--text-xs);
+  font-size: 13px;
   color: var(--color-ink-secondary);
   font-weight: var(--font-normal);
   font-variant-numeric: tabular-nums;
@@ -36,13 +35,15 @@
   padding: 0 2px;
   justify-self: end;
   transition:
-    transform var(--duration-base) var(--ease-out),
-    color var(--duration-base) var(--ease-out);
+    transform var(--duration-fast) var(--ease-out),
+    color var(--duration-fast) ease;
 }
 
-.row5Col:hover .chevron {
-  transform: translateX(3px);
-  color: var(--color-ink);
+@media (hover: hover) and (pointer: fine) {
+  .row5Col:hover .chevron {
+    transform: translateX(3px);
+    color: var(--color-ink);
+  }
 }
 
 .headerRow {

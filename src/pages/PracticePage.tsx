@@ -1,15 +1,11 @@
 import { SectionHeader } from "../components/layout/SectionHeader";
-import {
-  TaskMenu,
-  type TaskMenuSection,
-} from "../components/layout/TaskMenu";
+import { TaskMenu, type TaskMenuSection } from "../components/layout/TaskMenu";
 
 /** Where "Start practice" lands: every test, speaking mode and drill in one list. */
 const sections: TaskMenuSection[] = [
   {
     key: "tests",
     label: "Tests",
-    color: "var(--color-ink)",
     items: [
       {
         label: "TOEFL iBT 2026",
@@ -31,7 +27,6 @@ const sections: TaskMenuSection[] = [
   {
     key: "speak",
     label: "Speaking",
-    color: "var(--color-speaking)",
     items: [
       {
         label: "Speaking Loop",
@@ -53,7 +48,6 @@ const sections: TaskMenuSection[] = [
   {
     key: "drills",
     label: "Daily drills",
-    color: "var(--color-ink)",
     items: [
       {
         label: "Shadowing",
@@ -77,10 +71,7 @@ const sections: TaskMenuSection[] = [
 export function PracticePage() {
   return (
     <div>
-      <SectionHeader
-        title="Practice"
-        backTo="/"
-      />
+      <SectionHeader title="Practice" />
       <TaskMenu sections={sections} />
     </div>
   );

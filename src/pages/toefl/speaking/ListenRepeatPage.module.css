@@ -6,12 +6,14 @@
 /* ---- Task card ---- */
 
 .card {
+  /* Secondary buttons need the white fill on a grey panel; Button reads this
+   * once it supports it (see the rebrand report). */
+  --button-secondary-bg: var(--color-surface);
   max-width: var(--max-reading);
   width: 100%;
   margin: 0 auto;
-  background: var(--color-surface);
-  border: 1px solid var(--color-border);
   border-radius: var(--radius-panel);
+  background: var(--color-surface-subtle);
   padding: var(--spacing-8);
   display: flex;
   flex-direction: column;
@@ -19,11 +21,7 @@
 }
 
 .qNum {
-  font-family: var(--font-mono);
-  font-size: var(--text-2xs);
-  font-weight: var(--font-medium);
-  letter-spacing: var(--tracking-meta);
-  text-transform: uppercase;
+  font-size: 13px;
   color: var(--color-ink-tertiary);
   font-variant-numeric: tabular-nums;
 }
@@ -38,15 +36,15 @@
 }
 
 .sentenceDisplay {
-  font-family: var(--font-sans);
+  font-family: var(--font-display);
   font-size: var(--text-xl);
-  line-height: var(--lh-relaxed);
+  line-height: 1.4;
   color: var(--color-ink);
 }
 
 .hint {
   font-size: var(--text-sm);
-  color: var(--color-ink-tertiary);
+  color: var(--color-ink-secondary);
   max-width: 46ch;
   line-height: var(--lh-normal);
 }
@@ -59,66 +57,10 @@
   margin-top: var(--spacing-2);
 }
 
-.playerControls {
-  display: flex;
-  justify-content: center;
-  gap: var(--spacing-2);
-}
-
-/* ---- Result ---- */
-
-.resultCard {
-  max-width: var(--max-reading);
-  margin: 0 auto var(--spacing-6);
-  background: var(--color-surface);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-panel);
-  padding: var(--spacing-8);
-  display: flex;
-  flex-direction: column;
-  gap: var(--spacing-4);
-}
-
-.scoreBox {
-  display: flex;
-  align-items: baseline;
-  gap: 6px;
-}
-
-.scoreNum {
-  font-family: var(--font-display);
-  font-size: var(--text-3xl);
-  font-weight: var(--font-light);
-  color: var(--color-ink);
-  line-height: 1;
-  letter-spacing: -0.02em;
-}
-
-.scoreDen {
-  font-size: var(--text-lg);
-  color: var(--color-ink-tertiary);
-}
-
-.scorePct {
-  font-family: var(--font-mono);
-  font-variant-numeric: tabular-nums;
-  font-size: var(--text-sm);
-  color: var(--color-ink-secondary);
-  margin-left: var(--spacing-2);
-}
-
 @media (max-width: 640px) {
-  .card,
-  .resultCard {
-    padding: var(--spacing-4);
+  .card {
+    padding: var(--spacing-5);
   }
-}
-
-.actions {
-  display: flex;
-  align-items: center;
-  gap: var(--spacing-3);
-  flex-wrap: wrap;
 }
 
 .scenario {

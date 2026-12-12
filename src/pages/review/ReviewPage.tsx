@@ -172,28 +172,22 @@ export function ReviewPage() {
 
   return (
     <div>
-      <SectionHeader
-        title="Review"
-        subtitle="Every question you've answered, with what's due to recall."
-        backTo="/"
-      />
+      <SectionHeader title="Review" />
 
-      <div>
-        <dl className={styles.summary}>
-          <div>
-            <dt>Answered</dt>
-            <dd>{items.length}</dd>
-          </div>
-          <div>
-            <dt>Due now</dt>
-            <dd>{due.length}</dd>
-          </div>
-          <div>
-            <dt>With mistakes</dt>
-            <dd>{items.filter((i) => i.mistakes > 0).length}</dd>
-          </div>
-        </dl>
-      </div>
+      <dl className={styles.summary}>
+        <div>
+          <dt>Answered</dt>
+          <dd>{items.length}</dd>
+        </div>
+        <div>
+          <dt>Due now</dt>
+          <dd>{due.length}</dd>
+        </div>
+        <div>
+          <dt>With mistakes</dt>
+          <dd>{items.filter((i) => i.mistakes > 0).length}</dd>
+        </div>
+      </dl>
 
       <div className={styles.recallRow}>
         <Button
@@ -204,15 +198,13 @@ export function ReviewPage() {
           {due.length > 0 && <PixelArrowIcon />}
         </Button>
         <p className={styles.hint}>
-          Recall brings questions back on an FSRS schedule. Full marks pushes a
-          question further out; a miss brings it back sooner.
+          Full marks pushes a question further out; a miss brings it back
+          sooner.
         </p>
       </div>
 
       {items.length === 0 ? (
-        <p className={styles.hint}>
-          Nothing answered yet. Questions appear here once you finish one.
-        </p>
+        <p className={styles.hint}>Questions you finish show up here.</p>
       ) : (
         <>
           <div
@@ -286,7 +278,7 @@ export function ReviewPage() {
             {shown.length} of {items.length} questions
           </p>
 
-          <div className={`glass ${styles.table}`}>
+          <div className={styles.table}>
             <div className={styles.head} aria-hidden="true">
               <span>Question</span>
               <span>Result</span>

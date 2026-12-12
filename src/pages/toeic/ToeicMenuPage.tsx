@@ -1,5 +1,4 @@
 import { SectionHeader } from "../../components/layout/SectionHeader";
-import { TestLogo } from "../../components/ui/TestLogo";
 import {
   TaskMenu,
   type TaskMenuSection,
@@ -9,7 +8,6 @@ const sections: TaskMenuSection[] = [
   {
     key: "listening",
     label: "Listening",
-    color: "var(--color-listening)",
     items: [
       {
         label: "Part 2: Question-Response",
@@ -31,7 +29,6 @@ const sections: TaskMenuSection[] = [
   {
     key: "reading",
     label: "Reading",
-    color: "var(--color-reading)",
     items: [
       {
         label: "Part 5: Incomplete Sentences",
@@ -55,11 +52,7 @@ const sections: TaskMenuSection[] = [
 export function ToeicMenuPage() {
   return (
     <div>
-      <SectionHeader
-        title={<TestLogo name="TOEIC" />}
-        documentTitle="TOEIC L&R"
-        backTo="/"
-      />
+      <SectionHeader title="TOEIC L&R" backTo="/practice" />
       <TaskMenu sections={sections} />
     </div>
   );

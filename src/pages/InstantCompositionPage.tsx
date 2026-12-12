@@ -240,9 +240,6 @@ function DrillContent({ data, file }: { data: ProblemData; file: string }) {
   return (
     <>
       <div className={styles.progressRow}>
-        <span className="micro-label">
-          {isFirstPass ? "Sentence" : "Retry"}
-        </span>
         <ol className={styles.cells} aria-hidden="true">
           {queue.map((qi, i) => (
             <li
@@ -260,15 +257,17 @@ function DrillContent({ data, file }: { data: ProblemData; file: string }) {
           ))}
         </ol>
         <span className={styles.progressText}>
-          {String(pos + 1).padStart(2, "0")} /{" "}
-          {String(queue.length).padStart(2, "0")}
+          {isFirstPass ? "" : "Retry · "}
+          {pos + 1} / {queue.length}
         </span>
       </div>
       <div className={styles.sheet}>
         <div className={styles.eyebrowRow}>
           <span className="doc-item-num">{index + 1}</span>
           <span className="doc-meta">
-            {phase === "prompt" ? "Say it in English" : "Model answer"}
+            {phase === "prompt"
+              ? "Say it out loud before the bar runs out"
+              : "Model answer"}
           </span>
         </div>
         <p lang="ja" className={styles.ja}>
@@ -288,9 +287,6 @@ function DrillContent({ data, file }: { data: ProblemData; file: string }) {
                 Show answer <kbd className={styles.kbd}>Space</kbd>
               </Button>
             </div>
-            <p className={styles.hint}>
-              Say it out loud before the bar runs out.
-            </p>
           </>
         ) : (
           <>

@@ -40,7 +40,6 @@ export function InterviewerCard({
       <div className={styles.interviewerMeta}>
         <p className={styles.interviewerName}>{name}</p>
         <p className={styles.interviewerRole}>Interviewer</p>
-        <p className={styles.interviewerHint}>Voice: {voiceId}</p>
       </div>
     </div>
   );

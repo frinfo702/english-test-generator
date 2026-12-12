@@ -151,7 +151,6 @@ export function Part6Page() {
 
       <SectionHeader
         title="Part 6: Text Completion"
-        subtitle="Choose the best words or sentence for each blank."
         backTo="/toeic"
         actions={
           <Button
@@ -207,28 +206,26 @@ export function Part6Page() {
                 return (
                   <div key={q.id} className={styles.qBlock}>
                     <div className={styles.qHeader}>
-                      <span className={styles.blankTag}>[{q.blankNumber}]</span>
+                      <span className="doc-item-num">{q.blankNumber}</span>
                     </div>
                     <div className={styles.options}>
                       {(["A", "B", "C", "D"] as const).map((opt) => (
                         <button
                           key={opt}
                           className={[
-                            styles.option,
-                            sel === opt ? styles.selected : "",
+                            "doc-option",
+                            sel === opt ? "doc-option-selected" : "",
                             graded && opt === q.correct
-                              ? styles.correctOpt
+                              ? "doc-option-correct"
                               : "",
                             graded && sel === opt && opt !== q.correct
-                              ? styles.wrongOpt
+                              ? "doc-option-wrong"
                               : "",
                           ].join(" ")}
                           onClick={() => handleSelect(q.id, opt)}
                         >
-                          <span className={styles.optLabel}>{opt}</span>
-                          <span className={styles.optText}>
-                            {q.options[opt]}
-                          </span>
+                          <span className="doc-option-label">{opt}</span>
+                          <span>{q.options[opt]}</span>
                         </button>
                       ))}
                     </div>
@@ -247,7 +244,7 @@ export function Part6Page() {
           <div className={styles.nav}>
             {passageIdx > 0 && (
               <Button variant="secondary" onClick={handlePrevPassage}>
-                Previous Passage
+                Previous passage
               </Button>
             )}
             {passageIdx + 1 < data.passages.length && (

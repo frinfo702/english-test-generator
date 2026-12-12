@@ -80,8 +80,9 @@ select {
   height: var(--control-h-sm);
   max-width: 100%;
   padding: 0 30px 0 var(--spacing-3);
-  border: 1px solid var(--color-border-strong);
+  border: 0;
   border-radius: var(--control-radius, var(--radius-full));
+  background-color: var(--color-surface-subtle);
   appearance: none;
   background-image:
     linear-gradient(45deg, transparent 50%, var(--color-ink-secondary) 50%),
@@ -202,37 +203,25 @@ samp {
 
 /* ---- Shared micro-typography ------------------------------------------- */
 
-/* Metadata voice: section eyebrows, metric captions, indexes. Mono, caps,
- * tracked out — it labels content, it never is content. */
+/* A quiet label: section names, metric captions, indexes. It labels
+ * content; it never is content. */
 .micro-label {
-  font-family: var(--font-mono);
-  font-size: var(--text-2xs);
-  font-weight: var(--font-medium);
-  letter-spacing: var(--tracking-meta);
-  text-transform: uppercase;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: var(--font-normal);
   color: var(--color-ink-tertiary);
 }
 
-/* Frosted panel for things you act in (command boxes, menus, the nav).
- * Reading surfaces — passages, answer sheets — stay solid. */
+/* The panel: a flat grey fill, no border, no shadow. */
 .glass {
-  background: var(--glass-bg);
-  backdrop-filter: var(--glass-blur);
-  -webkit-backdrop-filter: var(--glass-blur);
-  border: 1px solid var(--color-border);
+  background: var(--color-surface-subtle);
+  border: 0;
   border-radius: var(--radius-panel);
 }
 
 /* Tabular numerals for anything that counts. */
 .tnum {
   font-variant-numeric: tabular-nums;
-}
-
-/* The graph-paper canvas. Home hero and the 404 pond only: a grid everywhere
- * flickers behind text that is meant to be read. */
-.canvas-grid {
-  background-image: var(--canvas-grid);
-  background-size: var(--grid-size) var(--grid-size);
 }
 
 .hairline {
@@ -264,7 +253,6 @@ samp {
 .notice-error {
   margin-bottom: var(--notice-gap);
   padding: var(--spacing-4);
-  border: 1px solid color-mix(in srgb, var(--color-error) 40%, transparent);
   border-radius: var(--radius);
   background: var(--color-error-subtle);
   color: var(--color-error);

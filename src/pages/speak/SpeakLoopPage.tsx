@@ -589,7 +589,7 @@ export function SpeakLoopPage() {
           key={takes.length}
           seconds={ROUND_SECONDS[takes.length]}
           done={takes.length}
-          label={`Round ${takes.length + 1} of ${ROUND_SECONDS.length} · same talk, less time`}
+          label={`Round ${takes.length + 1} of ${ROUND_SECONDS.length}`}
           onDone={(take) => {
             const next = [...takes, take];
             setTakes(next);

@@ -403,7 +403,6 @@ export function ListenRepeatPage() {
       )}
       <SectionHeader
         title="Listen and Repeat"
-        subtitle="Listen to the sentence, then repeat it into the microphone."
         backTo="/toefl"
         actions={
           <>
@@ -478,7 +477,6 @@ export function ListenRepeatPage() {
 
           {phase === "directions" && (
             <div className={styles.showPhase}>
-              <p className={styles.sentenceDisplay}>Listen and Repeat</p>
               <p className={styles.hint}>
                 You will listen as someone speaks to you. Listen carefully, then
                 repeat what you heard. Recording starts by itself when each

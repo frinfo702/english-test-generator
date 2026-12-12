@@ -1,8 +1,8 @@
 .card {
-  --cell: 13px;
+  --cell: 11px;
   --gap: 3px;
-  /* Pixel heat: the collar orange, stepped like the sprites' shading. */
-  --level-0: var(--color-surface-subtle);
+  /* Greyscale heat, like GitHub's contribution graph in ink. */
+  --level-0: color-mix(in srgb, var(--color-ink) 7%, transparent);
   --level-1: color-mix(in srgb, var(--color-ink) 22%, var(--color-surface));
   --level-2: color-mix(in srgb, var(--color-ink) 45%, var(--color-surface));
   --level-3: color-mix(in srgb, var(--color-ink) 70%, var(--color-surface));
@@ -14,10 +14,7 @@
   gap: var(--spacing-4);
   margin-top: var(--spacing-6);
   padding: var(--spacing-5);
-  background: var(--glass-bg);
-  backdrop-filter: var(--glass-blur);
-  -webkit-backdrop-filter: var(--glass-blur);
-  border: 1px solid var(--color-border);
+  background: var(--color-surface-subtle);
   border-radius: var(--radius-panel);
 }
 
@@ -70,7 +67,10 @@
 
 /* ---- Calendar ---- */
 
+/* The padding gives the today/hover ring room inside the scroll clip. */
 .scroll {
+  margin: -4px;
+  padding: 4px;
   overflow-x: auto;
   scrollbar-width: thin;
 }
@@ -95,8 +95,7 @@
 
 .months span,
 .days span {
-  font-family: var(--font-mono);
-  font-size: 10px;
+  font-size: 10.5px;
   line-height: 1;
   color: var(--color-ink-tertiary);
   white-space: nowrap;
@@ -127,14 +126,11 @@
 .future {
   width: var(--cell);
   height: var(--cell);
-  border-radius: 0;
+  border-radius: 2.5px;
 }
 
 .cell {
   background: var(--level-0);
-  outline: 1px solid color-mix(in srgb, var(--color-ink) 6%, transparent);
-  outline-offset: -1px;
-  transition: transform var(--duration-fast) var(--ease-out);
 }
 
 .cell[data-level="1"] {
@@ -150,8 +146,11 @@
   background: var(--level-4);
 }
 
-.grid .cell:hover {
-  outline-color: var(--color-ink-secondary);
+.grid .cell:hover,
+.grid .cell[data-today] {
+  box-shadow:
+    0 0 0 1px var(--color-surface-subtle),
+    0 0 0 2px var(--color-ink);
 }
 
 .tooltip {
@@ -159,11 +158,10 @@
   z-index: 2;
   transform: translate(-50%, calc(-100% - 6px));
   padding: 4px 8px;
-  border-radius: var(--radius-sm);
+  border-radius: 7px;
   background: var(--color-ink);
   color: var(--color-ink-inverse);
-  font-family: var(--font-mono);
-  font-size: var(--text-2xs);
+  font-size: var(--text-xs);
   white-space: nowrap;
   pointer-events: none;
 }
@@ -175,10 +173,7 @@
   align-items: center;
   justify-content: flex-end;
   gap: var(--gap);
-  font-family: var(--font-mono);
-  font-size: 10px;
-  text-transform: uppercase;
-  letter-spacing: var(--tracking-meta);
+  font-size: 10.5px;
   color: var(--color-ink-tertiary);
 }
 
@@ -190,11 +185,13 @@
   margin-left: var(--spacing-1);
 }
 
-@media (max-width: 620px) {
-  .card {
-    --cell: 11px;
-  }
+/* Home: the grid alone, centred in its panel. */
+.minimal {
+  margin-top: 0;
+  padding: var(--spacing-6) var(--spacing-5) var(--spacing-5);
+}
 
+@media (max-width: 620px) {
   .streaks {
     gap: var(--spacing-4);
   }

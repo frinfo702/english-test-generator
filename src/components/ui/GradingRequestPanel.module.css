@@ -2,8 +2,7 @@
   display: flex;
   flex-direction: column;
   gap: var(--spacing-4);
-  background: var(--color-surface);
-  border: var(--doc-border);
+  background: var(--color-surface-subtle);
   border-radius: var(--radius-panel);
   padding: var(--spacing-5);
 }
@@ -11,9 +10,8 @@
 .status {
   font-family: var(--font-sans);
   font-variant-numeric: tabular-nums;
-  font-size: var(--text-2xs);
+  font-size: 13px;
   color: var(--color-ink-tertiary);
-  font-weight: var(--font-medium);
 }
 
 .error {

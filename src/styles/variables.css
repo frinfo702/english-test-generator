@@ -1,8 +1,8 @@
-/* Design tokens — "Quiet System"
+/* Design tokens — see DESIGN.md.
  *
- * A white editorial canvas, heavy display type and deep green product fields.
- * Colour is earned: photography, coral taxonomy marks and blue editorial links
- * carry it, while the working interface stays black, white and grey.
+ * A white page, near-black ink, serif headlines and flat grey panels.
+ * Colour belongs to the four sections (blue, yellow, green, red) and to
+ * live/record states; everything else is ink and grey.
  */
 
 :root,
@@ -10,17 +10,17 @@
   color-scheme: light;
 
   /* ---- Ink ---- */
-  --color-ink: #212121;
-  --color-ink-secondary: #5f5f66;
-  --color-ink-tertiary: #74747e;
-  --color-ink-disabled: #bebec5;
+  --color-ink: #282828;
+  --color-ink-secondary: #565451;
+  --color-ink-tertiary: #8a8784;
+  --color-ink-disabled: #c4c2bf;
   --color-ink-inverse: #ffffff;
 
   /* ---- Canvas & surfaces ---- */
   --color-surface: #ffffff;
   --color-surface-elevated: #ffffff;
-  --color-surface-subtle: #eeece7;
-  --color-surface-hover: #f5f4f0;
+  --color-surface-subtle: #f6f6f5;
+  --color-surface-hover: #efefed;
   --color-surface-overlay: rgba(255, 255, 255, 0.88);
   --color-surface-dark: #17171c;
   --color-surface-green: #003c33;
@@ -30,40 +30,40 @@
 
   /* ---- Navbar ---- */
   --color-nav: rgba(255, 255, 255, 0.9);
-  --color-nav-hover: #f5f4f0;
+  --color-nav-hover: #f6f6f5;
   --color-nav-active: transparent;
-  --color-nav-text: #212121;
-  --color-nav-text-secondary: #666670;
-  --color-nav-border: #e5e5e8;
-  --color-nav-divider: #e5e5e8;
+  --color-nav-text: #282828;
+  --color-nav-text-secondary: #565451;
+  --color-nav-border: #ebebea;
+  --color-nav-divider: #ebebea;
 
   /* ---- Rules ---- */
-  --color-border: #d9d9dd;
-  --color-border-strong: #b8b8c0;
-  --color-border-soft: #f2f2f2;
+  --color-border: #e6e6e4;
+  --color-border-strong: #c9c8c5;
+  --color-border-soft: #f0f0ef;
 
   /* ---- Signal & action ----
    * Coral is an editorial marker, not the primary CTA. The primary action is
    * near-black; coral marks categories, live states and small moments. */
-  --color-signal: #ff7759;
-  --color-accent: #c2410c;
-  --color-accent-hover: #a83808;
-  --color-accent-subtle: rgba(255, 119, 89, 0.12);
-  --color-accent-pressed: #8f2f05;
+  --color-signal: #ee4a2f;
+  --color-accent: #d63a20;
+  --color-accent-hover: #b8301a;
+  --color-accent-subtle: rgba(238, 74, 47, 0.1);
+  --color-accent-pressed: #9a2814;
   --color-on-accent: #ffffff;
 
-  --color-brand: #17171c;
+  --color-brand: #282828;
   --color-brand-hover: #000000;
-  --color-brand-subtle: #eeece7;
+  --color-brand-subtle: #f6f6f5;
   --color-on-brand: #ffffff;
   --color-on-danger: #ffffff;
 
-  --color-action: #17171c;
+  --color-action: #282828;
   --color-action-hover: #000000;
   --color-action-inverse: #ffffff;
-  --color-link: #1863dc;
-  --color-coral: #ff7759;
-  --color-coral-soft: #ffad9b;
+  --color-link: #0b6fc0;
+  --color-coral: #ee4a2f;
+  --color-coral-soft: #f7a08f;
 
   /* ---- Figure stage (update-post illustrations): monochrome, like the UI ---- */
   --stage-bg: var(--color-surface-subtle);
@@ -77,24 +77,24 @@
   --color-error-subtle: rgba(179, 0, 0, 0.07);
   --color-warning: #8a5300;
   --color-warning-subtle: rgba(138, 83, 0, 0.08);
-  --color-info: #1863dc;
+  --color-info: #0b6fc0;
   --color-info-subtle: rgba(24, 99, 220, 0.07);
 
   /* ---- Section hues (small marks + chart series only) ---- */
-  --color-reading: #1863dc;
-  --color-reading-subtle: rgba(24, 99, 220, 0.08);
-  --color-writing: #196249;
-  --color-writing-subtle: rgba(25, 98, 73, 0.08);
-  --color-speaking: #c2410c;
-  --color-speaking-subtle: rgba(194, 65, 12, 0.08);
-  --color-listening: #57509a;
-  --color-listening-subtle: rgba(87, 80, 154, 0.08);
+  --color-reading: #0b84e0;
+  --color-reading-subtle: rgba(11, 132, 224, 0.08);
+  --color-writing: #0e9972;
+  --color-writing-subtle: rgba(14, 153, 114, 0.08);
+  --color-speaking: #ee4a2f;
+  --color-speaking-subtle: rgba(238, 74, 47, 0.08);
+  --color-listening: #f0b429;
+  --color-listening-subtle: rgba(240, 180, 41, 0.12);
   --color-toeic: #8a4a5c;
   --color-toeic-subtle: rgba(138, 74, 92, 0.08);
 
   /* ---- Chart / canvas ---- */
-  --color-chart-grid: #e5e5e8;
-  --color-chart-label: #8b8b96;
+  --color-chart-grid: #ebebea;
+  --color-chart-label: #8a8784;
   --color-chart-point: #ffffff;
 
   /* ---- Scrollbar ---- */
@@ -102,7 +102,7 @@
   --color-scrollbar-hover: #9c9ca5;
 
   /* ---- Selection ---- */
-  --color-selection: rgba(255, 119, 89, 0.24);
+  --color-selection: rgba(240, 180, 41, 0.35);
 
   /* ---- Elevation: flat by default; media gets a quiet lift ---- */
   --shadow-xs: 0 0 0 0 transparent;
@@ -113,7 +113,7 @@
     0 24px 60px -24px rgba(23, 23, 28, 0.24), 0 0 0 1px rgba(23, 23, 28, 0.04);
   --shadow-xl: 0 40px 90px -32px rgba(23, 23, 28, 0.3);
 
-  --shadow-accent: 0 0 0 3px rgba(255, 119, 89, 0.2);
+  --shadow-accent: 0 0 0 3px rgba(238, 74, 47, 0.2);
   --shadow-error: 0 0 0 3px rgba(179, 0, 0, 0.14);
 
   /* ---- Focus ring ---- */
@@ -187,14 +187,14 @@
   --color-info: #8fb0ff;
   --color-info-subtle: rgba(143, 176, 255, 0.1);
 
-  --color-reading: #8fb0ff;
-  --color-reading-subtle: rgba(143, 176, 255, 0.1);
-  --color-writing: #8fceb6;
-  --color-writing-subtle: rgba(143, 206, 182, 0.1);
-  --color-speaking: #ff9b82;
-  --color-speaking-subtle: rgba(255, 155, 130, 0.1);
-  --color-listening: #b5afe7;
-  --color-listening-subtle: rgba(181, 175, 231, 0.1);
+  --color-reading: #5aa9f0;
+  --color-reading-subtle: rgba(90, 169, 240, 0.1);
+  --color-writing: #4cc29d;
+  --color-writing-subtle: rgba(76, 194, 157, 0.1);
+  --color-speaking: #ff7a5f;
+  --color-speaking-subtle: rgba(255, 122, 95, 0.1);
+  --color-listening: #f5c451;
+  --color-listening-subtle: rgba(245, 196, 81, 0.12);
   --color-toeic: #d7a1b1;
   --color-toeic-subtle: rgba(215, 161, 177, 0.1);
 
@@ -205,7 +205,7 @@
   --color-scrollbar: #353633;
   --color-scrollbar-hover: #57584f;
 
-  --color-selection: rgba(255, 138, 112, 0.26);
+  --color-selection: rgba(245, 196, 81, 0.3);
 
   --shadow-xs: 0 0 0 0 transparent;
   --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.45);
@@ -225,15 +225,15 @@
 :root {
   /* ---- Typography ---- */
   --font-sans:
-    "Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
-    "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Segoe UI", Roboto,
+    Arial, sans-serif;
   --font-display:
-    "Space Grotesk", "Inter", ui-sans-serif, system-ui, -apple-system,
-    "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
-  /* Metadata voice: indexes, counts, eyebrows, timers. Never sentences. */
+    "Iowan Old Style", "Iowan Old Style BT", Charter, "Bitstream Charter",
+    Georgia, serif;
+  /* Clock and timer digits and key hints only. Labels and counts are sans. */
   --font-mono:
-    "Geist Mono", ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas,
-    "Liberation Mono", monospace;
+    ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, "Liberation Mono",
+    monospace;
   /* Pixel accents only (the mascots' speech) — never UI text. */
   --font-pixel: "Silkscreen", var(--font-mono);
 
@@ -251,7 +251,7 @@
   --text-6xl: 88px;
   --text-7xl: 112px;
 
-  --font-light: 300;
+  --font-light: 400;
   --font-normal: 400;
   --font-medium: 500;
   --font-semibold: 600;
@@ -263,9 +263,9 @@
   --lh-normal: 1.55;
   --lh-relaxed: 1.7;
 
-  --tracking-tight: -0.02em;
-  --tracking-tighter: -0.032em;
-  --tracking-display: -0.045em;
+  --tracking-tight: -0.01em;
+  --tracking-tighter: -0.005em;
+  --tracking-display: -0.005em;
   --tracking-meta: 0.08em;
 
   /* ---- Spacing (4px system) ---- */
@@ -301,14 +301,9 @@
   --control-h-md: 42px;
   --control-h-lg: 52px;
 
-  /* ---- Pond: the graph-paper canvas and frosted panels over it ---- */
-  --grid-size: 7px;
-  --grid-line: color-mix(in srgb, var(--color-ink) 5%, transparent);
-  --canvas-grid:
-    linear-gradient(var(--grid-line) 1px, transparent 1px),
-    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
-  --glass-bg: color-mix(in srgb, var(--color-surface) 72%, transparent);
-  --glass-blur: blur(10px);
+  /* ---- Panels: flat grey fills ---- */
+  --glass-bg: var(--color-surface-subtle);
+  --glass-blur: none;
 
   /* Document / exam surface helpers (question pages) */
   --doc-border: 1px solid var(--color-border);
@@ -331,8 +326,7 @@
   --max-wide: 1320px;
   --max-reading: 760px;
   --gutter: var(--spacing-10);
-  --header-height: 66px;
-  --announcement-height: 36px;
+  --header-height: 60px;
   /* Space between a page-level error banner and whatever follows it. */
   --notice-gap: var(--spacing-8);
   --rule: 1px solid var(--color-border);

@@ -1,21 +1,12 @@
-/* Sits in the app header after the wordmark, separated by a hairline. */
+/* Sits in the app header after the logo. Mono digits, no caption. */
 .clock {
   display: inline-flex;
   align-items: center;
   gap: 8px;
   height: 24px;
   padding-left: var(--spacing-4);
-  border-left: 1px solid var(--color-nav-border);
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
-}
-
-.label {
-  font-family: var(--font-mono);
-  font-size: var(--text-2xs);
-  font-weight: var(--font-medium);
-  letter-spacing: var(--tracking-meta);
-  color: var(--color-ink-tertiary);
 }
 
 .value {
@@ -23,17 +14,18 @@
   font-size: var(--text-sm);
   font-weight: var(--font-medium);
   color: var(--color-ink);
-  transition: color var(--duration-base) var(--ease-out);
+  transition: color var(--duration-base) ease;
 }
 
 .dot {
   width: 6px;
   height: 6px;
-  border-radius: 1px;
+  border-radius: var(--radius-full);
   background: var(--color-border-strong);
-  transition: background var(--duration-base) var(--ease-out);
+  transition: background-color var(--duration-base) ease;
 }
 
+/* Red marks a live state. */
 .active {
   background: var(--color-signal);
   animation: pulse 2s var(--ease-in-out) infinite;
@@ -70,14 +62,8 @@
   }
 }
 
-/* Phones: the header has no room for the caption; the digits carry it. */
 @media (max-width: 620px) {
   .clock {
     padding-left: 0;
-    border-left: 0;
-  }
-
-  .label {
-    display: none;
   }
 }

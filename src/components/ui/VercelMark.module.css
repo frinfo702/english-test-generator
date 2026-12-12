@@ -11,14 +11,12 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  font-family: var(--font-mono);
-  font-size: var(--text-2xs);
-  letter-spacing: var(--tracking-meta);
-  text-transform: uppercase;
+  font-family: var(--font-sans);
+  font-size: 13px;
   color: var(--color-ink-tertiary);
   white-space: nowrap;
 }
 
 .name {
-  color: var(--color-ink);
+  color: var(--color-ink-secondary);
 }

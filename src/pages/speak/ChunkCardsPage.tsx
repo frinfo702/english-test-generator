@@ -98,10 +98,7 @@ export function ChunkCardsPage() {
 
   return (
     <div className="page-narrow">
-      <SectionHeader
-        title="Chunk Cards"
-        backTo="/speak"
-      />
+      <SectionHeader title="Chunk Cards" backTo="/speak" />
       {rec.error && <p className="notice-error">{rec.error}</p>}
 
       {!card && (
@@ -128,7 +125,9 @@ export function ChunkCardsPage() {
 
       {card && (
         <section className={styles.panel}>
-          <p className={styles.label}>{queue!.length} left · say it in English</p>
+          <p className={styles.label}>
+            {queue!.length} left · say it in English
+          </p>
           <p className={styles.intent}>{card.intent}</p>
 
           {!answer && (
@@ -157,7 +156,9 @@ export function ChunkCardsPage() {
               </p>
               <p className={`${styles.hint} tnum`}>
                 Started speaking after{" "}
-                {answer.latency == null ? "—" : `${answer.latency.toFixed(1)} s`}
+                {answer.latency == null
+                  ? "—"
+                  : `${answer.latency.toFixed(1)} s`}
               </p>
               {judging && <p className={styles.hint}>Checking…</p>}
               {answer.verdict && (
@@ -168,13 +169,17 @@ export function ChunkCardsPage() {
               )}
               <div className={styles.row}>
                 <Button
-                  variant={answer.verdict?.correct === false ? "secondary" : "primary"}
+                  variant={
+                    answer.verdict?.correct === false ? "secondary" : "primary"
+                  }
                   onClick={() => grade(true)}
                 >
                   Said it
                 </Button>
                 <Button
-                  variant={answer.verdict?.correct === false ? "primary" : "secondary"}
+                  variant={
+                    answer.verdict?.correct === false ? "primary" : "secondary"
+                  }
                   onClick={() => grade(false)}
                 >
                   Missed

@@ -1,20 +1,21 @@
 .feedbackSection {
   display: flex;
   flex-direction: column;
-  gap: var(--spacing-xl);
+  gap: var(--spacing-6);
 }
 
 .evalCard {
-  background: var(--color-surface);
-  border: 1px solid var(--color-border);
+  background: var(--color-surface-subtle);
   border-radius: var(--radius-panel);
-  padding: var(--spacing-xl);
+  padding: var(--doc-padding);
 }
 
 .evalCard h3 {
-  font-size: var(--text-lg);
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: var(--font-normal);
   color: var(--color-ink);
-  margin-bottom: var(--spacing-md);
+  margin-bottom: var(--spacing-4);
 }
 
 .evalList {
@@ -31,26 +32,15 @@
 .modelSection {
   display: flex;
   flex-direction: column;
-  gap: var(--spacing-md);
+  align-items: flex-start;
+  gap: var(--spacing-4);
 }
 
 .modelAnswer {
-  background: var(--color-surface);
-  border: 1px solid var(--color-border);
+  align-self: stretch;
+  background: var(--color-surface-subtle);
   border-radius: var(--radius-panel);
-  padding: var(--spacing-xl);
-  display: flex;
-  flex-direction: column;
-  gap: var(--spacing-md);
-}
-
-.modelAnswer h3 {
-  font-family: var(--font-mono);
-  font-size: var(--text-2xs);
-  font-weight: var(--font-medium);
-  letter-spacing: var(--tracking-meta);
-  text-transform: uppercase;
-  color: var(--color-ink);
+  padding: var(--doc-padding);
 }
 
 .modelAnswer p {
@@ -61,6 +51,6 @@
 .actions {
   display: flex;
   align-items: center;
-  gap: var(--spacing-md);
+  gap: var(--spacing-3);
   flex-wrap: wrap;
 }

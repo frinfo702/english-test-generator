@@ -28,7 +28,7 @@ export function GradingRequestPanel({
         <>
           <p className={styles.message}>{message}</p>
           <Button onClick={onCopy} variant="secondary">
-            {copied ? "Copied" : "Copy Text"}
+            {copied ? "Copied" : "Copy text"}
           </Button>
         </>
       )}

@@ -1,17 +1,15 @@
-/* The dashboard's lead: one frosted panel, estimate against goal. A form
- * opens in it, so its controls take the dense rect shape. */
+/* The dashboard's lead: one grey panel, the estimate against the goal, then
+ * the four sections as on Home. A form opens in it, so its controls take the
+ * dense rect shape. */
 .card {
   --control-radius: var(--radius-sm);
   display: flex;
   flex-direction: column;
-  gap: var(--spacing-4);
+  gap: var(--spacing-5);
   margin-bottom: var(--spacing-10);
-  padding: var(--spacing-5) var(--spacing-6);
-  background: var(--glass-bg);
-  backdrop-filter: var(--glass-blur);
-  -webkit-backdrop-filter: var(--glass-blur);
-  border: 1px solid var(--color-border);
+  padding: 20px 22px 22px;
   border-radius: var(--radius-panel);
+  background: var(--color-surface-subtle);
 }
 
 .head {
@@ -22,9 +20,10 @@
 }
 
 .title {
-  font-size: var(--text-sm);
+  margin: 0;
+  font-size: 13px;
   font-weight: var(--font-normal);
-  color: var(--color-ink);
+  color: var(--color-ink-secondary);
 }
 
 .total {
@@ -36,101 +35,59 @@
 
 .totalValue {
   font-family: var(--font-display);
-  font-size: var(--text-5xl, 56px);
-  font-weight: var(--font-light);
-  letter-spacing: var(--tracking-tighter);
+  font-size: 56px;
   line-height: 1;
-  font-variant-numeric: tabular-nums;
   color: var(--color-ink);
 }
 
-.totalGoal {
-  font-family: var(--font-display);
-  font-size: var(--text-xl);
-  font-weight: var(--font-light);
+.totalGoal,
+.gap {
+  font-size: 13px;
   color: var(--color-ink-tertiary);
+  white-space: nowrap;
 }
 
 .gap {
-  padding: 2px 8px;
-  border: 1px solid var(--color-border-strong);
-  border-radius: var(--radius-full);
-  font-family: var(--font-mono);
-  font-size: var(--text-2xs);
-  letter-spacing: var(--tracking-meta);
-  text-transform: uppercase;
   color: var(--color-ink-secondary);
 }
 
-.met {
-  border-color: var(--color-success);
-  color: var(--color-success);
-}
-
-/* Label | 1–6 track | estimate | goal. Fixed side columns keep every
- * track the same length, so bars compare across sections. */
+/* The Home section cards, four across inside the one panel. */
 .sections {
-  display: flex;
-  flex-direction: column;
-  gap: var(--spacing-3);
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--spacing-6);
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
 .section {
-  display: grid;
-  grid-template-columns: 84px minmax(0, 1fr) 32px 56px;
-  align-items: center;
-  gap: var(--spacing-3);
-  font-size: var(--text-sm);
+  display: flex;
+  flex-direction: column;
 }
 
 .sectionLabel {
+  font-size: 13px;
   color: var(--color-ink-secondary);
 }
 
-.track {
-  position: relative;
-  height: 6px;
-  border-radius: var(--radius-full);
-  background: var(--color-surface-subtle);
+.band {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  margin: 10px 0 12px;
 }
 
-.fill {
-  position: absolute;
-  inset: 0 auto 0 0;
-  border-radius: inherit;
-  background: var(--color-ink);
-}
-
-.fillMet {
-  background: var(--color-success);
-}
-
-/* The goal: a short upright mark across the track. */
-.tick {
-  position: absolute;
-  top: -4px;
-  bottom: -4px;
-  width: 2px;
-  margin-left: -1px;
-  border-radius: 1px;
-  background: var(--color-ink);
-  box-shadow: 0 0 0 2px var(--color-surface);
-}
-
-.sectionValue {
-  text-align: right;
+.band b {
   font-family: var(--font-display);
-  font-size: var(--text-lg);
-  font-variant-numeric: tabular-nums;
+  font-size: 32px;
+  font-weight: var(--font-normal);
+  line-height: 1;
   color: var(--color-ink);
 }
 
-.sectionGoal {
-  font-family: var(--font-mono);
-  font-size: var(--text-2xs);
+.band span {
+  font-size: 13px;
   color: var(--color-ink-tertiary);
   white-space: nowrap;
 }
@@ -139,8 +96,8 @@
   display: flex;
   flex-direction: column;
   gap: var(--spacing-3);
-  padding-top: var(--spacing-4);
-  border-top: var(--rule);
+  padding-top: var(--spacing-5);
+  border-top: 1px solid var(--color-surface);
 }
 
 .fields {
@@ -153,7 +110,7 @@
   display: flex;
   flex-direction: column;
   gap: var(--spacing-1);
-  font-size: var(--text-xs);
+  font-size: 13px;
   color: var(--color-ink-secondary);
 }
 
@@ -163,17 +120,15 @@
 }
 
 .note {
-  font-size: var(--text-xs);
+  margin: 0;
+  font-size: 13px;
+  line-height: var(--lh-relaxed);
   color: var(--color-ink-tertiary);
 }
 
 @media (max-width: 640px) {
-  .fields {
+  .fields,
+  .sections {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .section {
-    grid-template-columns: 72px minmax(0, 1fr) 28px 52px;
-    gap: var(--spacing-2);
   }
 }

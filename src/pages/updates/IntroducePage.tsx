@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import button from "../../components/ui/Button.module.css";
 import { PixelArt } from "../../components/pixel/PixelArt";
 import styles from "./IntroducePage.module.css";
 import {
@@ -13,9 +14,10 @@ import {
   Z,
 } from "./introSprites";
 
-// The home hero's indigo, stepped darkest at the bottom, with one lime step
-// on top; each is one pixel-block row.
-const BARS = ["#1f1e52", "#34337a", "#4a49a3", "#6e6dc4", "#eef59a"];
+// Ink steps, darkest at the bottom; each is one pixel-block row.
+const BARS = [30, 22, 15, 10, 6].map(
+  (pct) => `color-mix(in srgb, var(--color-ink) ${pct}%, transparent)`,
+);
 
 const SECTIONS: {
   title: string;
@@ -29,7 +31,7 @@ const SECTIONS: {
           Every task in the TOEFL iBT 2026 format: Reading, Listening, Writing
           and Speaking. Plus TOEIC L&amp;R, shadowing and dictation.
         </p>
-        <ul className={styles.chips}>
+        <ul className={styles.list}>
           <li>Complete the Words</li>
           <li>Build a Sentence</li>
           <li>Listen and Repeat</li>
@@ -68,8 +70,7 @@ const SECTIONS: {
 export function IntroducePage() {
   return (
     <article className={["page-narrow", styles.page].join(" ")}>
-      <header className={styles.header}>
-        <p className={styles.eyebrow}>Update</p>
+      <header>
         <h1 className={styles.title}>English Test Practice is open</h1>
         <p className={styles.meta}>
           English Test Practice team ·{" "}
@@ -130,10 +131,16 @@ export function IntroducePage() {
       <footer className={styles.cta}>
         <p className={styles.ctaTitle}>Ready when you are.</p>
         <div className={styles.ctaLinks}>
-          <Link to="/toefl" className={styles.primary}>
+          <Link
+            to="/toefl"
+            className={`${button.btn} ${button.primary} ${button.md}`}
+          >
             Start practicing
           </Link>
-          <Link to="/trial" className={styles.secondary}>
+          <Link
+            to="/trial"
+            className={`${button.btn} ${button.secondary} ${button.md}`}
+          >
             Take a practice test
           </Link>
         </div>

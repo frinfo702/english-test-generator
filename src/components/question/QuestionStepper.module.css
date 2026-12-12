@@ -1,9 +1,9 @@
 /* Passage on the left stays put while the right pane steps through its
- * questions one at a time. */
+ * questions one at a time. Both sit on flat grey panels. */
 .split {
   display: grid;
   grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
-  gap: var(--spacing-8);
+  gap: var(--spacing-6);
   align-items: start;
 }
 
@@ -18,39 +18,35 @@
 }
 
 .qBlock {
-  background: var(--color-surface);
-  border: 1px solid var(--color-border);
+  background: var(--color-surface-subtle);
   border-radius: var(--radius-panel);
   padding: var(--spacing-6);
   display: flex;
   flex-direction: column;
-  gap: var(--spacing-md);
+  gap: var(--spacing-4);
 }
 
 .qHeader {
   display: flex;
   align-items: center;
-  gap: var(--spacing-sm);
+  gap: var(--spacing-2);
   flex-wrap: wrap;
 }
 
 .qNum {
-  font-family: var(--font-mono);
-  font-variant-numeric: tabular-nums;
-  min-width: 28px;
-  height: 24px;
-  padding: 0 6px;
-  border-radius: var(--radius-xs);
-  border: none;
-  background: transparent;
-  border: 1px solid var(--color-border-strong);
-  color: var(--color-ink-secondary);
-  font-weight: var(--font-medium);
-  font-size: var(--text-xs);
-  display: flex;
+  display: inline-flex;
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
+  min-width: 26px;
+  height: 26px;
+  padding: 0 7px;
+  border-radius: var(--radius-full);
+  background: var(--color-surface);
+  color: var(--color-ink-secondary);
+  font-size: 13px;
+  font-weight: var(--font-medium);
+  font-variant-numeric: tabular-nums;
 }
 
 .stem {
@@ -64,52 +60,67 @@
 .options {
   display: flex;
   flex-direction: column;
-  gap: var(--spacing-sm);
+  gap: var(--spacing-2);
 }
 
 .option {
   display: flex;
   align-items: flex-start;
   gap: 14px;
-  padding: 12px var(--spacing-md);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-sm);
+  padding: 13px 16px;
+  border: 0;
+  border-radius: 10px;
   background: var(--color-surface);
+  color: var(--color-ink);
   text-align: left;
   font-size: var(--text-base);
   line-height: 1.5;
+  cursor: pointer;
   transition:
-    border-color var(--duration-fast) var(--ease-out),
-    background var(--duration-fast) var(--ease-out);
+    box-shadow var(--duration-fast) ease,
+    background-color var(--duration-fast) ease,
+    transform 160ms var(--ease-out);
 }
 
-.option:hover {
-  border-color: var(--color-border-strong);
-  background: var(--color-surface-hover);
+@media (hover: hover) and (pointer: fine) {
+  .option:hover {
+    box-shadow: inset 0 0 0 1px var(--color-border-strong);
+  }
 }
-.option.selected {
-  border-color: var(--color-ink);
-  background: var(--color-surface);
-  box-shadow: inset 3px 0 0 var(--color-ink);
+
+.option:active {
+  transform: scale(0.99);
 }
-.option.correctOpt {
-  border-color: var(--color-success);
+
+.option:focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring);
+}
+
+.option.selected,
+.option.selected:hover {
+  box-shadow: inset 0 0 0 1.5px var(--color-ink);
+}
+
+.option.correctOpt,
+.option.correctOpt:hover {
   background: var(--color-success-subtle);
-  box-shadow: inset 3px 0 0 var(--color-success);
+  box-shadow: inset 0 0 0 1.5px var(--color-success);
 }
-.option.wrongOpt {
-  border-color: var(--color-error);
+
+.option.wrongOpt,
+.option.wrongOpt:hover {
   background: var(--color-error-subtle);
-  box-shadow: inset 3px 0 0 var(--color-error);
+  box-shadow: inset 0 0 0 1.5px var(--color-error);
 }
 
 .optLabel {
-  font-family: var(--font-mono);
+  min-width: 14px;
+  flex-shrink: 0;
   font-size: var(--text-sm);
   font-weight: var(--font-medium);
   line-height: 1.75;
   color: var(--color-ink-tertiary);
-  min-width: 14px;
 }
 
 .selected .optLabel {
@@ -126,8 +137,6 @@
   align-items: center;
   gap: var(--spacing-4);
   margin-top: var(--spacing-8);
-  padding: var(--spacing-4) 0;
-  border-top: var(--rule);
 }
 
 .navBar > :first-child {
@@ -156,48 +165,62 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  border: 1px solid var(--color-border-strong);
+  border: 0;
   border-radius: var(--radius-sm);
-  background: transparent;
-  color: var(--color-ink-secondary);
-  font-family: var(--font-mono);
-  font-size: var(--text-xs);
+  background: var(--color-surface-subtle);
+  color: var(--color-ink-tertiary);
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: var(--font-medium);
   font-variant-numeric: tabular-nums;
+  cursor: pointer;
   transition:
-    border-color var(--duration-fast) var(--ease-out),
-    background var(--duration-fast) var(--ease-out);
+    background-color var(--duration-fast) ease,
+    color var(--duration-fast) ease,
+    transform 160ms var(--ease-out);
 }
-.navDot:hover {
-  border-color: var(--color-ink);
+
+@media (hover: hover) and (pointer: fine) {
+  .navDot:hover {
+    background: var(--color-surface-hover);
+    color: var(--color-ink);
+  }
 }
+
+.navDot:active {
+  transform: scale(0.97);
+}
+
+.navDot:focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring);
+}
+
 .navDot.navAnswered {
   background: var(--color-surface-hover);
   color: var(--color-ink);
 }
 .navDot.navCorrect {
-  border-color: var(--color-success);
   background: var(--color-success-subtle);
   color: var(--color-success);
 }
 .navDot.navWrong {
-  border-color: var(--color-error);
   background: var(--color-error-subtle);
   color: var(--color-error);
 }
 .navDot.navCurrent:not(.navCorrect):not(.navWrong) {
-  border-color: var(--color-ink);
   background: var(--color-ink);
   color: var(--color-ink-inverse);
 }
-/* Graded: keep the verdict colour, mark "current" with a second ring. */
+/* Graded: keep the verdict colour, mark "current" with a ring. */
 .navDot.navCurrent:is(.navCorrect, .navWrong) {
-  box-shadow: 0 0 0 1px currentColor;
+  box-shadow: inset 0 0 0 1.5px currentColor;
 }
 
 @media (max-width: 860px) {
   .split {
     grid-template-columns: minmax(0, 1fr);
-    gap: var(--spacing-5);
+    gap: var(--spacing-4);
   }
   .rightPane {
     position: static;
@@ -207,7 +230,6 @@
 @media (max-width: 620px) {
   .navBar {
     grid-template-columns: 1fr 1fr;
-    padding: var(--spacing-3) 0;
   }
   .navGroups {
     order: -1;

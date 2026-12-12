@@ -22,8 +22,10 @@
 .ghostInner {
   width: 100%;
   height: 100%;
-  background: var(--color-surface);
-  border: 1px solid var(--color-border);
+  /* Grey like the panel in front; the white ring keeps each edge readable
+   * where the cards overlap. */
+  background: var(--color-surface-subtle);
+  box-shadow: 0 0 0 1px var(--color-surface);
   border-radius: var(--radius-panel);
   transform-origin: 50% 100%;
 }

@@ -8,6 +8,7 @@ import {
   scoreTrial,
   trialTitle,
 } from "../../lib/trial";
+import { SECTION_HUES } from "./BandTrack";
 import styles from "./Trial.module.css";
 
 const BandTrendChart = lazy(() =>
@@ -15,13 +16,6 @@ const BandTrendChart = lazy(() =>
     default: m.BandTrendChart,
   })),
 );
-
-const SECTION_HUES = {
-  reading: "--color-reading",
-  listening: "--color-listening",
-  writing: "--color-writing",
-  speaking: "--color-speaking",
-} as const;
 
 export function PracticeTestsPanel({ attempts }: { attempts: Attempt[] }) {
   const byId = new Map(attempts.map((a) => [a.id, a]));

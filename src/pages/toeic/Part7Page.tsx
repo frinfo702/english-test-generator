@@ -108,7 +108,6 @@ export function Part7Page() {
 
       <SectionHeader
         title="Part 7: Reading Comprehension"
-        subtitle="Read the passage(s) and answer the questions."
         backTo="/toeic"
         actions={
           <Button
@@ -169,7 +168,7 @@ export function Part7Page() {
               return (
                 <div key={q.id} className={styles.qBlock}>
                   <div className={styles.qHeader}>
-                    <span className={styles.qNum}>{idx + 1}</span>
+                    <span className="doc-item-num">{idx + 1}</span>
                   </div>
                   <p className={styles.stem}>{q.stem}</p>
                   <div className={styles.options}>
@@ -177,16 +176,18 @@ export function Part7Page() {
                       <button
                         key={opt}
                         className={[
-                          styles.option,
-                          sel === opt ? styles.selected : "",
-                          graded && opt === q.correct ? styles.correctOpt : "",
+                          "doc-option",
+                          sel === opt ? "doc-option-selected" : "",
+                          graded && opt === q.correct
+                            ? "doc-option-correct"
+                            : "",
                           graded && sel === opt && opt !== q.correct
-                            ? styles.wrongOpt
+                            ? "doc-option-wrong"
                             : "",
                         ].join(" ")}
                         onClick={() => handleSelect(q.id, opt)}
                       >
-                        <span className={styles.optLabel}>{opt}</span>
+                        <span className="doc-option-label">{opt}</span>
                         {q.options[opt]}
                       </button>
                     ))}

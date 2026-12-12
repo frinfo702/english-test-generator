@@ -1,6 +1,6 @@
-/* The lead visual: a line-art score card on a quiet stage, drawn by
- * ScoreDrawing in AiScoringPage.tsx. Ink strokes for the card, the signal
- * coral for the score itself. */
+/* The lead visual: a line-art score card on a grey panel, drawn by
+ * ScoreDrawing in AiScoringPage.tsx. Ink only: faint strokes for the card,
+ * full ink for the score itself. */
 
 .figure {
   margin: var(--spacing-8) 0 var(--spacing-12);
@@ -9,9 +9,8 @@
 .stage {
   position: relative;
   height: 300px;
-  background: var(--stage-bg);
-  border: 1px solid var(--color-border);
   border-radius: var(--radius-panel);
+  background: var(--stage-bg);
   overflow: hidden;
 }
 
@@ -64,20 +63,19 @@
 }
 
 .signal {
-  stroke: var(--color-signal);
+  stroke: var(--stage-ink);
   stroke-width: 8;
 }
 
 .score {
   fill: var(--stage-lime);
-  font-family: var(--font-mono);
-  font-size: 15px;
-  font-weight: 700;
+  font-family: var(--font-display);
+  font-size: 17px;
 }
 
 .spark,
 .dot {
-  fill: var(--color-signal);
+  fill: var(--stage-ink);
 }
 
 .score,

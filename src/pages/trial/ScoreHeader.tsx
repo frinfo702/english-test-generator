@@ -1,5 +1,4 @@
 import { SectionHeader } from "../../components/layout/SectionHeader";
-import { ScorePips } from "../../components/pixel/ScorePips";
 import {
   formatBand,
   type Estimate,
@@ -7,9 +6,10 @@ import {
   type SectionKey,
   type TrialResult,
 } from "../../lib/trial";
+import { BandTrack } from "./BandTrack";
 import styles from "./Trial.module.css";
 
-/** The report's header: page title, then one frosted panel with the band. */
+/** The report's header: page title, then one grey panel with the band. */
 export function ScoreHeader({
   title,
   date,
@@ -29,10 +29,7 @@ export function ScoreHeader({
   const stats = [
     ...(single
       ? [{ label: "Points", value: `${single.points} / ${single.max}` }]
-      : result.sections.map((s) => ({
-          label: s.label,
-          value: formatBand(s.band),
-        }))),
+      : []),
     ...(route
       ? [{ label: "Module 2", value: route === "hard" ? "Harder" : "Easier" }]
       : []),
@@ -52,33 +49,37 @@ export function ScoreHeader({
     <>
       <SectionHeader
         title={title}
-        subtitle={`Score report · ${when} · ${single ? single.label : "Full test"}`}
+        subtitle={`${when} · ${single ? single.label : "Full test"}`}
         backTo="/trial"
       />
-      <section className={`glass ${styles.scoreHeader}`} aria-label="Score">
-        <dl className={styles.stats}>
-          {stats.map((s) => (
-            <div key={s.label} className={styles.stat}>
-              <dt>{s.label}</dt>
-              <dd>{s.value}</dd>
-            </div>
-          ))}
-        </dl>
-        <div className={styles.scoreCard}>
-          <p className="micro-label">Band</p>
-          <p className={styles.bigScore}>
+      <section className={styles.scorePanel} aria-label="Score">
+        <div className={styles.scoreTop}>
+          <p className={`${styles.bigScore} tnum`}>
             {formatBand(total)}
             <span>/ 6</span>
           </p>
-          <ol className={styles.pipStrip} aria-label="Section bands">
+          <dl className={styles.stats}>
+            {stats.map((s) => (
+              <div key={s.label}>
+                <dt className={styles.statLabel}>{s.label}</dt>
+                <dd className="tnum">{s.value}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+        {single ? (
+          <BandTrack section={single.key} band={single.band} />
+        ) : (
+          <ul className={styles.sectionBands}>
             {result.sections.map((s) => (
               <li key={s.key}>
-                <span>{s.label}</span>
-                <ScorePips score={s.band} max={6} />
+                <span className={styles.statLabel}>{s.label}</span>
+                <b className="tnum">{formatBand(s.band)}</b>
+                <BandTrack section={s.key} band={s.band} />
               </li>
             ))}
-          </ol>
-        </div>
+          </ul>
+        )}
       </section>
     </>
   );

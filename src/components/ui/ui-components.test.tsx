@@ -10,7 +10,6 @@ import { GradingRequestPanel } from "./GradingRequestPanel";
 import { LoadingSpinner } from "./LoadingSpinner";
 import { ProgressBar } from "./ProgressBar";
 import { SpeedControl } from "./SpeedControl";
-import { ThemeToggle } from "./ThemeToggle";
 import { PixelTimer } from "./PixelTimer";
 
 describe("ui components", () => {
@@ -169,7 +168,7 @@ describe("ui components", () => {
       />,
     );
 
-    fireEvent.click(screen.getByRole("button", { name: "Copy Text" }));
+    fireEvent.click(screen.getByRole("button", { name: "Copy text" }));
     expect(onCopy).toHaveBeenCalledTimes(1);
     expect(screen.getByText("Saving your response locally...")).toBeTruthy();
     expect(screen.getByText("Copy failed")).toBeTruthy();
@@ -211,8 +210,9 @@ describe("ui components", () => {
   it("renders HeaderClock as a live timer", () => {
     render(<HeaderClock display="03:21" running={false} />);
 
-    expect(screen.getByRole("timer").textContent).toContain("TIME");
-    expect(screen.getByRole("timer").textContent).toContain("03:21");
+    expect(screen.getByRole("timer", { name: "Time" }).textContent).toBe(
+      "03:21",
+    );
   });
 
   it("swaps the front card when CardStack moves to another item", () => {
@@ -230,20 +230,5 @@ describe("ui components", () => {
     );
     expect(screen.getByText("Sentence two")).toBeTruthy();
     expect(screen.queryByText("Sentence one")).toBeNull();
-  });
-
-  it("toggles the document theme from the switch", () => {
-    document.documentElement.removeAttribute("data-theme");
-    render(<ThemeToggle />);
-
-    const toggle = screen.getByRole("switch", { name: "Dark mode" });
-    expect(toggle.getAttribute("aria-checked")).toBe("false");
-
-    fireEvent.click(toggle);
-    expect(toggle.getAttribute("aria-checked")).toBe("true");
-    expect(document.documentElement.getAttribute("data-theme")).toBe("dark");
-
-    document.documentElement.removeAttribute("data-theme");
-    localStorage.clear();
   });
 });

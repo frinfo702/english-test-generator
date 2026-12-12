@@ -27,7 +27,6 @@ export function ConversationPage() {
       layout="talk"
       listenPrompt={conversationPrompt}
       title="Listen to a Conversation"
-      subtitle="Listen to the audio and answer the questions."
       backTo="/toefl"
       showSpeedControl
     />
@@ -54,7 +53,6 @@ export function LecturePage() {
       layout="talk"
       listenPrompt={lecturePrompt}
       title="Listen to a Lecture"
-      subtitle="Listen to the audio and answer the questions."
       backTo="/toefl"
       showSpeedControl
     />
@@ -79,7 +77,6 @@ export function AnnouncementPage() {
       layout="talk"
       listenPrompt={announcementPrompt}
       title="Listen to an Announcement"
-      subtitle="Listen to the audio and answer the questions."
       backTo="/toefl"
       showSpeedControl
     />

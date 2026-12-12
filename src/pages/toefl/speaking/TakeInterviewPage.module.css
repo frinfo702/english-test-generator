@@ -6,11 +6,13 @@
 /* ---- Main card ---- */
 
 .card {
+  /* Secondary buttons need the white fill on a grey panel; Button reads this
+   * once it supports it (see the rebrand report). */
+  --button-secondary-bg: var(--color-surface);
   max-width: var(--max-reading);
   margin: 0 auto;
-  background: var(--color-surface);
-  border: 1px solid var(--color-border);
   border-radius: var(--radius-panel);
+  background: var(--color-surface-subtle);
   padding: var(--spacing-8);
   display: flex;
   flex-direction: column;
@@ -25,24 +27,19 @@
 }
 
 .qNum {
-  font-family: var(--font-mono);
-  font-size: var(--text-2xs);
-  font-weight: var(--font-medium);
-  letter-spacing: var(--tracking-meta);
-  text-transform: uppercase;
+  font-size: 13px;
   color: var(--color-ink-tertiary);
   font-variant-numeric: tabular-nums;
 }
 
+/* Where the text would be: a white field on the sheet, holding the status. */
 .questionHidden {
-  font-family: var(--font-sans);
   font-size: var(--text-base);
   color: var(--color-ink-tertiary);
   line-height: var(--lh-normal);
   padding: var(--spacing-6);
-  background: transparent;
-  border: 1px dashed var(--color-border-strong);
-  border-radius: var(--radius-sm);
+  border-radius: 10px;
+  background: var(--color-surface);
   text-align: center;
 }
 
@@ -54,19 +51,13 @@
   align-items: flex-start;
   gap: var(--spacing-4);
   padding: var(--spacing-5) 0 0;
-  border-top: var(--rule);
+  border-top: 1px solid var(--color-surface);
 }
 
 .preNote {
   color: var(--color-ink-secondary);
   font-size: var(--text-sm);
   line-height: var(--lh-normal);
-}
-
-.listeningBox {
-  display: flex;
-  flex-direction: column;
-  gap: var(--spacing-4);
 }
 
 .answerArea {
@@ -79,23 +70,9 @@
   align-self: center;
 }
 
-.resultCard {
-  max-width: var(--max-reading);
-  margin: 0 auto;
-  background: var(--color-surface);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-panel);
-  padding: var(--spacing-8);
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: var(--spacing-4);
-}
-
 @media (max-width: 640px) {
-  .card,
-  .resultCard {
-    padding: var(--spacing-4);
+  .card {
+    padding: var(--spacing-5);
   }
 }
 
@@ -105,8 +82,8 @@
   display: flex;
   align-items: center;
   gap: var(--spacing-4);
-  padding: var(--spacing-4) 0;
-  border-bottom: var(--rule);
+  padding-bottom: var(--spacing-4);
+  border-bottom: 1px solid var(--color-surface);
 }
 
 .avatarWrap {
@@ -120,8 +97,7 @@
 .avatarFallback {
   width: 56px;
   height: 56px;
-  border-radius: var(--radius-full);
-  border: 1px solid var(--color-border-strong);
+  border-radius: 50%;
   display: block;
   object-fit: cover;
 }
@@ -132,15 +108,15 @@
   justify-content: center;
   font-family: var(--font-display);
   font-size: var(--text-lg);
-  font-weight: var(--font-normal);
   background: var(--color-surface);
   color: var(--color-ink-secondary);
 }
 
+/* Red: the interviewer's audio is live. */
 .speakingRing {
   position: absolute;
   inset: -4px;
-  border-radius: var(--radius-full);
+  border-radius: 50%;
   border: 2px solid var(--color-accent);
   animation: pulseRing 1.4s var(--ease-in-out) infinite;
   pointer-events: none;
@@ -167,36 +143,35 @@
 
 .interviewerName {
   font-family: var(--font-display);
-  font-size: var(--text-base);
-  font-weight: var(--font-normal);
-  letter-spacing: -0.01em;
+  font-size: var(--text-lg);
+  line-height: 1.25;
 }
 
 .interviewerRole {
-  font-family: var(--font-sans);
-  font-size: var(--text-2xs);
-  color: var(--color-ink-tertiary);
-}
-
-.interviewerHint {
-  font-family: var(--font-sans);
-  font-size: var(--text-2xs);
+  font-size: 13px;
   color: var(--color-ink-tertiary);
 }
 
 /* ---- Transcript disclosure ---- */
 
 .transcriptDetails {
-  border-top: var(--rule);
+  border-top: 1px solid var(--color-surface);
   padding-top: var(--spacing-3);
 }
 
 .transcriptSummary {
+  width: fit-content;
   cursor: pointer;
-  font-family: var(--font-sans);
-  font-size: var(--text-2xs);
+  font-size: 13px;
   color: var(--color-ink-tertiary);
   list-style: none;
+  transition: color var(--duration-fast) ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .transcriptSummary:hover {
+    color: var(--color-ink);
+  }
 }
 
 .transcriptSummary::-webkit-details-marker {
@@ -225,14 +200,11 @@
 }
 
 .transcriptLabel {
-  font-family: var(--font-sans);
-  font-size: var(--text-2xs);
-  font-weight: var(--font-medium);
+  font-size: 13px;
   color: var(--color-ink-tertiary);
 }
 
 .scenarioLine {
-  font-family: var(--font-sans);
   font-size: var(--text-base);
   line-height: var(--lh-doc);
   color: var(--color-ink);
@@ -243,4 +215,11 @@
   align-items: center;
   gap: var(--spacing-3);
   flex-wrap: wrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .speakingRing {
+    animation: none;
+    opacity: 0.9;
+  }
 }

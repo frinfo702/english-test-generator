@@ -26,7 +26,7 @@ describe("EstimateCard", () => {
       sections: { speaking: 5, reading: null },
     });
     expect(screen.getByText("/ goal 4.5")).toBeTruthy();
-    expect(screen.getByText("goal 5")).toBeTruthy();
+    expect(screen.getByText("/ goal 5")).toBeTruthy();
     expect(screen.getByRole("button", { name: "Edit goal" })).toBeTruthy();
   });
 

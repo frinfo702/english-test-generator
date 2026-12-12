@@ -35,7 +35,13 @@ describe("SettingsPage", () => {
     const headings = screen
       .getAllByRole("heading", { level: 2 })
       .map((h) => h.textContent);
-    expect(headings).toEqual(["AI scoring", "Speech keys", "Premium", "Data"]);
+    expect(headings).toEqual([
+      "AI scoring",
+      "Speech keys",
+      "Premium",
+      "Data",
+      "Appearance",
+    ]);
     const data = screen.getByRole("region", { name: "Data" });
     expect(within(data).getByRole("button", { name: /Export/ })).toBeTruthy();
     expect(within(data).getByRole("button", { name: /Import/ })).toBeTruthy();
@@ -140,9 +146,7 @@ describe("SettingsPage", () => {
     vi.stubGlobal("fetch", fetchMock);
     renderPage();
     const premium = screen.getByRole("region", { name: "Premium" });
-    expect(
-      within(premium).getByRole("button", { name: "Coming soon" }),
-    ).toHaveProperty("disabled", true);
+    expect(within(premium).getByText(/Coming soon/)).toBeTruthy();
 
     const redeem = (code: string) => {
       fireEvent.change(within(premium).getByLabelText("Early access code"), {
@@ -163,5 +167,19 @@ describe("SettingsPage", () => {
     expect(fetchMock.mock.calls[1][1].headers).toEqual({
       "X-Access-Code": "EA-GOOD-1234",
     });
+  });
+
+  it("switches the theme from Appearance", () => {
+    document.documentElement.removeAttribute("data-theme");
+    renderPage();
+    const group = screen.getByRole("radiogroup", { name: "Theme" });
+    fireEvent.click(within(group).getByRole("radio", { name: "Dark" }));
+    expect(document.documentElement.getAttribute("data-theme")).toBe("dark");
+    expect(within(group).getByRole("radio", { name: "Dark" })).toHaveProperty(
+      "checked",
+      true,
+    );
+    document.documentElement.removeAttribute("data-theme");
+    localStorage.clear();
   });
 });

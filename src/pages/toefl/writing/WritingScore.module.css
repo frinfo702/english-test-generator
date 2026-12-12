@@ -1,11 +1,11 @@
-/* One solid sheet under the response: the report reads top-down. */
+/* One grey panel under the response: the report reads top-down. */
 .sheet {
   display: flex;
   flex-direction: column;
   gap: var(--spacing-4);
-  padding: var(--spacing-6);
-  border-top: var(--rule);
-  background: var(--color-surface);
+  padding: var(--doc-padding);
+  border-radius: var(--radius-panel);
+  background: var(--color-surface-subtle);
 }
 
 .head {
@@ -19,14 +19,13 @@
 .score {
   font-family: var(--font-display);
   font-size: var(--text-5xl);
-  font-weight: var(--font-light);
+  font-weight: var(--font-normal);
   letter-spacing: var(--tracking-display);
   line-height: var(--lh-tight);
   font-variant-numeric: tabular-nums;
 }
 
 .score span {
-  font-family: var(--font-mono);
   font-size: var(--text-lg);
   letter-spacing: 0;
   color: var(--color-ink-tertiary);
@@ -93,17 +92,17 @@
 }
 
 .tips li::before {
-  content: counter(tip, decimal-leading-zero);
-  font-family: var(--font-mono);
-  font-size: var(--text-2xs);
-  line-height: 2.2;
+  content: counter(tip);
+  font-size: 13px;
+  line-height: 1.85;
+  font-variant-numeric: tabular-nums;
   color: var(--color-ink-tertiary);
 }
 
 .full summary {
   width: fit-content;
   cursor: pointer;
-  font-size: var(--text-sm);
+  font-size: 13px;
   color: var(--color-ink-secondary);
 }
 
@@ -155,7 +154,7 @@
   grid-template-columns: minmax(0, 1fr) auto 2.5rem;
   align-items: center;
   gap: var(--spacing-1) var(--spacing-3);
-  border-top: 1px solid var(--color-border);
+  border-top: 1px solid var(--color-surface);
   padding-top: var(--spacing-3);
 }
 
@@ -166,7 +165,6 @@
 
 .criterionPoints {
   text-align: right;
-  font-family: var(--font-mono);
   font-size: var(--text-sm);
   font-variant-numeric: tabular-nums;
   color: var(--color-ink-secondary);

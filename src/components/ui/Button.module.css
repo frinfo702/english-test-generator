@@ -1,35 +1,30 @@
-/* Controls are type with a frame. Primary is ink — the one loud control on a
- * page; accent (signal orange) is reserved for live actions like recording. */
+/* Controls are borderless fills. Primary is ink, the one loud control on a
+ * page; secondary is the grey panel fill; accent (red) is for live actions
+ * like recording. */
 
 .btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 8px;
-  border: 1px solid transparent;
-  /* Pill where controls are few (header, page CTA); a dense page such as
-   * Settings sets --control-radius to a small rect. */
+  border: 0;
   border-radius: var(--control-radius, var(--radius-full));
   font-weight: var(--font-medium);
   font-family: var(--font-sans);
   transition:
-    background var(--duration-fast) var(--ease-out),
-    border-color var(--duration-fast) var(--ease-out),
-    color var(--duration-fast) var(--ease-out),
-    box-shadow var(--duration-fast) var(--ease-out),
-    transform var(--duration-fast) var(--ease-out),
-    opacity var(--duration-fast) var(--ease-out);
+    background-color var(--duration-fast) ease,
+    color var(--duration-fast) ease,
+    transform 160ms var(--ease-out);
   white-space: nowrap;
   line-height: 1;
   cursor: pointer;
   position: relative;
   user-select: none;
   -webkit-user-select: none;
-  letter-spacing: -0.01em;
 }
 
 .btn:active:not(:disabled) {
-  transform: scale(0.985);
+  transform: scale(0.97);
 }
 
 .btn:disabled {
@@ -45,65 +40,47 @@
 .primary {
   background: var(--color-action);
   color: var(--color-action-inverse);
-  border-color: var(--color-action);
 }
 
-.primary:hover:not(:disabled) {
-  background: var(--color-action-hover);
-  border-color: var(--color-action-hover);
-  color: var(--color-action-inverse);
-}
-
+/* A grey panel sets --button-secondary-bg to white so the button shows. */
 .secondary {
-  background: transparent;
+  background: var(--button-secondary-bg, var(--color-surface-subtle));
   color: var(--color-ink);
-  border-color: var(--color-border-strong);
-}
-
-.secondary:hover:not(:disabled) {
-  background: var(--color-surface-hover);
-  border-color: var(--color-ink);
-  color: var(--color-ink);
-}
-
-.secondary:active:not(:disabled) {
-  background: var(--color-surface-subtle);
 }
 
 .ghost {
   background: transparent;
   color: var(--color-ink-secondary);
-  border-color: transparent;
-}
-
-.ghost:hover:not(:disabled) {
-  background: var(--color-surface-hover);
-  color: var(--color-ink);
-}
-
-.ghost:active:not(:disabled) {
-  background: var(--color-surface-subtle);
 }
 
 .danger {
   background: var(--color-error);
   color: var(--color-on-danger);
-  border-color: var(--color-error);
-}
-
-.danger:hover:not(:disabled) {
-  filter: brightness(0.92);
 }
 
 .accent {
   background: var(--color-accent);
   color: var(--color-on-accent);
-  border-color: var(--color-accent);
 }
 
-.accent:hover:not(:disabled) {
-  background: var(--color-accent-hover);
-  border-color: var(--color-accent-hover);
+@media (hover: hover) and (pointer: fine) {
+  .primary:hover:not(:disabled) {
+    background: var(--color-action-hover);
+  }
+
+  .secondary:hover:not(:disabled),
+  .ghost:hover:not(:disabled) {
+    background: var(--color-surface-hover);
+    color: var(--color-ink);
+  }
+
+  .danger:hover:not(:disabled) {
+    filter: brightness(0.92);
+  }
+
+  .accent:hover:not(:disabled) {
+    background: var(--color-accent-hover);
+  }
 }
 
 .sm {

@@ -3,7 +3,7 @@ import styles from "./Toaster.module.css";
 
 /**
  * The one toast stack, mounted once in AppShell. Sonner keeps positioning,
- * stacking and swipe; the look is ours (a small frosted panel), so its own
+ * stacking and swipe; the look is ours (a small floating panel), so its own
  * styles are off and the theme comes from our tokens, not its `theme` prop.
  */
 export function Toaster() {

@@ -1,42 +1,38 @@
-/* Page head: back control, a confident display title, one line of context.
- * The title carries the hierarchy; nothing around it is boxed. */
+/* Page head: an optional back control, a serif title, one line of context.
+ * Nothing around it is boxed. */
 
 .wrapper {
-  margin-bottom: clamp(40px, 5vw, 64px);
-  padding-top: var(--spacing-2);
+  margin-bottom: var(--spacing-10);
 }
 
 .top {
   display: flex;
-  align-items: flex-start;
-  gap: var(--spacing-4);
+  align-items: center;
+  gap: var(--spacing-3);
 }
 
 .back {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: var(--control-h-md);
-  height: var(--control-h-md);
-  margin-top: 4px;
-  background: transparent;
-  border: 1px solid var(--color-border-strong);
+  flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 0;
   border-radius: 50%;
+  background: var(--color-surface-subtle);
   color: var(--color-ink);
   cursor: pointer;
   transition:
-    border-color var(--duration-base) var(--ease-out),
-    color var(--duration-base) var(--ease-out),
-    background var(--duration-base) var(--ease-out),
-    transform var(--duration-fast) var(--ease-out);
-  flex-shrink: 0;
-  padding: 0;
+    background-color var(--duration-fast) ease,
+    transform 160ms var(--ease-out);
 }
 
-.back:hover {
-  border-color: var(--color-ink);
-  background: var(--color-surface-hover);
-  color: var(--color-ink);
+@media (hover: hover) and (pointer: fine) {
+  .back:hover {
+    background: var(--color-surface-hover);
+  }
 }
 
 .back:active {
@@ -53,57 +49,43 @@
   align-items: center;
   gap: var(--spacing-2);
   flex-shrink: 0;
-  margin-top: 4px;
 }
 
 .title {
   font-family: var(--font-display);
-  font-size: clamp(38px, 4.4vw, 58px);
-  font-weight: var(--font-light);
+  font-size: clamp(28px, 3.2vw, 36px);
+  font-weight: var(--font-normal);
+  line-height: 1.15;
+  letter-spacing: var(--tracking-display);
   color: var(--color-ink);
-  letter-spacing: -0.04em;
-  line-height: 0.98;
 }
 
 .subtitle {
-  margin-top: var(--spacing-4);
-  color: var(--color-ink-secondary);
-  font-size: var(--text-lg);
-  line-height: 1.45;
+  margin-top: var(--spacing-2);
   max-width: 64ch;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--color-ink-secondary);
+}
+
+/* With a back button the subtitle lines up under the title, not the button. */
+.back + .titles .subtitle {
+  margin-top: var(--spacing-1);
 }
 
 @media (max-width: 700px) {
-  .title {
-    font-size: clamp(34px, 9vw, 46px);
-  }
-
-  .subtitle {
-    margin-top: var(--spacing-2);
-    font-size: var(--text-sm);
-  }
-
-  /* Actions drop to their own row so the title keeps the full width. */
   .top {
     flex-wrap: wrap;
-    gap: var(--spacing-3);
   }
 
   .titles {
-    flex: 1 1 calc(100% - 54px);
+    flex: 1 1 calc(100% - 44px);
   }
 
+  /* Actions drop to their own row so the title keeps the full width. */
   .actions {
     flex: 1 1 100%;
     flex-wrap: wrap;
-    margin-top: 0;
-    padding-left: 54px;
-  }
-
-  .back {
-    width: var(--control-h-sm);
-    height: var(--control-h-sm);
-    margin-top: 0;
   }
 
   .wrapper {

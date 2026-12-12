@@ -223,7 +223,6 @@ export function ListenResponsePage() {
       )}
       <SectionHeader
         title="Listen and Choose a Response"
-        subtitle="Listen to each utterance and choose the best response."
         backTo="/toefl"
         actions={
           <Button

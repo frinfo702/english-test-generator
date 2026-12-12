@@ -51,7 +51,6 @@ export interface ListeningProblemData {
 interface ListeningTaskBaseProps {
   taskId: TaskId;
   title: string;
-  subtitle: string;
   backTo: string;
   readQuestionsAloud?: boolean;
   showSpeedControl?: boolean;
@@ -82,7 +81,6 @@ function speakerCount(data: ListeningProblemData): number {
 export function ListeningTaskBase({
   taskId,
   title,
-  subtitle,
   backTo,
   readQuestionsAloud,
   showSpeedControl,
@@ -279,7 +277,6 @@ export function ListeningTaskBase({
       )}
       <SectionHeader
         title={title}
-        subtitle={subtitle}
         backTo={backTo}
         actions={
           <Button
