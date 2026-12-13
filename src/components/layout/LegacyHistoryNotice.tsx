@@ -60,7 +60,7 @@ export function LegacyHistoryNotice({
           </h2>
           <p className={styles.body}>
             Moved {records}. Your history lives only in this browser, so export
-            a backup from the Dashboard to keep a copy.
+            a backup in Settings to keep a copy.
           </p>
           <div className={styles.actions}>
             <Button

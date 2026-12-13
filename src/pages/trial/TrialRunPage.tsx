@@ -213,21 +213,19 @@ export function TrialRunPage({
     }));
     return (
       <div className={styles.intro}>
-        <p className="micro-label">
+        <p className={styles.label}>
           Section {position + 1} of {sections.length}
         </p>
         <h1 className={styles.introTitle}>{section.label}</h1>
         <p className={styles.body}>
-          You have <strong>{formatMinutes(section.minutes)}</strong> for this
-          section. The clock keeps running if you leave or reload the page, and
-          the section ends when time is up. You won't see whether your answers
-          are correct until the end of the test.
+          You have <strong>{formatMinutes(section.minutes)}</strong>. The clock
+          keeps running if you leave or reload the page. Answers stay hidden
+          until the end of the test.
         </p>
         {section.adaptive && (
           <p className={styles.body}>
-            This section has <strong>two modules</strong>. How you do on Module
-            1 decides whether Module 2 is easier or harder, and only the harder
-            Module 2 can lead to the top bands.
+            <strong>Two modules.</strong> Module 1 decides whether Module 2 is
+            easier or harder, and only the harder one reaches the top bands.
           </p>
         )}
         <ul className={styles.taskList}>

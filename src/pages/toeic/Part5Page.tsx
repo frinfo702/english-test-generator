@@ -116,7 +116,6 @@ export function Part5Page() {
 
       <SectionHeader
         title="Part 5: Incomplete Sentences"
-        subtitle="Choose the best word or phrase for each blank."
         backTo="/toeic"
         actions={
           <Button
@@ -158,8 +157,9 @@ export function Part5Page() {
           )}
 
           <div className={styles.pageInfo}>
-            Page {page + 1} / {totalPages} (Questions {page * PAGE_SIZE + 1}-
-            {Math.min((page + 1) * PAGE_SIZE, questions.length)})
+            Questions {page * PAGE_SIZE + 1}–
+            {Math.min((page + 1) * PAGE_SIZE, questions.length)} of{" "}
+            {questions.length}
           </div>
           <CardStack index={page} total={totalPages}>
             <div className={styles.questions}>
@@ -168,7 +168,7 @@ export function Part5Page() {
                 return (
                   <div key={q.id} className={styles.qBlock}>
                     <div className={styles.qHeader}>
-                      <span className={styles.qNum}>
+                      <span className="doc-item-num">
                         {page * PAGE_SIZE + idx + 1}
                       </span>
                     </div>
@@ -178,18 +178,18 @@ export function Part5Page() {
                         <button
                           key={opt}
                           className={[
-                            styles.option,
-                            sel === opt ? styles.selected : "",
+                            "doc-option",
+                            sel === opt ? "doc-option-selected" : "",
                             graded && opt === q.correct
-                              ? styles.correctOpt
+                              ? "doc-option-correct"
                               : "",
                             graded && sel === opt && opt !== q.correct
-                              ? styles.wrongOpt
+                              ? "doc-option-wrong"
                               : "",
                           ].join(" ")}
                           onClick={() => handleSelect(q.id, opt)}
                         >
-                          <span className={styles.optLabel}>{opt}</span>
+                          <span className="doc-option-label">{opt}</span>
                           {q.options[opt]}
                         </button>
                       ))}
@@ -209,7 +209,7 @@ export function Part5Page() {
           <div className={styles.pageNav}>
             {page > 0 && (
               <Button variant="secondary" onClick={handlePrevPage}>
-                Previous Page
+                Previous page
               </Button>
             )}
             {page + 1 < totalPages && (

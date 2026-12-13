@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import button from "../../components/ui/Button.module.css";
 import { useLayoutEffect, useRef } from "react";
 // Same journal-entry layout as the introduce and redesign pages.
 import styles from "./IntroducePage.module.css";
@@ -15,7 +16,7 @@ const SECTIONS: { title: string; body: React.ReactNode }[] = [
           note. Speaking answers get an AI score the same way, and practice
           tests are scored too.
         </p>
-        <ul className={styles.chips}>
+        <ul className={styles.list}>
           <li>Write an Email</li>
           <li>Academic Discussion</li>
           <li>Take an Interview</li>
@@ -205,8 +206,7 @@ function ScoreDrawing() {
 export function AiScoringPage() {
   return (
     <article className={styles.page}>
-      <header className={styles.header}>
-        <p className={styles.eyebrow}>Update</p>
+      <header>
         <h1 className={styles.title}>Scored when you finish</h1>
         <p className={styles.meta}>
           English Test Practice team ·{" "}
@@ -235,10 +235,16 @@ export function AiScoringPage() {
       <footer className={styles.cta}>
         <p className={styles.ctaTitle}>Add a key, or keep going without one.</p>
         <div className={styles.ctaLinks}>
-          <Link to="/settings" className={styles.primary}>
+          <Link
+            to="/settings"
+            className={`${button.btn} ${button.primary} ${button.md}`}
+          >
             Add your key
           </Link>
-          <Link to="/trial" className={styles.secondary}>
+          <Link
+            to="/trial"
+            className={`${button.btn} ${button.secondary} ${button.md}`}
+          >
             Take a practice test
           </Link>
         </div>

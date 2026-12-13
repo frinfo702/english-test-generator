@@ -1,6 +1,5 @@
 import { useNavigate } from "react-router-dom";
 import { SectionHeader } from "../../components/layout/SectionHeader";
-import { TestLogo } from "../../components/ui/TestLogo";
 import { Button } from "../../components/ui/Button";
 import {
   TaskMenu,
@@ -11,7 +10,6 @@ const sections: TaskMenuSection[] = [
   {
     key: "reading",
     label: "Reading",
-    color: "var(--color-reading)",
     items: [
       {
         label: "Complete the Words",
@@ -33,7 +31,6 @@ const sections: TaskMenuSection[] = [
   {
     key: "writing",
     label: "Writing",
-    color: "var(--color-writing)",
     items: [
       {
         label: "Build a Sentence",
@@ -55,7 +52,6 @@ const sections: TaskMenuSection[] = [
   {
     key: "listening",
     label: "Listening",
-    color: "var(--color-listening)",
     items: [
       {
         label: "Listen to a Conversation",
@@ -82,7 +78,6 @@ const sections: TaskMenuSection[] = [
   {
     key: "speaking",
     label: "Speaking",
-    color: "var(--color-speaking)",
     items: [
       {
         label: "Listen and Repeat",
@@ -103,9 +98,8 @@ export function ToeflMenuPage() {
   return (
     <div>
       <SectionHeader
-        title={<TestLogo name="TOEFL" />}
-        documentTitle="TOEFL iBT 2026"
-        backTo="/"
+        title="TOEFL iBT 2026"
+        backTo="/practice"
         actions={
           <Button size="sm" onClick={() => navigate("/trial")}>
             Take a practice test

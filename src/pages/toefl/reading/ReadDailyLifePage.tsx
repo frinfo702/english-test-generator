@@ -135,7 +135,6 @@ export function ReadDailyLifePage() {
 
       <SectionHeader
         title="Read in Daily Life"
-        subtitle="Read everyday texts and answer all questions."
         backTo="/toefl"
         actions={
           <Button

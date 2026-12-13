@@ -43,7 +43,7 @@ function buildLatestByProblem(entries: ScoreEntry[]): Map<string, ScoreEntry> {
 export function QuestionSelectorPage({
   taskId,
   title,
-  subtitle = "Pick a question, or start with a random one.",
+  subtitle,
   backTo,
   basePath,
 }: QuestionSelectorPageProps) {

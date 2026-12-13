@@ -103,18 +103,18 @@ export function TrialHomePage() {
     <div>
       <SectionHeader
         title="Practice Test"
-        subtitle="A timed TOEFL iBT run with answers hidden until the end, scored on the 1–6 band scale."
+        subtitle="A timed TOEFL iBT run. Answers stay hidden until the end."
         backTo="/"
       />
 
       <section aria-labelledby="choose-test" className={styles.block}>
-        <h2 id="choose-test" className={`micro-label ${styles.pickHeading}`}>
+        <h2 id="choose-test" className={styles.label}>
           Choose a test
         </h2>
         <div
           role="radiogroup"
           aria-labelledby="choose-test"
-          className={`glass ${styles.modeList}`}
+          className={styles.modeList}
         >
           {MODES.map((m) => (
             <button
@@ -131,7 +131,9 @@ export function TrialHomePage() {
               <PixelRadio on={mode === m.mode} />
               <span className={styles.modeName}>{m.label}</span>
               <span className={styles.modeContents}>{m.contents}</span>
-              <span className={styles.modeTime}>{modeMinutes(m.mode)} min</span>
+              <span className={`${styles.modeTime} tnum`}>
+                {modeMinutes(m.mode)} min
+              </span>
             </button>
           ))}
         </div>

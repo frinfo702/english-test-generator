@@ -3,6 +3,7 @@ import { toast } from "sonner";
 import { SectionHeader } from "../../components/layout/SectionHeader";
 import { PixelIcon } from "../../components/pixel/PixelIcon";
 import { Button } from "../../components/ui/Button";
+import { useTheme } from "../../hooks/useTheme";
 import { MakerLogo } from "../../components/ui/MakerLogo";
 import { PoweredByGateway } from "../../components/ui/VercelMark";
 import {
@@ -67,7 +68,7 @@ function EyeIcon({ open }: { open: boolean }) {
   );
 }
 
-/** One labelled setting in its own frosted panel. */
+/** One labelled setting: a row of its section's panel. */
 function Row({
   label,
   icon,
@@ -149,206 +150,210 @@ function AiScoringSection() {
         <PoweredByGateway prefix="" />
       </header>
 
-      <Row label="Key">
-        {settings.key ? (
-          <div className={styles.saved}>
-            <span className={styles.savedKey}>{maskKey(settings.key)}</span>
-            <Button
-              size="sm"
-              variant="secondary"
-              onClick={() => void verify(settings.key!)}
-              disabled={check.state === "checking"}
-            >
-              Check
-            </Button>
-            <Button
-              size="sm"
-              variant="ghost"
-              onClick={() => {
-                const removed = settings.key!;
-                clearGatewayKey();
-                setCheck({ state: "idle" });
-                refresh();
-                toast("Key removed", {
-                  action: {
-                    label: "Undo",
-                    onClick: () => {
-                      saveGatewayKey(removed);
-                      refresh();
+      <div className={styles.panel}>
+        <Row label="Key">
+          {settings.key ? (
+            <div className={styles.saved}>
+              <span className={styles.savedKey}>{maskKey(settings.key)}</span>
+              <Button
+                size="sm"
+                variant="secondary"
+                onClick={() => void verify(settings.key!)}
+                disabled={check.state === "checking"}
+              >
+                Check
+              </Button>
+              <Button
+                size="sm"
+                variant="ghost"
+                onClick={() => {
+                  const removed = settings.key!;
+                  clearGatewayKey();
+                  setCheck({ state: "idle" });
+                  refresh();
+                  toast("Key removed", {
+                    action: {
+                      label: "Undo",
+                      onClick: () => {
+                        saveGatewayKey(removed);
+                        refresh();
+                      },
                     },
-                  },
-                });
+                  });
+                }}
+              >
+                Remove
+              </Button>
+            </div>
+          ) : (
+            <form
+              className={styles.inline}
+              onSubmit={(e) => {
+                e.preventDefault();
+                void handleSave();
               }}
             >
-              Remove
-            </Button>
-          </div>
-        ) : (
-          <form
-            className={styles.inline}
-            onSubmit={(e) => {
-              e.preventDefault();
-              void handleSave();
-            }}
+              <div className={styles.keyField}>
+                <label className={styles.fill}>
+                  <span className="sr-only">AI Gateway API key</span>
+                  <input
+                    type={reveal ? "text" : "password"}
+                    value={draft}
+                    onChange={(e) => setDraft(e.target.value)}
+                    placeholder="Paste your key"
+                    autoComplete="off"
+                    spellCheck={false}
+                    className={styles.input}
+                  />
+                </label>
+                <button
+                  type="button"
+                  className={styles.reveal}
+                  onClick={() => setReveal((v) => !v)}
+                  aria-pressed={reveal}
+                  aria-label="Show key"
+                >
+                  <EyeIcon open={!reveal} />
+                </button>
+              </div>
+              <Button
+                size="sm"
+                type="submit"
+                variant={draft.trim() ? "primary" : "secondary"}
+                disabled={!draft.trim() || check.state === "checking"}
+              >
+                Save
+              </Button>
+            </form>
+          )}
+          <p className={styles.check} aria-live="polite">
+            {check.state === "checking" && "Checking with AI Gateway…"}
+            {check.state === "ok" &&
+              (check.balance === null
+                ? "Key works."
+                : `Key works · ${usd(check.balance)} credit left.`)}
+            {check.state === "error" && (
+              <span className={styles.checkError}>{check.message}</span>
+            )}
+          </p>
+          <p className={styles.hint}>
+            <a href={CREATE_KEY_URL} target="_blank" rel="noreferrer">
+              Create a key ↗
+            </a>
+          </p>
+        </Row>
+
+        <Row label="Model">
+          <div
+            className={styles.models}
+            role="radiogroup"
+            aria-label="Recommended models"
           >
-            <div className={styles.keyField}>
-              <label className={styles.fill}>
-                <span className="sr-only">AI Gateway API key</span>
+            {RECOMMENDED_MODELS.map((m) => (
+              <label key={m.id} className={styles.model}>
                 <input
-                  type={reveal ? "text" : "password"}
-                  value={draft}
-                  onChange={(e) => setDraft(e.target.value)}
-                  placeholder="Paste your key"
-                  autoComplete="off"
+                  type="radio"
+                  name="model"
+                  checked={settings.model === m.id}
+                  onChange={() => chooseModel(m.id)}
+                />
+                <MakerLogo maker={m.maker} />
+                <span className={styles.modelText}>
+                  <span className={styles.modelName}>
+                    {m.name}
+                    {m.id === DEFAULT_MODEL && (
+                      <span className={styles.tag}>Default</span>
+                    )}
+                  </span>
+                  <span className={styles.hint}>{m.pitch}</span>
+                </span>
+                <span
+                  className={styles.modelMeta}
+                  title={`${MAKER_NAMES[m.maker]} · input / output per 1M tokens`}
+                >
+                  {usd(m.price[0])} / {usd(m.price[1])}
+                </span>
+              </label>
+            ))}
+          </div>
+          <details className={styles.other} open={!recommended}>
+            <summary>Other model…</summary>
+            <form
+              className={styles.inline}
+              onSubmit={(e) => {
+                e.preventDefault();
+                if (custom.trim()) chooseModel(custom);
+              }}
+            >
+              <label className={styles.fill}>
+                <span className="sr-only">Another AI Gateway model ID</span>
+                <input
+                  value={custom}
+                  onChange={(e) => setCustom(e.target.value)}
+                  placeholder="Another model, e.g. openai/gpt-5.6-luna"
                   spellCheck={false}
-                  className={styles.input}
+                  className={[
+                    styles.input,
+                    !recommended ? styles.inputActive : "",
+                  ].join(" ")}
                 />
               </label>
-              <button
-                type="button"
-                className={styles.reveal}
-                onClick={() => setReveal((v) => !v)}
-                aria-pressed={reveal}
-                aria-label="Show key"
+              <Button
+                size="sm"
+                variant="secondary"
+                type="submit"
+                disabled={!custom.trim() || custom.trim() === settings.model}
               >
-                <EyeIcon open={!reveal} />
-              </button>
-            </div>
-            <Button
-              size="sm"
-              type="submit"
-              variant={draft.trim() ? "primary" : "secondary"}
-              disabled={!draft.trim() || check.state === "checking"}
-            >
-              Save
-            </Button>
-          </form>
-        )}
-        <p className={styles.check} aria-live="polite">
-          {check.state === "checking" && "Checking with AI Gateway…"}
-          {check.state === "ok" &&
-            (check.balance === null
-              ? "Key works."
-              : `Key works · ${usd(check.balance)} credit left.`)}
-          {check.state === "error" && (
-            <span className={styles.checkError}>{check.message}</span>
-          )}
-        </p>
-        <p className={styles.hint}>
-          <a href={CREATE_KEY_URL} target="_blank" rel="noreferrer">
-            Create a key ↗
-          </a>
-        </p>
-      </Row>
-
-      <Row label="Model">
-        <div
-          className={styles.models}
-          role="radiogroup"
-          aria-label="Recommended models"
-        >
-          {RECOMMENDED_MODELS.map((m) => (
-            <label key={m.id} className={styles.model}>
+                Use
+              </Button>
+            </form>
+          </details>
+          <p className={styles.hint}>
+            Input / output price per 1M tokens, AI Gateway list prices as of
+            October 2026.{" "}
+            <a href={MODELS_URL} target="_blank" rel="noreferrer">
+              All models ↗
+            </a>
+          </p>
+        </Row>
+        <Row label="Scoring">
+          <div
+            className={styles.segmented}
+            role="radiogroup"
+            aria-label="Scoring"
+          >
+            <label className={styles.segment}>
               <input
                 type="radio"
-                name="model"
-                checked={settings.model === m.id}
-                onChange={() => chooseModel(m.id)}
+                name="mode"
+                checked={!auto}
+                onChange={() => chooseMode("manual")}
               />
-              <MakerLogo maker={m.maker} />
-              <span className={styles.modelText}>
-                <span className={styles.modelName}>
-                  {m.name}
-                  {m.id === DEFAULT_MODEL && (
-                    <span className={styles.tag}>Default</span>
-                  )}
-                </span>
-                <span className={styles.hint}>{m.pitch}</span>
-              </span>
-              <span
-                className={styles.modelMeta}
-                title={`${MAKER_NAMES[m.maker]} · input / output per 1M tokens`}
-              >
-                {usd(m.price[0])} / {usd(m.price[1])}
-              </span>
+              Copy &amp; paste into any AI chat
             </label>
-          ))}
-        </div>
-        <details className={styles.other} open={!recommended}>
-          <summary>Other model…</summary>
-          <form
-            className={styles.inline}
-            onSubmit={(e) => {
-              e.preventDefault();
-              if (custom.trim()) chooseModel(custom);
-            }}
-          >
-            <label className={styles.fill}>
-              <span className="sr-only">Another AI Gateway model ID</span>
-              <input
-                value={custom}
-                onChange={(e) => setCustom(e.target.value)}
-                placeholder="Another model, e.g. openai/gpt-5.6-luna"
-                spellCheck={false}
-                className={[
-                  styles.input,
-                  !recommended ? styles.inputActive : "",
-                ].join(" ")}
-              />
-            </label>
-            <Button
-              size="sm"
-              variant="secondary"
-              type="submit"
-              disabled={!custom.trim() || custom.trim() === settings.model}
+            <label
+              className={[
+                styles.segment,
+                !settings.key ? styles.disabled : "",
+              ].join(" ")}
             >
-              Use
-            </Button>
-          </form>
-        </details>
-        <p className={styles.hint}>
-          Input / output price per 1M tokens, AI Gateway list prices as of
-          October 2026.{" "}
-          <a href={MODELS_URL} target="_blank" rel="noreferrer">
-            All models ↗
-          </a>
-        </p>
-      </Row>
-      <Row label="Scoring">
-        <div
-          className={styles.segmented}
-          role="radiogroup"
-          aria-label="Scoring"
-        >
-          <label className={styles.segment}>
-            <input
-              type="radio"
-              name="mode"
-              checked={!auto}
-              onChange={() => chooseMode("manual")}
-            />
-            Copy &amp; paste into any AI chat
-          </label>
-          <label
-            className={[
-              styles.segment,
-              !settings.key ? styles.disabled : "",
-            ].join(" ")}
-          >
-            <input
-              type="radio"
-              name="mode"
-              checked={auto}
-              disabled={!settings.key}
-              onChange={() => chooseMode("auto")}
-            />
-            Automatic, with my key
-          </label>
-        </div>
-        {!settings.key && (
-          <p className={styles.hint}>Save a key above to turn on Automatic.</p>
-        )}
-      </Row>
+              <input
+                type="radio"
+                name="mode"
+                checked={auto}
+                disabled={!settings.key}
+                onChange={() => chooseMode("auto")}
+              />
+              Automatic, with my key
+            </label>
+          </div>
+          {!settings.key && (
+            <p className={styles.hint}>
+              Save a key above to turn on Automatic.
+            </p>
+          )}
+        </Row>
+      </div>
     </section>
   );
 }
@@ -466,33 +471,39 @@ function SpeechKeysSection() {
           Speech keys
         </h2>
       </header>
-      <Row label="xAI (Grok)" icon={<MakerLogo maker="xai" />}>
-        <StoredValue name="xai" label="xAI API key" placeholder="xai-…" />
-        <p className={styles.hint}>
-          Transcribes Listen and Repeat, Interview and Speaking Loop answers.{" "}
-          <a href="https://console.x.ai" target="_blank" rel="noreferrer">
-            Create a key ↗
-          </a>
-        </p>
-      </Row>
-      <Row label="Azure Speech" icon={<MakerLogo maker="azure" />}>
-        <StoredValue
-          name="azureKey"
-          label="Azure Speech key"
-          placeholder="Resource key"
-        />
-        <StoredValue
-          name="azureRegion"
-          label="Azure Speech region"
-          placeholder="Region, e.g. eastus"
-          secret={false}
-        />
-        <p className={styles.hint}>Pronunciation scores. Needs both.</p>
-      </Row>
-      <Row label="OpenAI" icon={<MakerLogo maker="openai" />}>
-        <StoredValue name="openai" label="OpenAI API key" placeholder="sk-…" />
-        <p className={styles.hint}>The live conversation partner.</p>
-      </Row>
+      <div className={styles.panel}>
+        <Row label="xAI (Grok)" icon={<MakerLogo maker="xai" />}>
+          <StoredValue name="xai" label="xAI API key" placeholder="xai-…" />
+          <p className={styles.hint}>
+            Transcribes Listen and Repeat, Interview and Speaking Loop answers.{" "}
+            <a href="https://console.x.ai" target="_blank" rel="noreferrer">
+              Create a key ↗
+            </a>
+          </p>
+        </Row>
+        <Row label="Azure Speech" icon={<MakerLogo maker="azure" />}>
+          <StoredValue
+            name="azureKey"
+            label="Azure Speech key"
+            placeholder="Resource key"
+          />
+          <StoredValue
+            name="azureRegion"
+            label="Azure Speech region"
+            placeholder="Region, e.g. eastus"
+            secret={false}
+          />
+          <p className={styles.hint}>Pronunciation scores. Needs both.</p>
+        </Row>
+        <Row label="OpenAI" icon={<MakerLogo maker="openai" />}>
+          <StoredValue
+            name="openai"
+            label="OpenAI API key"
+            placeholder="sk-…"
+          />
+          <p className={styles.hint}>The live conversation partner.</p>
+        </Row>
+      </div>
     </section>
   );
 }
@@ -509,28 +520,28 @@ function PremiumSection() {
           Premium
         </h2>
       </header>
-      <p className={styles.lede}>
-        $10 a month: every speaking feature works without keys of your own.
-      </p>
-      <Row label="Plan">
-        <Button size="sm" variant="secondary" disabled>
-          Coming soon
-        </Button>
-      </Row>
-      <Row label="Early access">
-        <StoredValue
-          name="accessCode"
-          label="Early access code"
-          placeholder="EA-…"
-          saveLabel="Redeem"
-          verify={async (code) =>
-            (await checkAccessCode(code)) ? null : "That code isn't valid."
-          }
-        />
-        <p className={styles.hint}>
-          Have a code? Redeem it to use everything free during early access.
-        </p>
-      </Row>
+      <div className={styles.panel}>
+        <Row label="Plan">
+          <p className={styles.hint}>
+            $10 a month: every speaking feature works without keys of your own.
+            Coming soon.
+          </p>
+        </Row>
+        <Row label="Early access">
+          <StoredValue
+            name="accessCode"
+            label="Early access code"
+            placeholder="EA-…"
+            saveLabel="Redeem"
+            verify={async (code) =>
+              (await checkAccessCode(code)) ? null : "That code isn't valid."
+            }
+          />
+          <p className={styles.hint}>
+            Have a code? Redeem it to use everything free during early access.
+          </p>
+        </Row>
+      </div>
     </section>
   );
 }
@@ -584,48 +595,50 @@ function DataSection() {
           Data
         </h2>
       </header>
-      <Row label="Backup">
-        <p className={styles.hint}>
-          Your history lives only in this browser. Export it to keep a copy or
-          to move to another browser. Importing adds to what is here, so
-          importing the same file twice is harmless.
-        </p>
-        <div className={styles.backupActions}>
-          <Button
-            variant="secondary"
-            size="sm"
-            className={styles.backupBtn}
-            onClick={() => exportDialogRef.current?.showModal()}
-            disabled={busy}
-          >
-            <PixelIcon
-              name="exportTray"
-              className={`${styles.backupIcon} ${styles.exportIcon}`}
+      <div className={styles.panel}>
+        <Row label="Backup">
+          <p className={styles.hint}>
+            Your history lives only in this browser. Export it to keep a copy or
+            to move to another browser. Importing adds to what is here, so
+            importing the same file twice is harmless.
+          </p>
+          <div className={styles.backupActions}>
+            <Button
+              variant="secondary"
+              size="sm"
+              className={styles.backupBtn}
+              onClick={() => exportDialogRef.current?.showModal()}
+              disabled={busy}
+            >
+              <PixelIcon
+                name="exportTray"
+                className={`${styles.backupIcon} ${styles.exportIcon}`}
+              />
+              Export
+            </Button>
+            <Button
+              variant="secondary"
+              size="sm"
+              className={styles.backupBtn}
+              onClick={() => importInputRef.current?.click()}
+              disabled={busy}
+            >
+              <PixelIcon
+                name="importTray"
+                className={`${styles.backupIcon} ${styles.importIcon}`}
+              />
+              Import
+            </Button>
+            <input
+              ref={importInputRef}
+              type="file"
+              accept="application/json,.json"
+              hidden
+              onChange={handleImport}
             />
-            Export
-          </Button>
-          <Button
-            variant="secondary"
-            size="sm"
-            className={styles.backupBtn}
-            onClick={() => importInputRef.current?.click()}
-            disabled={busy}
-          >
-            <PixelIcon
-              name="importTray"
-              className={`${styles.backupIcon} ${styles.importIcon}`}
-            />
-            Import
-          </Button>
-          <input
-            ref={importInputRef}
-            type="file"
-            accept="application/json,.json"
-            hidden
-            onChange={handleImport}
-          />
-        </div>
-      </Row>
+          </div>
+        </Row>
+      </div>
       <dialog
         ref={exportDialogRef}
         className={dialogStyles.dialog}
@@ -659,17 +672,50 @@ function DataSection() {
   );
 }
 
+/** The theme switch lives here now that the header carries only navigation. */
+function AppearanceSection() {
+  const { theme, setTheme } = useTheme();
+  return (
+    <section className={styles.section} aria-labelledby="appearance-title">
+      <header className={styles.sectionHead}>
+        <h2 id="appearance-title" className={styles.sectionTitle}>
+          Appearance
+        </h2>
+      </header>
+      <div className={styles.panel}>
+        <Row label="Theme">
+          <div
+            className={styles.segmented}
+            role="radiogroup"
+            aria-label="Theme"
+          >
+            {(["light", "dark"] as const).map((t) => (
+              <label key={t} className={styles.segment}>
+                <input
+                  type="radio"
+                  name="theme"
+                  checked={theme === t}
+                  onChange={() => setTheme(t)}
+                />
+                {t === "light" ? "Light" : "Dark"}
+              </label>
+            ))}
+          </div>
+        </Row>
+      </div>
+    </section>
+  );
+}
+
 export function SettingsPage() {
   return (
     <div className={`page-narrow ${styles.page}`}>
-      <SectionHeader
-        title="Settings"
-        backTo="/"
-      />
+      <SectionHeader title="Settings" />
       <AiScoringSection />
       <SpeechKeysSection />
       <PremiumSection />
       <DataSection />
+      <AppearanceSection />
       <p className={styles.legal}>
         Vercel, the Vercel logo and AI Gateway are trademarks of Vercel, Inc.
         Anthropic, Claude and the Anthropic logo are trademarks of Anthropic,

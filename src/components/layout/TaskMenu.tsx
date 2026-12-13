@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
-import { useNavigate } from "react-router-dom";
-import { fetchQuestionIndex } from "../../lib/questions";
+import { Link, useNavigate } from "react-router-dom";
+import { useScoreHistory } from "../../hooks/useScoreHistory";
+import { fetchQuestionIndex, firstOpenQuestionPath } from "../../lib/questions";
 import styles from "./TaskMenu.module.css";
 
 export interface TaskMenuItem {
@@ -13,59 +14,11 @@ export interface TaskMenuItem {
 export interface TaskMenuSection {
   key: string;
   label: string;
-  color: string;
   items: TaskMenuItem[];
 }
 
 interface TaskMenuProps {
   sections: TaskMenuSection[];
-}
-
-/** Thin-line section marks, drawn on the same 24px grid. */
-const LINE_ICONS: Record<string, React.ReactNode> = {
-  reading: (
-    <>
-      <path d="M3.5 5.5c2.8-.8 5.7-.5 8.5 1.2 2.8-1.7 5.7-2 8.5-1.2v13c-2.8-.8-5.7-.4-8.5 1.3-2.8-1.7-5.7-2.1-8.5-1.3z" />
-      <path d="M12 6.7v13" />
-    </>
-  ),
-  writing: (
-    <>
-      <path d="M4 20l4.2-1.1L19 8.1 15.9 5 5.1 15.8 4 20z" />
-      <path d="M13.9 7l3.1 3.1" />
-      <path d="M4 20h16" />
-    </>
-  ),
-  listening: (
-    <>
-      <path d="M4.5 13v-1a7.5 7.5 0 0 1 15 0v1" />
-      <path d="M4.5 12.5h2.2c.7 0 1.3.6 1.3 1.3v4c0 .7-.6 1.3-1.3 1.3H4.5z" />
-      <path d="M19.5 12.5h-2.2c-.7 0-1.3.6-1.3 1.3v4c0 .7.6 1.3 1.3 1.3h2.2z" />
-    </>
-  ),
-  speaking: (
-    <>
-      <path d="M4 5.5h16v10H9l-4.5 3.3v-3.3H4z" />
-      <path d="M8 9v3M12 8v5M16 9.5v2" />
-    </>
-  ),
-};
-
-function LineIcon({ section }: { section: string }) {
-  return (
-    <svg
-      className={styles.icon}
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="1.4"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-      aria-hidden="true"
-    >
-      {LINE_ICONS[section]}
-    </svg>
-  );
 }
 
 /** Number of problems registered in each task's index.json, keyed by path. */
@@ -94,52 +47,73 @@ function useQuestionCounts(sections: TaskMenuSection[]) {
   return counts;
 }
 
+const chevron = (
+  <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true">
+    <path
+      d="M4.5 2.5 8 6l-3.5 3.5"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.4"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    />
+  </svg>
+);
+
+/**
+ * Sections of panels. A task (anything with questions) starts straight into
+ * its next open question, with its full list one link away; a hub (a test,
+ * a speaking mode) just opens.
+ */
 export function TaskMenu({ sections }: TaskMenuProps) {
   const navigate = useNavigate();
+  const { getAll } = useScoreHistory();
   const counts = useQuestionCounts(sections);
+
+  const open = async (item: TaskMenuItem) => {
+    if (!counts[item.path]) return navigate(item.path);
+    const taskPath = item.path.replace(/^\//, "");
+    const solved = new Set(
+      (await getAll())
+        .filter((e) => e.taskId === taskPath)
+        .map((e) => e.problemId),
+    );
+    navigate(await firstOpenQuestionPath(taskPath, solved));
+  };
 
   return (
     <div className={styles.sections}>
       {sections.map((section) => (
-        <section key={section.key} className={styles.section}>
-          <div className={styles.head}>
-            {LINE_ICONS[section.key] && (
-              <span
-                className={styles.iconWrap}
-                style={{ color: section.color }}
-              >
-                <LineIcon section={section.key} />
-              </span>
-            )}
-            <h2 className={styles.label}>{section.label}</h2>
-          </div>
-
-          <div className={styles.list}>
-            {section.items.map((item, index) => {
+        <section
+          key={section.key}
+          className={styles.section}
+          aria-labelledby={`menu-${section.key}`}
+        >
+          <h2 id={`menu-${section.key}`} className={styles.label}>
+            {section.label}
+          </h2>
+          <div className={styles.grid}>
+            {section.items.map((item) => {
               const count = counts[item.path];
               return (
-                <button
-                  key={item.path}
-                  type="button"
-                  className={styles.row}
-                  onClick={() => navigate(item.path)}
-                >
-                  <span className={styles.index}>
-                    {String(index + 1).padStart(2, "0")}
-                  </span>
-                  <span className={styles.body}>
+                <div key={item.path} className={styles.panel}>
+                  <button
+                    type="button"
+                    className={styles.main}
+                    onClick={() => open(item)}
+                  >
                     <span className={styles.title}>{item.label}</span>
                     <span className={styles.desc}>{item.desc}</span>
-                  </span>
-                  {!!count && (
-                    <span className={styles.meta}>
-                      {count} {count === 1 ? "question" : "questions"}
+                    <span className={styles.start}>
+                      {count ? "Start" : "Open"} {chevron}
                     </span>
+                  </button>
+                  {!!count && (
+                    <Link to={item.path} className={styles.all}>
+                      All {count}
+                    </Link>
                   )}
-                  <span className={styles.arrow} aria-hidden="true">
-                    →
-                  </span>
-                </button>
+                </div>
               );
             })}
           </div>

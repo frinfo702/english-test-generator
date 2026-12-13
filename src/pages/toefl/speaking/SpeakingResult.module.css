@@ -9,7 +9,7 @@
   grid-template-columns: minmax(0, 1fr) auto;
   gap: var(--spacing-8);
   align-items: end;
-  padding: var(--spacing-5) var(--spacing-6);
+  padding: 20px 22px 22px;
 }
 
 .headerText {
@@ -22,21 +22,19 @@
   display: flex;
   flex-wrap: wrap;
   gap: var(--spacing-8);
-  margin-top: var(--spacing-3);
 }
 
 .stat dt {
-  font-family: var(--font-mono);
-  font-size: var(--text-2xs);
-  letter-spacing: var(--tracking-meta);
-  text-transform: uppercase;
-  color: var(--color-ink-tertiary);
+  font-size: 13px;
+  color: var(--color-ink-secondary);
 }
 
 .stat dd {
+  margin-top: 4px;
   font-family: var(--font-display);
   font-size: var(--text-2xl);
-  font-weight: var(--font-light);
+  font-weight: var(--font-normal);
+  line-height: 1.1;
   font-variant-numeric: tabular-nums;
 }
 
@@ -50,8 +48,7 @@
 .bigScore {
   font-family: var(--font-display);
   font-size: var(--text-5xl);
-  font-weight: var(--font-light);
-  letter-spacing: var(--tracking-display);
+  font-weight: var(--font-normal);
   line-height: 1;
   font-variant-numeric: tabular-nums;
 }
@@ -59,7 +56,7 @@
 .bigScore span {
   font-size: var(--text-xl);
   color: var(--color-ink-tertiary);
-  margin-left: 2px;
+  margin-left: 4px;
 }
 
 .pipStrip {
@@ -74,10 +71,7 @@
   display: flex;
   align-items: center;
   gap: 6px;
-  font-family: var(--font-mono);
-  font-size: var(--text-2xs);
-  text-transform: uppercase;
-  letter-spacing: var(--tracking-meta);
+  font-size: 13px;
   color: var(--color-ink-tertiary);
   font-variant-numeric: tabular-nums;
 }
@@ -94,23 +88,55 @@
 }
 
 .scenario {
+  /* Secondary buttons need the white fill on a grey panel; Button reads this
+   * once it supports it (see the rebrand report). */
+  --button-secondary-bg: var(--color-surface);
   display: flex;
   flex-direction: column;
   gap: var(--spacing-2);
-  padding-bottom: var(--spacing-5);
+  padding: 20px 22px;
+  border-radius: var(--radius-panel);
+  background: var(--color-surface-subtle);
 }
 
+/* One grey panel; items split by white lines. */
 .rows {
+  /* Secondary buttons need the white fill on a grey panel; Button reads this
+   * once it supports it (see the rebrand report). */
+  --button-secondary-bg: var(--color-surface);
   list-style: none;
-  border-top: var(--rule);
+  border-radius: var(--radius-panel);
+  background: var(--color-surface-subtle);
 }
 
 .row {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 320px;
   gap: var(--spacing-3) var(--spacing-8);
-  padding: var(--spacing-5) 0;
-  border-bottom: 1px solid var(--color-border);
+  padding: 20px 22px;
+}
+
+.row + .row {
+  border-top: 1px solid var(--color-surface);
+}
+
+/* Play buttons sit on the grey panel, so they take the white option fill. */
+.page .play {
+  background: var(--color-surface);
+  transition:
+    box-shadow var(--duration-fast) ease,
+    transform 160ms var(--ease-out);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .page .play:hover:not(:disabled) {
+    background: var(--color-surface);
+    box-shadow: inset 0 0 0 1px var(--color-border-strong);
+  }
+}
+
+.page .play[aria-pressed="true"] {
+  box-shadow: inset 0 0 0 1.5px var(--color-ink);
 }
 
 .main {
@@ -134,23 +160,12 @@
 }
 
 .index {
-  font-family: var(--font-mono);
-  font-size: var(--text-sm);
+  min-width: 20px;
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
   font-variant-numeric: tabular-nums;
   color: var(--color-ink-tertiary);
-  margin-right: var(--spacing-2);
-}
-
-.tag {
-  font-family: var(--font-mono);
-  font-size: var(--text-2xs);
-  letter-spacing: var(--tracking-meta);
-  text-transform: uppercase;
-  color: var(--color-ink-secondary);
-  border: 1px solid var(--color-border-strong);
-  border-radius: var(--radius-xs);
-  padding: 2px var(--spacing-2);
-  margin-right: var(--spacing-2);
+  margin-right: var(--spacing-1);
 }
 
 .prompt {
@@ -181,13 +196,14 @@
 .itemScore strong {
   font-family: var(--font-display);
   font-size: var(--text-2xl);
+  font-weight: var(--font-normal);
   margin-left: var(--spacing-1);
 }
 
 .itemScore span,
 .unscored,
 .note {
-  font-size: var(--text-sm);
+  font-size: 13px;
   color: var(--color-ink-tertiary);
 }
 
@@ -197,9 +213,16 @@
 
 .details summary {
   cursor: pointer;
-  font-size: var(--text-sm);
+  font-size: 13px;
   color: var(--color-ink-secondary);
   width: fit-content;
+  transition: color var(--duration-fast) ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .details summary:hover {
+    color: var(--color-ink);
+  }
 }
 
 .detailsBody {
@@ -211,11 +234,8 @@
 
 .aiReply h3,
 .sample h3 {
-  font-family: var(--font-mono);
-  font-size: var(--text-2xs);
+  font-size: 13px;
   font-weight: var(--font-normal);
-  letter-spacing: var(--tracking-meta);
-  text-transform: uppercase;
   color: var(--color-ink-tertiary);
   margin-bottom: var(--spacing-2);
 }
@@ -237,5 +257,6 @@
 
   .scoreCard {
     justify-self: start;
+    align-items: flex-start;
   }
 }

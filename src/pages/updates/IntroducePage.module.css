@@ -1,43 +1,23 @@
-/* An announcement, set like a journal entry: mono dateline, a display
- * headline, then the hamsters on the same indigo stage as the home hero. */
+/* An announcement, set like a journal entry: a serif headline and dateline,
+ * a figure on a grey panel, then sections hung on hairline rules. The AI
+ * scoring and redesign posts share this sheet. */
 
 .page {
   padding: var(--spacing-12) 0;
 }
 
-.eyebrow {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--spacing-2);
-  font-family: var(--font-mono);
-  font-size: var(--text-2xs);
-  font-weight: var(--font-medium);
-  letter-spacing: var(--tracking-meta);
-  text-transform: uppercase;
-  color: var(--color-ink);
-}
-
-.eyebrow::before {
-  content: "";
-  width: 8px;
-  height: 8px;
-  background: var(--color-signal);
-}
-
 .title {
-  margin-top: var(--spacing-5);
   font-family: var(--font-display);
   font-size: clamp(40px, 7vw, var(--text-5xl));
-  font-weight: var(--font-light);
-  line-height: 1;
+  font-weight: var(--font-normal);
+  line-height: 1.05;
   letter-spacing: var(--tracking-display);
   color: var(--color-ink);
 }
 
 .meta {
-  margin-top: var(--spacing-5);
-  font-family: var(--font-mono);
-  font-size: var(--text-xs);
+  margin-top: var(--spacing-4);
+  font-size: 13px;
   color: var(--color-ink-tertiary);
 }
 
@@ -50,19 +30,16 @@
   color: var(--color-ink-secondary);
 }
 
-/* ---- Pixel hero: stepped bars with the hamsters asleep on them ---- */
+/* ---- Pixel hero: stepped grey bars with the hamsters asleep on them ---- */
 
 .hero {
   position: relative;
   margin: var(--spacing-8) 0 var(--spacing-12);
   height: 240px;
   padding: var(--spacing-6);
-  background: #eceaf9;
+  border-radius: var(--radius-panel);
+  background: var(--color-surface-subtle);
   overflow: hidden;
-}
-
-[data-theme="dark"] .hero {
-  background: #1d1c3f;
 }
 
 .bars {
@@ -101,7 +78,7 @@
   position: absolute;
   left: calc(12% + 28px);
   bottom: 112px;
-  color: #8c7763;
+  color: var(--color-ink-tertiary);
 }
 
 .z {
@@ -129,7 +106,7 @@
   grid-template-columns: 200px minmax(0, 1fr);
   column-gap: var(--spacing-8);
   padding: var(--spacing-8) 0;
-  border-top: 1px solid var(--color-border);
+  border-top: var(--rule);
 }
 
 .section > * {
@@ -145,7 +122,7 @@
   font-family: var(--font-display);
   font-size: var(--text-lg);
   font-weight: var(--font-normal);
-  letter-spacing: -0.015em;
+  line-height: 1.35;
   color: var(--color-ink);
 }
 
@@ -155,78 +132,43 @@
   color: var(--color-ink-secondary);
 }
 
-.chips {
+/* A plain run of names, dot-separated. */
+.list {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--spacing-2);
-  margin-top: var(--spacing-4);
+  gap: 0 var(--spacing-2);
+  margin-top: var(--spacing-3);
   padding: 0;
   list-style: none;
+  font-size: 13px;
+  color: var(--color-ink-tertiary);
 }
 
-.chips li {
-  padding: 3px 8px;
-  font-family: var(--font-mono);
-  font-size: var(--text-2xs);
-  letter-spacing: var(--tracking-meta);
-  text-transform: uppercase;
-  color: var(--color-ink-secondary);
-  border: 1px solid var(--color-border-strong);
-  border-radius: var(--radius-xs);
+.list li + li::before {
+  content: "·";
+  margin-right: var(--spacing-2);
 }
 
 /* ---- Closing call to action ---- */
 
 .cta {
-  margin-top: var(--spacing-12);
-  padding: var(--spacing-8);
-  background: var(--glass-bg);
-  backdrop-filter: var(--glass-blur);
-  -webkit-backdrop-filter: var(--glass-blur);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-panel);
-  color: var(--color-ink);
+  padding-top: var(--spacing-8);
+  border-top: var(--rule);
 }
 
 .ctaTitle {
   font-family: var(--font-display);
-  font-size: var(--text-3xl);
-  font-weight: var(--font-light);
-  letter-spacing: var(--tracking-tighter);
+  font-size: var(--text-2xl);
+  font-weight: var(--font-normal);
+  line-height: 1.2;
+  color: var(--color-ink);
 }
 
 .ctaLinks {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--spacing-3);
-  margin-top: var(--spacing-4);
-}
-
-.primary,
-.secondary {
-  padding: 10px 16px;
-  font-size: var(--text-sm);
-  font-weight: var(--font-medium);
-  border-radius: var(--radius-full);
-  text-decoration: none;
-}
-
-.primary {
-  color: var(--color-on-brand);
-  background: var(--color-action);
-}
-
-.primary:hover {
-  background: var(--color-action-hover);
-}
-
-.secondary {
-  color: var(--color-ink);
-  box-shadow: inset 0 0 0 1px var(--color-border-strong);
-}
-
-.secondary:hover {
-  box-shadow: inset 0 0 0 1px var(--color-ink);
+  gap: var(--spacing-2);
+  margin-top: var(--spacing-5);
 }
 
 @media (max-width: 760px) {
@@ -266,10 +208,6 @@
     left: calc(8% + 20px);
     bottom: 100px;
   }
-
-  .cta {
-    padding: var(--spacing-6);
-  }
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -283,34 +221,6 @@
 
   .z:nth-child(3) {
     animation-delay: 2s;
-  }
-
-  .bars span {
-    animation: grow 600ms steps(6) both;
-  }
-
-  .bars span:nth-child(2) {
-    animation-delay: 80ms;
-  }
-  .bars span:nth-child(3) {
-    animation-delay: 160ms;
-  }
-  .bars span:nth-child(4) {
-    animation-delay: 240ms;
-  }
-  .bars span:nth-child(5) {
-    animation-delay: 320ms;
-  }
-}
-
-@keyframes grow {
-  from {
-    transform: scaleX(0);
-    transform-origin: left;
-  }
-  to {
-    transform: scaleX(1);
-    transform-origin: left;
   }
 }
 

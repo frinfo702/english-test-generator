@@ -126,6 +126,25 @@ export async function fetchRandomQuestionWithMeta<T>(
   return fetchQuestionByFileWithMeta<T>(taskPath, selected.file);
 }
 
+/**
+ * The route that drops you straight into a task: its first question not in
+ * `solved`, else its first question, else the task's own list page (which
+ * explains a missing index).
+ */
+export async function firstOpenQuestionPath(
+  taskPath: string,
+  solved: ReadonlySet<string | undefined>,
+): Promise<string> {
+  try {
+    const files = await listQuestionFiles(taskPath);
+    const pick = files.find((f) => !solved.has(f.id)) ?? files[0];
+    if (pick) return `/${taskPath}/${pick.id}`;
+  } catch {
+    // Fall through to the list page.
+  }
+  return `/${taskPath}`;
+}
+
 export async function fetchAllQuestions<T>(taskPath: string): Promise<T[]> {
   const index = await fetchQuestionIndex(taskPath);
   const results = await Promise.all(

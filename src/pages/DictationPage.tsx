@@ -223,8 +223,7 @@ function DictationContent({ data, file }: { data: ProblemData; file: string }) {
     <div className={styles.dictationPage}>
       <div className={styles.progressRow}>
         <span className={styles.progressText}>
-          {String(current + 1).padStart(2, "0")} /{" "}
-          {String(totalSentences).padStart(2, "0")}
+          Sentence {current + 1} of {totalSentences}
         </span>
         {timerDisplay && (
           <span className={styles.progressTimer}>{timerDisplay}</span>
@@ -249,11 +248,6 @@ function DictationContent({ data, file }: { data: ProblemData; file: string }) {
             />
           </div>
 
-          <p className={styles.instruction}>
-            Listen to the audio, then tap the word cards below in the correct
-            order.
-          </p>
-
           <div
             className={[
               styles.answerZone,
@@ -263,7 +257,7 @@ function DictationContent({ data, file }: { data: ProblemData; file: string }) {
           >
             {state.selected.length === 0 && !state.wrongToken ? (
               <span className={styles.placeholder}>
-                Tap words from the pool below to build the sentence
+                Tap the words in the order you hear them
               </span>
             ) : (
               <>
@@ -319,8 +313,8 @@ function DictationContent({ data, file }: { data: ProblemData; file: string }) {
             <div className={[styles.feedback, styles.fbWrong].join(" ")}>
               <p className={styles.fbStatus}>Wrong word</p>
               <p className={styles.fbAnswer}>
-                The word <strong>"{state.wrongToken.text}"</strong> is not the
-                next correct word. Keep trying — tap another word.
+                <strong>{state.wrongToken.text}</strong> isn't next. Try another
+                word.
               </p>
             </div>
           )}
@@ -328,7 +322,7 @@ function DictationContent({ data, file }: { data: ProblemData; file: string }) {
             <div className={[styles.feedback, styles.fbCorrect].join(" ")}>
               <p className={styles.fbStatus}>Correct</p>
               <p className={styles.fbAnswer}>
-                Correct sentence: <strong>{sentence.text}</strong>
+                <strong>{sentence.text}</strong>
               </p>
             </div>
           )}

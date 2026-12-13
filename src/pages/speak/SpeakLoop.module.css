@@ -4,15 +4,15 @@
 
 .h2 {
   margin-bottom: var(--spacing-3);
-  font-size: var(--text-lg);
+  font-family: var(--font-display);
+  font-size: 20px;
   font-weight: var(--font-normal);
+  line-height: 1.25;
 }
 
 .label,
 .kind {
-  font-size: var(--text-xs);
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+  font-size: 13px;
   color: var(--color-ink-tertiary);
 }
 
@@ -47,34 +47,59 @@
 }
 
 .topic {
-  padding: var(--spacing-3);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-sm);
-  background: var(--color-surface);
+  padding: 14px 16px;
+  border: 0;
+  border-radius: var(--radius-panel);
+  background: var(--color-surface-subtle);
   color: var(--color-ink);
   font: inherit;
   font-size: var(--text-sm);
+  line-height: 1.45;
   text-align: left;
   cursor: pointer;
+  transition:
+    background-color 180ms ease,
+    box-shadow var(--duration-fast) ease,
+    transform 160ms var(--ease-out);
 }
 
-.topic:hover {
-  background: var(--color-surface-hover);
+@media (hover: hover) and (pointer: fine) {
+  .topic:hover {
+    background: var(--color-surface-hover);
+  }
+}
+
+.topic:active {
+  transform: scale(0.99);
 }
 
 .topic[aria-pressed="true"] {
-  border-color: var(--color-ink);
+  box-shadow: inset 0 0 0 1.5px var(--color-ink);
 }
 
+/* Grey field like the home search; white with an ink ring while typing. */
 .textarea {
   width: 100%;
-  padding: var(--spacing-3);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-sm);
-  background: var(--color-surface);
+  padding: var(--spacing-3) 14px;
+  border: 0;
+  border-radius: 12px;
+  background: var(--color-surface-subtle);
   color: var(--color-ink);
   font: inherit;
   margin-bottom: var(--spacing-2);
+  transition:
+    background-color var(--duration-fast) ease,
+    box-shadow var(--duration-fast) ease;
+}
+
+.textarea::placeholder {
+  color: var(--color-ink-tertiary);
+}
+
+.textarea:focus {
+  outline: 0;
+  background: var(--color-surface);
+  box-shadow: 0 0 0 1px var(--color-ink);
 }
 
 .plan {
@@ -84,20 +109,28 @@
 
 .topicLine {
   margin-bottom: var(--spacing-6);
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+  line-height: 1.4;
 }
 
 .panel {
+  /* Secondary buttons need the white fill on a grey panel; Button reads this
+   * once it supports it (see the rebrand report). */
+  --button-secondary-bg: var(--color-surface);
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   gap: var(--spacing-3);
   margin-bottom: var(--spacing-8);
   padding: var(--spacing-6);
-  border: 1px solid var(--color-border);
+  border: 0;
   border-radius: var(--radius-panel);
+  background: var(--color-surface-subtle);
 }
 
 .clock {
+  font-family: var(--font-mono);
   font-size: var(--text-4xl);
   line-height: 1;
 }
@@ -110,39 +143,32 @@
 
 .steps {
   display: flex;
-  gap: var(--spacing-2);
+  gap: var(--spacing-4);
   list-style: none;
   margin: 0;
   padding: 0;
-}
-
-.steps li {
-  padding: var(--spacing-1) var(--spacing-3);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-full);
-  font-size: var(--text-sm);
+  font-family: var(--font-mono);
+  font-size: 13px;
   color: var(--color-ink-tertiary);
 }
 
 .steps li[data-step="current"] {
-  border-color: var(--color-ink);
   color: var(--color-ink);
 }
 
 .steps li[data-step="done"] {
-  background: var(--color-surface-subtle);
-  color: var(--color-ink-secondary);
   text-decoration: line-through;
 }
 
 .timeBar {
   width: min(320px, 100%);
   height: 4px;
-  border-radius: var(--radius-full);
-  background: var(--color-border);
+  border-radius: 2px;
+  background: color-mix(in srgb, var(--color-ink) 10%, transparent);
   overflow: hidden;
 }
 
+/* Red: the take is live. */
 .timeBar::before {
   content: "";
   display: block;
@@ -166,16 +192,16 @@
 }
 
 .fileButton:focus-within {
-  outline: 2px solid var(--color-ink);
-  outline-offset: 2px;
+  box-shadow: var(--focus-ring);
 }
 
 .fileButton[aria-disabled] {
-  opacity: 0.5;
+  opacity: 0.35;
   pointer-events: none;
 }
 
 .intent {
+  font-family: var(--font-display);
   font-size: var(--text-xl);
   line-height: 1.4;
 }
@@ -186,6 +212,7 @@
 }
 
 .natural {
+  font-family: var(--font-display);
   font-size: var(--text-lg);
   line-height: 1.6;
 }
@@ -203,18 +230,22 @@
   align-items: flex-start;
   gap: var(--spacing-3);
   padding: var(--spacing-4);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-sm);
-  background: var(--color-surface);
+  border-radius: var(--radius-panel);
+  background: var(--color-surface-subtle);
   cursor: pointer;
+  transition:
+    background-color 180ms ease,
+    box-shadow var(--duration-fast) ease;
 }
 
-.chunk:hover {
-  background: var(--color-surface-hover);
+@media (hover: hover) and (pointer: fine) {
+  .chunk:hover {
+    background: var(--color-surface-hover);
+  }
 }
 
 .chunk:has(input:checked) {
-  border-color: var(--color-ink);
+  box-shadow: inset 0 0 0 1.5px var(--color-ink);
 }
 
 .chunk input {
@@ -230,8 +261,9 @@
 }
 
 .chunkText {
+  font-family: var(--font-display);
   font-size: var(--text-lg);
-  font-weight: 500;
+  font-weight: var(--font-normal);
 }
 
 .example {
@@ -240,19 +272,14 @@
 }
 
 .pill {
-  padding: 0 var(--spacing-2);
-  border-radius: var(--radius-full);
-  background: var(--color-surface-subtle);
-  font-size: var(--text-xs);
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  color: var(--color-ink-secondary);
+  font-size: 13px;
+  color: var(--color-ink-tertiary);
 }
 
 /* What you said next to what you meant: the gap between them is the lesson. */
 .compare {
   display: grid;
-  gap: var(--spacing-4);
+  gap: var(--spacing-3);
   margin-bottom: var(--spacing-10);
 }
 
@@ -263,47 +290,66 @@
 }
 
 .card {
+  /* Secondary buttons need the white fill on a grey panel; Button reads this
+   * once it supports it (see the rebrand report). */
+  --button-secondary-bg: var(--color-surface);
   display: flex;
   flex-direction: column;
   gap: var(--spacing-3);
-  padding: var(--spacing-5);
-  border: 1px solid var(--color-border);
+  padding: 20px 22px 22px;
   border-radius: var(--radius-panel);
+  background: var(--color-surface-subtle);
 }
 
 .card .kind {
   margin: 0;
 }
 
-.cardStrong {
-  border-color: var(--color-border-strong);
-  background: var(--color-surface-subtle);
-}
-
 .cardStrong .row {
   margin-block: auto 0;
 }
 
+/* One grey panel; rows split by white lines. */
 .table {
   width: 100%;
-  border-collapse: collapse;
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: var(--radius-panel);
+  background: var(--color-surface-subtle);
+  overflow: hidden;
   font-size: var(--text-sm);
 }
 
 .table th,
 .table td {
-  padding: var(--spacing-2);
-  border-bottom: 1px solid var(--color-border);
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--color-surface);
   text-align: right;
+}
+
+.table tr:last-child > * {
+  border-bottom: 0;
+}
+
+.table thead th {
+  font-size: 13px;
+  font-weight: var(--font-normal);
+  color: var(--color-ink-tertiary);
 }
 
 .table th:first-child {
   text-align: left;
+  font-weight: var(--font-normal);
 }
 
 @media (max-width: 560px) {
   .table {
     font-size: var(--text-xs);
+  }
+
+  .table th,
+  .table td {
+    padding: 8px;
   }
 }
 
@@ -369,8 +415,7 @@
   overflow-y: auto;
   list-style: none;
   margin: 0;
-  padding: var(--spacing-3);
-  border: 1px solid var(--color-border);
+  padding: var(--spacing-4);
   border-radius: var(--radius-panel);
   background: var(--color-surface-subtle);
 }
@@ -397,7 +442,6 @@
 .log li[data-who="partner"] p {
   border-bottom-left-radius: var(--radius-xs);
   background: var(--color-surface);
-  border: 1px solid var(--color-border);
   color: var(--color-ink);
 }
 
@@ -412,35 +456,43 @@
   color: var(--color-ink-inverse);
 }
 
+/* Floats over the log, so it gets the one shadow. */
 .jump {
   position: absolute;
   bottom: var(--spacing-3);
   left: 50%;
-  transform: translateX(-50%);
-  box-shadow: var(--shadow-sm);
+  translate: -50% 0;
+  box-shadow:
+    0 0 0 1px var(--color-border),
+    var(--shadow-md);
 }
 
 .helpButton {
   width: var(--control-h-md);
   height: var(--control-h-md);
   flex-shrink: 0;
-  border: 1px solid var(--color-border-strong);
-  border-radius: var(--radius-full);
-  background: var(--color-surface);
+  border: 0;
+  border-radius: 50%;
+  background: var(--color-surface-subtle);
   color: var(--color-ink-secondary);
   font: inherit;
   font-weight: var(--font-medium);
   cursor: pointer;
+  transition:
+    background-color var(--duration-fast) ease,
+    color var(--duration-fast) ease,
+    transform 160ms var(--ease-out);
 }
 
-.helpButton:hover {
-  background: var(--color-surface-hover);
-  color: var(--color-ink);
+@media (hover: hover) and (pointer: fine) {
+  .helpButton:hover {
+    background: var(--color-surface-hover);
+    color: var(--color-ink);
+  }
 }
 
-.helpButton:focus-visible {
-  outline: 2px solid var(--color-ink);
-  outline-offset: 2px;
+.helpButton:active {
+  transform: scale(0.97);
 }
 
 .dialog {
@@ -451,13 +503,25 @@
   padding: var(--spacing-6);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-panel);
-  background: var(--color-surface);
+  background: var(--color-surface-elevated);
+  box-shadow: var(--shadow-md);
   color: var(--color-ink);
   line-height: 1.7;
 }
 
+.dialog[open] {
+  animation: dialogIn 160ms var(--ease-out);
+}
+
+@keyframes dialogIn {
+  from {
+    opacity: 0;
+    transform: scale(0.98);
+  }
+}
+
 .dialog::backdrop {
-  background: rgb(0 0 0 / 0.4);
+  background: rgb(0 0 0 / 0.3);
 }
 
 .dialog h3 {
@@ -467,4 +531,20 @@
 .dialog p,
 .dialog .plan {
   margin-block: var(--spacing-2);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dialog[open] {
+    animation-name: dialogFade;
+  }
+
+  @keyframes dialogFade {
+    from {
+      opacity: 0;
+    }
+  }
+
+  .timeBar::before {
+    transition: none;
+  }
 }

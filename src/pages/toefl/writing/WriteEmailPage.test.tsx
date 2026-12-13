@@ -125,7 +125,7 @@ describe("WriteEmailPage", () => {
 
     await submitEmail();
 
-    expect(await screen.findByText("Copy Text")).toBeTruthy();
+    expect(await screen.findByText("Copy text")).toBeTruthy();
     expect(gatewayCalls(fetch)).toHaveLength(0);
     expect(screen.queryAllByRole("status")).toHaveLength(0);
   });

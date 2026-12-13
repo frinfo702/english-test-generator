@@ -182,7 +182,6 @@ export function Part2Page() {
       )}
       <SectionHeader
         title="Part 2: Question-Response"
-        subtitle="Listen to the question and choose the best response."
         backTo="/toeic"
         actions={
           <Button

@@ -1,16 +1,17 @@
-/* A toast is a small frosted panel, like every other thing you act on. */
+/* A toast floats, so it is one of the few surfaces with a shadow: the
+ * elevated fill, a 1px ring and --shadow-md. */
 .toast {
   display: flex;
   align-items: center;
   gap: var(--spacing-3);
   width: min(360px, calc(100vw - 32px));
   padding: var(--spacing-3) var(--spacing-4);
-  background: var(--glass-bg);
-  backdrop-filter: var(--glass-blur);
-  -webkit-backdrop-filter: var(--glass-blur);
-  border: 1px solid var(--color-border);
+  border: 0;
   border-radius: var(--radius-panel);
-  box-shadow: var(--shadow-md);
+  background: var(--color-surface-elevated);
+  box-shadow:
+    0 0 0 1px var(--color-border),
+    var(--shadow-md);
   color: var(--color-ink);
   font-family: var(--font-sans);
   font-size: var(--text-sm);
@@ -29,7 +30,7 @@
 }
 
 .description {
-  font-size: var(--text-xs);
+  font-size: 13px;
   color: var(--color-ink-secondary);
 }
 
@@ -51,21 +52,35 @@
   flex: none;
   height: 28px;
   padding: 0 var(--spacing-3);
-  border: 1px solid var(--color-border-strong);
+  border: 0;
   border-radius: var(--radius-full);
-  background: transparent;
+  background: var(--color-surface-subtle);
   color: var(--color-ink);
-  font-size: var(--text-xs);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: var(--font-medium);
   cursor: pointer;
-  transition: border-color var(--duration-fast) var(--ease-out);
+  transition:
+    background-color var(--duration-fast) ease,
+    transform 160ms var(--ease-out);
 }
 
-.action:hover {
-  border-color: var(--color-ink);
+@media (hover: hover) and (pointer: fine) {
+  .action:hover {
+    background: var(--color-surface-hover);
+  }
 }
 
-/* Collapsed, the toasts behind the front one show only their edge: the panel
- * is translucent, so their text would read through it. */
+.action:active {
+  transform: scale(0.97);
+}
+
+.action:focus-visible {
+  box-shadow: var(--focus-ring);
+}
+
+/* Collapsed, the toasts behind the front one show only their edge; their
+ * text would otherwise peek out under it. */
 .toast[data-expanded="false"][data-front="false"] > * {
   opacity: 0;
 }

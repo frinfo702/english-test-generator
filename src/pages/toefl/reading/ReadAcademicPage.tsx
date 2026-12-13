@@ -150,7 +150,6 @@ export function ReadAcademicPage() {
 
       <SectionHeader
         title="Read an Academic Passage"
-        subtitle="Read the academic passage and answer all questions."
         backTo="/toefl"
         actions={
           <Button

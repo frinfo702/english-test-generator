@@ -35,12 +35,12 @@ export function HeaderClock({
         isExpired ? styles.expired : "",
       ].join(" ")}
       role="timer"
+      aria-label="Time"
     >
       <span
         className={[styles.dot, running ? styles.active : ""].join(" ")}
         aria-hidden="true"
       />
-      <span className={styles.label}>TIME</span>
       <span className={styles.value}>{display}</span>
     </div>
   );

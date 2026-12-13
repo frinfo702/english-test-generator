@@ -19,10 +19,7 @@
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  font-family: var(--font-mono);
-  font-size: var(--text-2xs);
-  letter-spacing: var(--tracking-meta);
-  text-transform: uppercase;
+  font-size: var(--text-xs);
   color: var(--color-ink-tertiary);
 }
 
@@ -49,11 +46,16 @@
   text-underline-offset: 3px;
   text-decoration-color: var(--color-border-strong);
   cursor: pointer;
+  transition:
+    color var(--duration-fast) ease,
+    text-decoration-color var(--duration-fast) ease;
 }
 
-.quiet:hover {
-  color: var(--color-ink);
-  text-decoration-color: var(--color-ink);
+@media (hover: hover) and (pointer: fine) {
+  .quiet:hover {
+    color: var(--color-ink);
+    text-decoration-color: var(--color-ink);
+  }
 }
 
 /* Lines up with ProgressBar: label, then the slot its track will fill. */
@@ -65,15 +67,12 @@
 }
 
 .facetLabel {
-  font-size: var(--text-2xs);
-  color: var(--color-ink-tertiary);
+  font-size: 13px;
+  color: var(--color-ink-secondary);
 }
 
 .facetNote {
-  font-family: var(--font-mono);
-  font-size: var(--text-2xs);
-  letter-spacing: var(--tracking-meta);
-  text-transform: uppercase;
+  font-size: 13px;
   color: var(--color-ink-tertiary);
 }
 

@@ -81,6 +81,7 @@ function PlayButton({
         size="sm"
         disabled={!url}
         aria-pressed={active}
+        className={styles.play}
         onClick={() => url && audio.toggle(id, url)}
       >
         {active ? "Pause" : label}
@@ -165,7 +166,6 @@ function ResultHeader({
           </dl>
         </div>
         <div className={styles.scoreCard}>
-          <p className="micro-label">Score</p>
           <p className={styles.bigScore}>
             {avg === null ? "—" : avg.toFixed(1)}
             <span>/ 5</span>
@@ -225,9 +225,7 @@ function ItemRow({
     <li className={styles.row}>
       <div className={styles.main}>
         <div className={styles.rowHead}>
-          <span className={styles.index}>
-            {String(index + 1).padStart(2, "0")}
-          </span>
+          <span className={styles.index}>{index + 1}</span>
           {controls}
         </div>
         {body ?? (

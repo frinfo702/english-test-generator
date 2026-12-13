@@ -359,7 +359,6 @@ export function TakeInterviewPage() {
     <div>
       <SectionHeader
         title="Take an Interview"
-        subtitle="Listen, then speak your answer (45 seconds). Text is hidden like the real test."
         backTo="/toefl"
         actions={
           <>
@@ -409,7 +408,7 @@ export function TakeInterviewPage() {
 
           <p className={styles.questionHidden}>
             {phase === "scenario" && scenarioEnded
-              ? "The scenario has finished."
+              ? "Press Next to hear the first question."
               : phasePrompt(phase)}
           </p>
 
@@ -451,16 +450,10 @@ export function TakeInterviewPage() {
             </div>
           )}
 
-          {(phase === "scenario" || phase === "listening") && (
-            <div className={styles.listeningBox}>
-              <p className={styles.preNote}>
-                {phase !== "scenario"
-                  ? "Listen carefully. Recording starts when the question ends."
-                  : scenarioEnded
-                    ? "Press Next to hear the first question."
-                    : "Listen to the scenario."}
-              </p>
-            </div>
+          {phase === "listening" && (
+            <p className={styles.preNote}>
+              Recording starts when the question ends.
+            </p>
           )}
 
           {/* Answering, processing and recorded share one view: only the

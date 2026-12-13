@@ -17,11 +17,8 @@ import {
   isTrial,
   type SectionKey,
 } from "../../lib/trial";
+import { BandTrack } from "./BandTrack";
 import styles from "./EstimateCard.module.css";
-
-const MIN = BAND_STEPS[0];
-const MAX = BAND_STEPS[BAND_STEPS.length - 1];
-const pos = (band: number) => `${((band - MIN) / (MAX - MIN)) * 100}%`;
 
 /** "0.5 to go" / "Goal met" — nothing when either side is unknown. */
 function gapText(estimate: number | null, goal: number | null) {
@@ -142,18 +139,14 @@ export function EstimateCard({ attempts }: { attempts: Attempt[] }) {
           Estimated score
         </h2>
         {!editing && (
-          <Button
-            size="sm"
-            variant="secondary"
-            onClick={() => setEditing(true)}
-          >
+          <Button size="sm" variant="ghost" onClick={() => setEditing(true)}>
             {hasGoal ? "Edit goal" : "Set a goal"}
           </Button>
         )}
       </header>
 
       <div className={styles.total}>
-        <span className={styles.totalValue}>
+        <span className={`${styles.totalValue} tnum`}>
           {formatBand(estimate.overall)}
         </span>
         {goal.overall !== null && (
@@ -161,47 +154,21 @@ export function EstimateCard({ attempts }: { attempts: Attempt[] }) {
             / goal {formatBand(goal.overall)}
           </span>
         )}
-        {totalGap && (
-          <span
-            className={[
-              styles.gap,
-              totalGap === "Goal met" ? styles.met : "",
-            ].join(" ")}
-          >
-            {totalGap}
-          </span>
-        )}
+        {totalGap && <span className={styles.gap}>{totalGap}</span>}
       </div>
 
       <ul className={styles.sections}>
         {TRIAL_SECTIONS.map((s) => {
           const est = estimate.sections[s.key];
           const target = goal.sections[s.key];
-          const met = est !== null && target !== null && est >= target;
           return (
             <li key={s.key} className={styles.section}>
               <span className={styles.sectionLabel}>{s.label}</span>
-              <span
-                className={styles.track}
-                role="img"
-                aria-label={`${s.label}: ${formatBand(est)}${target === null ? "" : `, goal ${formatBand(target)}`}`}
-              >
-                {est !== null && (
-                  <span
-                    className={[styles.fill, met ? styles.fillMet : ""].join(
-                      " ",
-                    )}
-                    style={{ width: pos(est) }}
-                  />
-                )}
-                {target !== null && (
-                  <span className={styles.tick} style={{ left: pos(target) }} />
-                )}
+              <span className={styles.band}>
+                <b className="tnum">{formatBand(est)}</b>
+                {target !== null && <span>/ goal {formatBand(target)}</span>}
               </span>
-              <span className={styles.sectionValue}>{formatBand(est)}</span>
-              <span className={styles.sectionGoal}>
-                {target === null ? "" : `goal ${formatBand(target)}`}
-              </span>
+              <BandTrack section={s.key} band={est} goal={target} />
             </li>
           );
         })}

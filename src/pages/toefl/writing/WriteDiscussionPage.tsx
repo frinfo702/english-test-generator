@@ -65,12 +65,10 @@ const MIN_WORDS = 100;
  */
 function Avatar({
   name,
-  tone,
   large = false,
   photo,
 }: {
   name: string;
-  tone: number;
   large?: boolean;
   photo?: string;
 }) {
@@ -92,7 +90,7 @@ function Avatar({
     .charAt(0)
     .toUpperCase();
   return (
-    <span className={className} data-tone={tone} aria-hidden="true">
+    <span className={className} aria-hidden="true">
       {initial}
     </span>
   );
@@ -238,7 +236,6 @@ export function WriteDiscussionPage() {
 
       <SectionHeader
         title="Write for an Academic Discussion"
-        subtitle="Read the prompt and student opinions, then write your own view (10 minutes, 100+ words)."
         backTo="/toefl"
         actions={
           <Button
@@ -293,7 +290,6 @@ export function WriteDiscussionPage() {
                 <span>{data.professorName}</span>
                 <Avatar
                   name={data.professorName}
-                  tone={0}
                   large
                   photo={
                     data.professorPhoto &&
@@ -311,7 +307,6 @@ export function WriteDiscussionPage() {
                     <div className={task.person}>
                       <Avatar
                         name={s.name}
-                        tone={i + 1}
                         photo={
                           s.gender && studentPhotoUrl(s.gender, questionId)
                         }
@@ -402,7 +397,6 @@ export function WriteDiscussionPage() {
                 </Button>
                 {showModel && (
                   <div className={styles.modelAnswer}>
-                    <h3>Model answer</h3>
                     <p>{data.modelAnswer}</p>
                   </div>
                 )}

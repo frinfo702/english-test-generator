@@ -78,13 +78,9 @@ function ShadowingContent({ data, file }: { data: ProblemData; file: string }) {
 
   return (
     <>
-      <div className={styles.progressRow}>
-        <span className="micro-label">Sentence</span>
-        <span className={styles.progressText}>
-          {String(safeCurrent + 1).padStart(2, "0")} /{" "}
-          {String(totalSentences).padStart(2, "0")}
-        </span>
-      </div>
+      <p className={styles.progressRow}>
+        Sentence {safeCurrent + 1} of {totalSentences}
+      </p>
 
       <CardStack index={safeCurrent} total={totalSentences}>
         <div className={styles.card}>

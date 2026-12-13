@@ -5,7 +5,6 @@ export function Part4Page() {
     <ListeningTaskBase
       taskId="toeic/part4"
       title="Part 4: Talks"
-      subtitle="Listen to the talk and answer the questions."
       backTo="/toeic"
       readQuestionsAloud
     />

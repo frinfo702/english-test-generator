@@ -190,7 +190,6 @@ export function BuildSentencePage() {
 
       <SectionHeader
         title="Build a Sentence"
-        subtitle="Reorder word chunks to build a response to the prompt."
         backTo="/toefl"
         actions={
           <Button
@@ -241,7 +240,6 @@ export function BuildSentencePage() {
                 <p className={styles.referenceText}>{sentence.reference}</p>
               </div>
               <div className={styles.zone}>
-                <p className={styles.zoneLabel}>Answer area</p>
                 <div className={styles.blanks}>
                   {sentence.prefix && (
                     <span className={styles.given}>{sentence.prefix}</span>
@@ -304,7 +302,7 @@ export function BuildSentencePage() {
               </div>
               <div className={styles.zone}>
                 <p className={styles.zoneLabel}>
-                  Chunk Pool (drag onto a blank)
+                  Drag a chunk onto a blank, or click it
                 </p>
                 <div
                   data-drop="pool"

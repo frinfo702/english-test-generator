@@ -46,7 +46,6 @@
 
 .message {
   font-family: var(--font-sans);
-  font-size: var(--text-xs);
-  letter-spacing: 0.02em;
+  font-size: 13px;
   color: var(--color-ink-tertiary);
 }

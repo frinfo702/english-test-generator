@@ -5,11 +5,7 @@ import { MicWaveform } from "./MicWaveform";
 import styles from "./VoiceButton.module.css";
 
 export type VoiceButtonState =
-  | "idle"
-  | "recording"
-  | "processing"
-  | "success"
-  | "error";
+  "idle" | "recording" | "processing" | "success" | "error";
 
 export interface VoiceButtonProps {
   state?: VoiceButtonState;
@@ -109,10 +105,7 @@ export function VoiceButton({
       {label && <span className={styles.label}>{label}</span>}
 
       <span
-        className={[
-          styles.capsule,
-          isRecording ? styles.capsuleRecording : "",
-        ]
+        className={[styles.capsule, isRecording ? styles.capsuleRecording : ""]
           .filter(Boolean)
           .join(" ")}
       >
@@ -146,7 +139,6 @@ export function VoiceButton({
         )}
 
         {!shouldShowWaveform && !shouldShowTrailing && idleIcon}
-
 
         {isSuccess && showFeedback && (
           <span className={[styles.feedback, styles.feedbackSuccess].join(" ")}>

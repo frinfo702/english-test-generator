@@ -1,37 +1,38 @@
 .feedbackSection {
   display: flex;
   flex-direction: column;
-  gap: var(--spacing-xl);
+  gap: var(--spacing-6);
 }
 
+/* Criteria are white rows on a grey panel. */
 .rubricCard {
-  background: var(--color-surface);
-  border: 1px solid var(--color-border);
+  background: var(--color-surface-subtle);
   border-radius: var(--radius-panel);
-  padding: var(--spacing-xl);
+  padding: var(--doc-padding);
   display: flex;
   flex-direction: column;
-  gap: var(--spacing-md);
+  gap: var(--spacing-2);
 }
 
 .rubricCard h3 {
-  font-size: var(--text-lg);
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: var(--font-normal);
   color: var(--color-ink);
-  margin-bottom: var(--spacing-sm);
+  margin-bottom: var(--spacing-2);
 }
 
 .rubricItem {
   display: flex;
   flex-direction: column;
   gap: 4px;
-  padding: var(--spacing-md);
+  padding: 13px 16px;
   background: var(--color-surface);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-sm);
+  border-radius: 10px;
 }
 
 .criterion {
-  font-weight: 600;
+  font-weight: var(--font-semibold);
 }
 
 .criterionDesc {
@@ -42,26 +43,15 @@
 .modelSection {
   display: flex;
   flex-direction: column;
-  gap: var(--spacing-md);
+  align-items: flex-start;
+  gap: var(--spacing-4);
 }
 
 .modelAnswer {
-  background: var(--color-surface);
-  border: 1px solid var(--color-border);
+  align-self: stretch;
+  background: var(--color-surface-subtle);
   border-radius: var(--radius-panel);
-  padding: var(--spacing-xl);
-  display: flex;
-  flex-direction: column;
-  gap: var(--spacing-md);
-}
-
-.modelAnswer h3 {
-  font-family: var(--font-mono);
-  font-size: var(--text-2xs);
-  font-weight: var(--font-medium);
-  letter-spacing: var(--tracking-meta);
-  text-transform: uppercase;
-  color: var(--color-ink);
+  padding: var(--doc-padding);
 }
 
 .modelAnswer p {
@@ -72,6 +62,6 @@
 .actions {
   display: flex;
   align-items: center;
-  gap: var(--spacing-md);
+  gap: var(--spacing-3);
   flex-wrap: wrap;
 }

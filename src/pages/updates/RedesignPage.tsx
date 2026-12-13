@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import button from "../../components/ui/Button.module.css";
 // Same journal-entry layout as the introduce page; only the video is new.
 import styles from "./IntroducePage.module.css";
 import own from "./RedesignPage.module.css";
@@ -7,21 +8,12 @@ const SECTIONS: { title: string; body: React.ReactNode }[] = [
   {
     title: "What changed",
     body: (
-      <>
-        <p>
-          The app now reads like a notebook: warm paper, near-black ink and one
-          orange signal, borrowed from the poodle&apos;s collar. Titles and big
-          numbers are set in Geist; counts, timers and labels in Geist Mono.
-          Lists and sections open on a ruled line instead of a card.
-        </p>
-        <ul className={styles.chips}>
-          <li>Paper and ink</li>
-          <li>One orange signal</li>
-          <li>Geist type</li>
-          <li>Hairline rules</li>
-          <li>Pixel stage</li>
-        </ul>
-      </>
+      <p>
+        The app now reads like a notebook: warm paper, near-black ink and one
+        orange signal, borrowed from the poodle&apos;s collar. Titles and big
+        numbers are set in Geist; counts, timers and labels in Geist Mono. Lists
+        and sections open on a ruled line instead of a card.
+      </p>
     ),
   },
   {
@@ -47,8 +39,7 @@ const SECTIONS: { title: string; body: React.ReactNode }[] = [
 export function RedesignPage() {
   return (
     <article className={styles.page}>
-      <header className={styles.header}>
-        <p className={styles.eyebrow}>Update</p>
+      <header>
         <h1 className={styles.title}>A new look: Field Notes</h1>
         <p className={styles.meta}>
           English Test Practice team ·{" "}
@@ -90,10 +81,16 @@ export function RedesignPage() {
       <footer className={styles.cta}>
         <p className={styles.ctaTitle}>Take a look around.</p>
         <div className={styles.ctaLinks}>
-          <Link to="/" className={styles.primary}>
+          <Link
+            to="/"
+            className={`${button.btn} ${button.primary} ${button.md}`}
+          >
             Open the home page
           </Link>
-          <Link to="/toefl" className={styles.secondary}>
+          <Link
+            to="/toefl"
+            className={`${button.btn} ${button.secondary} ${button.md}`}
+          >
             Start practicing
           </Link>
         </div>

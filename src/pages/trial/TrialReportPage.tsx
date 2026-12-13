@@ -10,7 +10,6 @@ import { getAllAttempts, putAttempts, type Attempt } from "../../lib/attempts";
 import { fetchQuestionByIdWithMeta } from "../../lib/questions";
 import {
   estimateScore,
-  formatBand,
   isTrial,
   pendingAiResponses,
   scoreTrial,
@@ -87,16 +86,14 @@ export function TrialReportPage() {
   };
 
   const header = (
-    <>
-      <SectionHeader
-        title={trialTitle(trial, trials)}
-        subtitle={`Score report · ${new Date(trial.date).toLocaleString(
-          undefined,
-          { dateStyle: "long", timeStyle: "short" },
-        )}`}
-        backTo="/trial"
-      />
-    </>
+    <SectionHeader
+      title={trialTitle(trial, trials)}
+      subtitle={new Date(trial.date).toLocaleString(undefined, {
+        dateStyle: "long",
+        timeStyle: "short",
+      })}
+      backTo="/trial"
+    />
   );
 
   if (pending.length > 0 && !scoreLater) {
@@ -148,7 +145,7 @@ export function TrialReportPage() {
         <SectionReview
           key={s.key}
           section={s.key}
-          title={`${s.label} · ${formatBand(s.band)}`}
+          title={s.label}
           meta={`${s.points} / ${s.max} points${
             trial.trial.routes?.[s.key]
               ? ` · ${trial.trial.routes[s.key] === "hard" ? "Harder" : "Easier"} Module 2`

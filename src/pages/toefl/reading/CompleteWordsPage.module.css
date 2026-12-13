@@ -1,7 +1,6 @@
 .paragraph {
   font-family: var(--font-sans);
-  background: var(--color-surface);
-  border: 1px solid var(--color-border);
+  background: var(--color-surface-subtle);
   border-radius: var(--radius-panel);
   padding: var(--spacing-8);
   font-size: var(--text-lg);
@@ -17,7 +16,7 @@
 }
 
 .hint {
-  color: var(--color-brand);
+  color: var(--color-ink);
   font-weight: var(--font-semibold);
   white-space: nowrap;
   user-select: none;
@@ -42,7 +41,7 @@
 }
 
 .blankFocused .cells {
-  --cell-line: var(--color-brand);
+  --cell-line: var(--color-ink);
 }
 
 /* A partially typed suffix uses a monospace face so every reached letter is
@@ -59,7 +58,7 @@
 .blankComplete {
   gap: 0;
   border-radius: 3px;
-  background: var(--color-surface-hover);
+  background: var(--color-surface);
   cursor: text;
 }
 
@@ -118,7 +117,7 @@
 }
 
 .cellActive {
-  background: var(--color-surface-hover);
+  background: var(--color-surface);
 }
 
 /* With every letter in there is no next cell to mark, so draw the caret after
@@ -170,7 +169,6 @@
 .correctHint {
   font-size: var(--text-sm);
   color: var(--color-error);
-  font-style: italic;
   margin-left: 2px;
 }
 

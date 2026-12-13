@@ -6,8 +6,7 @@
   margin: 0 auto var(--spacing-3);
 }
 
-/* Square cells like the streak calendar: ink for on time, red for a miss,
- * signal for the sentence in front of you. */
+/* Square cells like the streak calendar: ink for on time, red for a miss. */
 .cells {
   display: flex;
   flex: 1;
@@ -19,7 +18,8 @@
 .cells li {
   width: 10px;
   height: 10px;
-  background: var(--color-surface-subtle);
+  border-radius: 2px;
+  background: color-mix(in srgb, var(--color-ink) 10%, transparent);
 }
 
 .cells .cellGot {
@@ -35,19 +35,21 @@
 }
 
 .progressText {
-  font-family: var(--font-mono);
-  font-size: var(--text-xs);
+  font-size: 13px;
   font-variant-numeric: tabular-nums;
-  color: var(--color-ink);
+  color: var(--color-ink-tertiary);
+  white-space: nowrap;
 }
 
 .sheet {
+  /* Secondary buttons need the white fill on a grey panel; Button reads this
+   * once it supports it (see the rebrand report). */
+  --button-secondary-bg: var(--color-surface);
   max-width: var(--max-reading);
   margin: 0 auto;
   min-height: 320px;
-  background: var(--color-surface);
-  border: 1px solid var(--color-border);
   border-radius: var(--radius-panel);
+  background: var(--color-surface-subtle);
   padding: var(--spacing-8);
   display: flex;
   flex-direction: column;
@@ -62,6 +64,7 @@
 }
 
 .ja {
+  font-family: var(--font-display);
   font-size: var(--text-2xl);
   line-height: var(--lh-relaxed);
   color: var(--color-ink);
@@ -71,14 +74,12 @@
 .en {
   font-family: var(--font-display);
   font-size: var(--text-2xl);
-  font-weight: var(--font-light);
-  letter-spacing: var(--tracking-tight);
+  font-weight: var(--font-normal);
   line-height: var(--lh-relaxed);
   color: var(--color-ink);
   text-align: center;
   padding-top: var(--spacing-6);
-  border-top: var(--rule);
-  animation: rise var(--duration-slow) var(--ease-out);
+  border-top: 1px solid var(--color-surface);
 }
 
 .note {
@@ -86,13 +87,12 @@
   gap: var(--spacing-3);
   align-items: center;
   padding-top: var(--spacing-4);
-  border-top: var(--rule);
+  border-top: 1px solid var(--color-surface);
   font-size: var(--text-sm);
   color: var(--color-ink-secondary);
 }
 
-/* Writing pen: scribbles a few strokes as the note appears, then rests, so
- * it never keeps moving beside text being read. */
+/* Writing pen: marks the usage note. */
 .penMark {
   flex-shrink: 0;
   overflow: visible;
@@ -105,7 +105,7 @@
 
 /* Filled so the ink line never shows through the pen. */
 .barrel {
-  fill: var(--color-surface);
+  fill: var(--color-surface-subtle);
 }
 
 .ink {
@@ -119,11 +119,10 @@
   transform-origin: 0% 100%;
 }
 
-/* Small loops left to right, like cursive, then the pen lifts back. */
-
 /* The bar drains rather than fills: it reads as time left, not progress. */
 .countdown {
   height: 3px;
+  border-radius: 2px;
   background: var(--color-signal);
   transform-origin: left;
   animation: drain linear forwards;
@@ -143,12 +142,6 @@
   opacity: 0.6;
 }
 
-.hint {
-  font-size: var(--text-xs);
-  color: var(--color-ink-tertiary);
-  text-align: center;
-}
-
 .summary {
   justify-content: flex-start;
 }
@@ -165,7 +158,13 @@
 
 .missList {
   list-style: none;
-  margin-top: calc(-1 * var(--spacing-6));
+  margin-top: calc(-1 * var(--spacing-4));
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.missList li + li {
+  border-top: 1px solid var(--color-surface-subtle);
 }
 
 .missRow {
@@ -175,14 +174,14 @@
   width: 100%;
   padding: var(--spacing-3) var(--spacing-4);
   border: 0;
-  border-bottom: var(--rule);
-  /* Graded rows mark a miss with the sheet's inset bar, never a tint. */
+  /* Graded rows mark a miss with an inset bar, never a tint. */
   box-shadow: inset 3px 0 0 var(--color-error);
-  background: none;
+  background: var(--color-surface);
   color: inherit;
   font: inherit;
   text-align: left;
   cursor: pointer;
+  transition: background-color var(--duration-fast) ease;
 }
 
 .missJa {
@@ -196,8 +195,8 @@
 }
 
 @media (hover: hover) and (pointer: fine) {
-  .missRow:hover .missEn {
-    color: var(--color-ink);
+  .missRow:hover {
+    background: color-mix(in srgb, var(--color-surface) 60%, transparent);
   }
 }
 
@@ -207,19 +206,9 @@
   }
 }
 
-@keyframes rise {
-  from {
-    opacity: 0;
-    transform: translateY(4px);
-  }
-}
-
 /* The answer still reveals on time; only the bar stops moving. */
 @media (prefers-reduced-motion: reduce) {
-  .countdown,
-  .en,
-  .ink,
-  .pen {
+  .countdown {
     animation: none;
   }
 }
